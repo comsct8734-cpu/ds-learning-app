@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#2462ae"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+runOnSave = false
