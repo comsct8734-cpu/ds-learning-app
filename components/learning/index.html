@@ -390,6 +390,91 @@ table.tx tr.dim td{color:var(--ink3)}
   .chead h2{font-size:22px}
   .pager button{min-width:0;flex:1}
 }
+
+/* ===== v4: 오렌지3 워크플로 그림, 위젯 설정 화면, 해석 안내, 기타 ===== */
+.ov{text-decoration:overline;text-decoration-thickness:.07em}
+.owf{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--raise);display:flex;flex-direction:column;gap:10px}
+.ow-head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.ow-head b{color:var(--accent)}
+.ow-canvas{background:#fbfbfb;border:1px solid #d9d9d9;border-radius:10px;overflow-x:auto;background-image:radial-gradient(#e4e4e4 1px,transparent 1px);background-size:18px 18px}
+.ow-canvas svg{display:block;min-width:620px;width:100%;height:auto}
+.ow-link{fill:none;stroke:#8a8a8a;stroke-width:2}
+.ow-link.hl{stroke:#d9534f;stroke-width:2.5;stroke-dasharray:6 4}
+.ow-arr{fill:#8a8a8a}.ow-arr.hl{fill:#d9534f}
+.ow-ll{font-size:11px;fill:#555;paint-order:stroke;stroke:#fbfbfb;stroke-width:4px}
+.ow-ll.hl{fill:#c9302c;font-weight:700}
+.ow-node{cursor:pointer;outline:none}
+.ow-node circle{transition:stroke-width .15s}
+.ow-node:hover circle,.ow-node:focus-visible circle{stroke-width:4}
+.ow-node.on circle{stroke:#e8811c;stroke-width:4}
+.ow-g{font-size:20px;font-weight:700}
+.ow-name{font-size:12px;fill:#222;font-weight:600}
+.ow-chips{display:flex;gap:4px;flex-wrap:wrap}
+.ow-chips button{border:1px solid var(--line2);background:var(--win);border-radius:999px;padding:2px 10px;font-size:12px}
+.ow-chips button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.mk-win{background:#ededed;color:#222;border:1px solid #c8c8c8;border-radius:10px;overflow:hidden;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.mk-title{display:flex;align-items:center;gap:8px;background:#dcdcdc;padding:6px 12px;font-weight:700;border-bottom:1px solid #c8c8c8}
+.mk-dot{width:14px;height:14px;border-radius:50%;border:2px solid}
+.mk-cat{margin-left:auto;font-size:11px;font-weight:600;color:#666}
+.mk-help{padding:8px 12px;background:#f7f7f7;border-bottom:1px solid #d8d8d8;font-size:12.5px;color:#444}
+.mk-hlnote{outline:2px solid #e8811c;border-radius:4px;padding:0 4px}
+.mk-body{padding:10px 12px;display:flex;flex-direction:column;gap:8px;overflow-x:auto}
+.mk-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.mk-k{font-weight:600}
+.mk-box{border:1px solid #c9c9c9;border-radius:6px;padding:8px 10px;background:#f4f4f4;display:flex;flex-direction:column;gap:5px}
+.mk-lg{font-weight:700;font-size:12px;color:#444}
+.mk-r,.mk-c{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.mk-r i,.mk-c i{width:13px;height:13px;border:1.5px solid #888;background:#fff;flex:none}
+.mk-r i{border-radius:50%}.mk-c i{border-radius:3px}
+.mk-r.on i{background:radial-gradient(#2a6fd6 45%,#fff 50%);border-color:#2a6fd6}
+.mk-c.on i{background:#2a6fd6;border-color:#2a6fd6;box-shadow:inset 0 0 0 2px #fff}
+.mk-in{display:inline-block;background:#fff;border:1px solid #aaa;border-radius:4px;padding:0 8px;min-width:48px;font-family:var(--mono);font-size:12.5px}
+.mk-sel{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid #aaa;border-radius:4px;padding:0 8px;min-width:90px;justify-content:space-between}
+.mk-sel b{font-size:9px;color:#777}
+.mk-btn{display:inline-block;background:linear-gradient(#fdfdfd,#e6e6e6);border:1px solid #a9a9a9;border-radius:5px;padding:1px 12px}
+.mk-hl{outline:2.5px solid #e8811c!important;outline-offset:1px;border-radius:4px}
+.mk-tbl{border-collapse:collapse;background:#fff;font-size:12px;width:100%}
+.mk-tbl th{background:#e4e4e4;text-align:left;padding:3px 8px;border:1px solid #cfcfcf;font-weight:600}
+.mk-tbl td{padding:3px 8px;border:1px solid #e1e1e1}
+.mk-hlrow td{background:#fff3e2}
+.mk-slider{height:6px;background:#d2d2d2;border-radius:3px;margin:2px 0 4px 20px;max-width:240px}
+.mk-slider i{display:block;height:100%;background:#2a6fd6;border-radius:3px}
+.mk-out{font-size:12px;color:#444;background:#fff8ec;border:1px dashed #e8b86a;border-radius:6px;padding:5px 8px}
+.mk-cols{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
+.mk-colr{display:flex;flex-direction:column;gap:6px;flex:1;min-width:150px}
+.mk-arr{align-self:center;color:#777;font-size:18px}
+.mk-list{background:#fff;border:1px solid #bdbdbd;border-radius:4px;padding:4px 8px;min-width:140px;flex:1}
+.mk-lt{font-size:11px;font-weight:700;color:#555;border-bottom:1px solid #e3e3e3;margin-bottom:2px}
+.mk-empty{color:#999;font-size:11px}
+.mk-canvas{position:relative;flex:1;min-width:200px;height:130px;background:#fff;border:1px solid #bdbdbd}
+.mk-canvas i{position:absolute;width:6px;height:6px;border-radius:50%;background:#4e79a7}
+.mk-silbars{display:flex;flex-direction:column;gap:1px;background:#fff;border:1px solid #ccc;padding:4px}
+.mk-silbars i{display:block;height:5px}
+.rprompt{background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14px;margin-top:6px}
+.rprompt::before{content:"쓸 내용";display:inline-block;font-size:11.5px;font-weight:800;color:var(--accent-ink);background:var(--accent);border-radius:5px;padding:0 6px;margin-right:8px}
+.si{grid-template-columns:minmax(70px,max-content) minmax(0,1fr)}
+.si .s{white-space:nowrap;font-size:16px;padding:0 4px}
+.formulacard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;background:var(--win)}
+.formulacard h4{font-size:16px;color:var(--accent)}
+.formulacard .words{font-size:15px;background:var(--raise);border-radius:8px;padding:8px 12px}
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;font-size:14px}
+.frac span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.frac span:last-child{padding:0 4px}
+.tree{display:flex;flex-direction:column;align-items:center;gap:0;overflow-x:auto;padding:4px}
+.tnode{display:flex;flex-direction:column;align-items:center;min-width:0}
+.tbox{border:1.5px solid var(--line2);border-radius:8px;padding:4px 8px;font-size:12px;background:var(--win);white-space:nowrap;text-align:center}
+.tbox.q{border-color:var(--accent);color:var(--accent);font-weight:700}
+.tbox.leaf{background:var(--warm-soft);border-color:var(--warm);color:var(--warm);font-weight:700}
+.tbox.path{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 45%,transparent)}
+.tkids{display:flex;gap:10px;margin-top:6px;position:relative;padding-top:12px}
+.tkids::before{content:"";position:absolute;top:0;left:25%;right:25%;border-top:1.5px solid var(--line2)}
+.tlab{font-size:11px;color:var(--ink3);margin-bottom:2px}
+.combo{display:flex;flex-wrap:wrap;gap:4px}
+.combo span{border:1px solid var(--line2);border-radius:999px;padding:1px 9px;font-size:12.5px;background:var(--win)}
+.combo span.fq{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}
+.mcmp.trm b{color:var(--ok)}
+.chartbox{position:relative}
+.chartmsg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font-size:13px;color:var(--ink3);pointer-events:none}
 [data-page]{display:flex;flex-direction:column;gap:18px}
 </style>
 <div class="window" id="app">
@@ -526,7 +611,7 @@ table.tx tr.dim td{color:var(--ink3)}
       <div class="meter"><div class="k">오차 제곱의 합 <span class="sym" data-sym="sigma">Σ</span>(y − <span class="sym" data-sym="yhat">ŷ</span>)²</div><div class="v mono" id="rc4SSE"></div><div class="bar"><i id="rc4Bar"></i></div><div class="tiny" id="rc4Gap"></div></div>
       <div class="meter soft"><div class="k">오차를 그냥 더한 값 Σ(y − ŷ)</div><div class="v mono" id="rc4Sum"></div></div>
       <div class="note" id="rc4Msg"></div>
-      <details class="more"><summary>왜 그냥 더하지 않고 제곱해서 더할까?</summary><p style="margin-top:8px;font-size:14px">오차는 점이 선 위에 있으면 양수(+), 아래에 있으면 음수(−)입니다. 그냥 더하면 서로 지워져서 0이 될 수 있습니다. <b>수평선 ŷ = ȳ</b> 버튼을 눌러 보세요. 오차의 합은 0인데 선은 점들과 전혀 맞지 않습니다. 제곱하면 모두 양수가 되어 지워지지 않고, 큰 오차는 더 크게 반영됩니다.</p></details>
+      <details class="more"><summary>왜 그냥 더하지 않고 제곱해서 더할까?</summary><p style="margin-top:8px;font-size:14px">오차는 점이 선 위에 있으면 양수(+), 아래에 있으면 음수(−)입니다. 그냥 더하면 양수와 음수가 서로 <b>상쇄</b>되어 0에 가까워질 수 있습니다. <b>수평선 ŷ = ȳ</b> 버튼을 눌러 보세요. 오차의 합은 0인데 선은 점들과 전혀 맞지 않습니다. 제곱하면 모두 양수가 되어 상쇄되지 않고, 큰 오차는 더 크게 반영됩니다.</p></details>
       <div class="formula" id="rc4Formula"></div>
     </div>
   </div>
@@ -548,28 +633,53 @@ table.tx tr.dim td{color:var(--ink3)}
   </div>
 </div>
 
-<div data-page="reg-c6" data-concept="reg" data-title="통계적 회귀 vs kNN 회귀" hidden>
-  <div class="chead"><h2>통계적 회귀와 기계학습 회귀(kNN)</h2><p class="key">통계적 회귀는 <b>식 하나</b>로 예측하고, kNN 회귀는 <b>가장 가까운 이웃 k개의 평균</b>으로 예측합니다.</p></div>
-  <div class="scene"><div class="slabel">예시 상황</div><p>편의점 점장님이 기온에 따른 아이스크림 판매량을 기록했습니다. 30℃까지는 더울수록 잘 팔리지만, 너무 더우면 사람들이 밖에 나오지 않아 오히려 줄어듭니다. 내일 기온이 예보되면 판매량을 어떻게 예측할까요?</p></div>
-  <div class="grid2">
+<div data-page="reg-c6" data-concept="reg" data-title="통계적 회귀와 기계학습 회귀" hidden>
+  <div class="chead"><h2>통계적 회귀와 기계학습 회귀</h2><p class="key">통계적 회귀는 <b>식 하나</b>로, kNN 회귀는 <b>가까운 이웃 k개의 평균</b>으로, 의사결정트리 회귀는 <b>조건으로 나눈 구간의 평균</b>으로 예측합니다.</p></div>
+  <div class="scene"><div class="slabel">예시 상황</div><p>편의점 점장님이 14일 동안 기온과 아이스크림 판매량을 기록했습니다. 30℃까지는 더울수록 잘 팔리지만, 너무 더우면 사람들이 밖에 나오지 않아 오히려 줄어듭니다. 내일 기온이 예보되면 판매량을 어떻게 예측할까요? 같은 데이터로 세 가지 방법을 비교해 봅시다.</p></div>
+  <div class="grid3">
     <div class="mcmp stat"><b>통계적 회귀</b><p>최소 제곱법으로 구한 회귀식 ŷ = ax + b 에 기온을 넣어 계산합니다. 관계를 식으로 설명하기 좋지만, 곡선 모양의 데이터는 잘 따라가지 못합니다.</p></div>
-    <div class="mcmp knn"><b>kNN 회귀 (k-최근접 이웃)</b><p>예측할 기온과 <b>가장 가까운 k개</b>의 날을 찾아 그날 판매량의 <b>평균</b>을 예측값으로 씁니다. 식 없이 데이터 모양을 그대로 따라갑니다.</p></div>
+    <div class="mcmp knn"><b>kNN 회귀 (k-최근접 이웃)</b><p>예측할 기온과 <b>가장 가까운 k개</b>의 날을 찾아 그날 판매량의 <b>평균</b>을 씁니다. 식 없이 데이터 모양을 따라갑니다.</p></div>
+    <div class="mcmp trm"><b>의사결정트리 회귀</b><p>"기온 ≤ 25℃?" 같은 <b>예/아니오 질문</b>으로 데이터를 나누고, 마지막 구간에 속한 날의 판매량 <b>평균</b>을 씁니다.</p></div>
   </div>
-  <div class="cplay">
-    <div class="playhead">시뮬레이션 · 기온을 바꾸고 이웃 수 k를 조절해 보세요</div>
-    <div class="grid2">
-      <label class="field" for="rc6X">예측할 기온 <span class="mono" id="rc6XV"></span><input type="range" id="rc6X" min="10" max="36" step="0.5" value="35"></label>
-      <label class="field" for="rc6K">이웃 수 k <span class="mono" id="rc6KV"></span><input type="range" id="rc6K" min="1" max="7" step="1" value="3"></label>
+
+  <div class="sec" id="rc6-knn"><h3>kNN 회귀 · 실제 예시로 따라가기</h3>
+    <div class="grid3">
+      <div class="box"><b class="t">1단계 · 거리 재기</b>내일 기온이 35℃라면, 기록된 14일 각각과 기온 차이 |x − 35|를 구합니다. 예) 34℃인 날은 1, 30℃인 날은 5</div>
+      <div class="box"><b class="t">2단계 · 가까운 k개 고르기</b>거리가 짧은 순서로 k개를 고릅니다. k = 3이면 36℃, 34℃, 32℃인 날이 뽑힙니다.</div>
+      <div class="box"><b class="t">3단계 · 평균 내기</b>뽑힌 날의 판매량 85, 93, 100개를 평균하면 (85 + 93 + 100) ⁄ 3 ≈ 92.7개가 예측값입니다.</div>
     </div>
-    <div class="chartbox"><canvas id="rc6Chart" aria-label="기온과 아이스크림 판매량, 두 회귀 모델 비교"></canvas></div>
-    <div class="legend" id="rc6Legend"></div>
-    <div class="grid2">
-      <div class="calcbox stat"><div class="k">통계적 회귀의 예측</div><div class="formula" id="rc6Stat"></div><div class="tiny" id="rc6StatR2"></div></div>
-      <div class="calcbox knn"><div class="k">kNN 회귀의 예측</div><div class="tblwrap"><table class="t" id="rc6Nb"></table></div><div class="formula" id="rc6Knn"></div><div class="tiny" id="rc6KnnR2"></div></div>
+    <div class="cplay">
+      <div class="playhead">시뮬레이션 · 기온을 바꾸고 이웃 수 k를 조절해 보세요</div>
+      <div class="grid2">
+        <label class="field" for="rc6X">예측할 기온 <span class="mono" id="rc6XV"></span><input type="range" id="rc6X" min="10" max="36" step="0.5" value="35"></label>
+        <label class="field" for="rc6K">이웃 수 k <span class="mono" id="rc6KV"></span><input type="range" id="rc6K" min="1" max="7" step="1" value="3"></label>
+      </div>
+      <div class="chartbox"><canvas id="rc6Chart" aria-label="기온과 아이스크림 판매량, 통계적 회귀와 kNN 회귀 비교"></canvas></div>
+      <div class="legend" id="rc6Legend"></div>
+      <div class="grid2">
+        <div class="calcbox stat"><div class="k">통계적 회귀의 예측</div><div class="formula" id="rc6Stat"></div><div class="tiny" id="rc6StatR2"></div></div>
+        <div class="calcbox knn"><div class="k">kNN 회귀의 예측</div><div class="tblwrap"><table class="t" id="rc6Nb"></table></div><div class="formula" id="rc6Knn"></div><div class="tiny" id="rc6KnnR2"></div></div>
+      </div>
+      <div class="note warn" id="rc6Warn"></div>
     </div>
-    <div class="note warn" id="rc6Warn"></div>
   </div>
-  <div class="box"><b class="t">더 알아보기 · 의사결정트리 회귀</b>"기온이 25℃보다 높은가?"처럼 조건으로 데이터를 여러 구간으로 나누고, 각 구간에 속한 날의 판매량 평균을 예측값으로 씁니다. 오렌지3의 Tree 위젯이 이 방법입니다.</div>
+
+  <div class="sec" id="rc6-tree"><h3>의사결정트리 회귀 · 실제 예시로 따라가기</h3>
+    <div class="grid3">
+      <div class="box"><b class="t">1단계 · 질문 고르기</b>"기온 ≤ ○℃?"의 기준을 여러 개 시험해, 나눈 두 무리 각각의 판매량이 가장 고르게 되는(오차 제곱합이 가장 작은) 기준을 고릅니다.</div>
+      <div class="box"><b class="t">2단계 · 반복해서 나누기</b>나눈 무리를 같은 방법으로 다시 나눕니다. 몇 번 나눌지를 <b>깊이</b>라고 합니다.</div>
+      <div class="box"><b class="t">3단계 · 구간 평균으로 예측</b>새 기온이 질문을 따라 내려가 도착한 마지막 구간(잎)의 판매량 평균이 예측값입니다.</div>
+    </div>
+    <div class="cplay">
+      <div class="playhead">시뮬레이션 · 트리 깊이를 바꾸고, 위의 기온 슬라이더로 예측 경로를 확인하세요</div>
+      <label class="field" for="rc6D">트리 깊이 <span class="mono" id="rc6DV"></span><input type="range" id="rc6D" min="1" max="3" step="1" value="2" style="max-width:260px"></label>
+      <div class="cgrid wide">
+        <div class="chartbox"><canvas id="rc6TChart" aria-label="의사결정트리 회귀 예측선"></canvas></div>
+        <div class="cexp"><div class="tree" id="rc6Tree"></div><div class="bigout" id="rc6TOut"></div></div>
+      </div>
+      <div class="note warn" id="rc6TWarn"></div>
+    </div>
+  </div>
 </div>
 
 <div data-page="reg-c7" data-concept="reg" data-title="성능 평가 지표" hidden>
@@ -610,8 +720,8 @@ table.tx tr.dim td{color:var(--ink3)}
   <div class="cgrid">
     <div class="cplay">
       <div class="chartbox sm"><canvas id="cc1Chart" aria-label="게임 시간과 운동 시간 산점도"></canvas></div>
-      <div class="row"><button class="btn sm" id="cc1Go">비슷한 친구끼리 묶기</button><button class="btn sm ghost" id="cc1Reset">처음으로</button></div>
-      <div class="bigout" id="cc1Out">점들을 보고 몇 무리로 나뉠지 먼저 예상해 보세요.</div>
+      <div class="row"><button class="btn sm" id="cc1Go">비슷한 친구끼리 묶기</button><button class="btn sm ghost" id="cc1Reset">처음으로</button></div><p class="tiny">그래프를 누르면 <b>나의 점</b>(◆)이 찍힙니다. 나의 하루 게임 시간과 운동 시간을 찍어 보고, 묶기를 누르면 어느 무리에 들어가는지 확인하세요.</p>
+      <div class="bigout" id="cc1Out">점들을 보고 몇 무리로 나뉠지 먼저 예상해 보세요.</div><details class="more"><summary>친구 18명의 좌표 보기</summary><div id="cc1Tbl" style="margin-top:8px"></div></details>
     </div>
     <div class="cexp">
       <div class="ai-link"><b>인공지능 기초와 연결</b> · 군집 분석은 정답(target) 없이 데이터의 구조를 찾는 <b>비지도 학습</b>입니다. 회귀나 분류처럼 정답과 비교할 수 없으므로, 군집 안은 얼마나 비슷하고 군집 사이는 얼마나 다른지로 평가합니다.</div>
@@ -654,8 +764,8 @@ table.tx tr.dim td{color:var(--ink3)}
   </div>
 </div>
 
-<div data-page="clu-c4" data-concept="clu" data-title="k-평균 군집화 과정" hidden>
-  <div class="chead"><h2>k-평균 군집화 과정</h2><p class="key">중심점을 놓고 <b>할당</b>과 <b>중심 이동</b>을 반복하면 군집이 저절로 자리를 잡습니다.</p></div>
+<div data-page="clu-c4" data-concept="clu" data-title="k-평균(k-means) 군집화 과정" hidden>
+  <div class="chead"><h2>k-평균(k-means) 군집화 과정</h2><p class="key">중심점(centroid)을 놓고 <b>할당</b>과 <b>중심점 이동</b>을 반복하면 군집이 저절로 자리를 잡습니다.</p></div><div class="note"><b>k-평균(k-means)</b>의 k는 군집의 개수, 평균(means)은 각 군집에 속한 점들의 평균 위치를 뜻합니다. 이 평균 위치가 그 군집의 <b>중심점(centroid)</b>입니다.</div>
   <div class="cgrid wide">
     <div class="cplay">
       <div class="chartbox"><canvas id="cc4Chart" aria-label="k-평균 진행 과정"></canvas></div>
@@ -664,9 +774,9 @@ table.tx tr.dim td{color:var(--ink3)}
     <div class="cexp">
       <ol class="kstep" id="cc4List">
         <li>군집의 개수 <b>k</b>를 정한다 (k = 3).</li>
-        <li>k개의 중심점(×)을 <b>무작위</b>로 놓는다.</li>
+        <li>k개의 중심점(centroid, ×)을 <b>무작위</b>로 놓는다.</li>
         <li>각 점을 <b>가장 가까운</b> 중심점의 군집에 할당한다.</li>
-        <li>군집에 속한 점들의 <b>평균 위치</b>로 중심점을 옮긴다.</li>
+        <li>군집에 속한 점들의 <b>평균 위치</b>로 중심점(centroid)을 옮긴다.</li>
         <li>중심점이 움직이지 않을 때까지 3, 4를 <b>반복</b>한다.</li>
       </ol>
       <div class="bigout" id="cc4Out"></div>
@@ -678,7 +788,7 @@ table.tx tr.dim td{color:var(--ink3)}
 <div data-page="clu-c5" data-concept="clu" data-title="SSE와 엘보 방법" hidden>
   <div class="chead"><h2>SSE와 엘보 방법</h2><p class="key">각 점과 자기 군집 중심 사이 거리의 제곱을 모두 더한 값이 <b>SSE(오차 제곱합)</b>입니다. 작을수록 군집 안이 촘촘합니다.</p></div>
   <div class="cgrid">
-    <div class="cplay"><div class="playhead">친구 18명 데이터에서 k를 1부터 7까지 바꿨을 때</div><div class="chartbox sm"><canvas id="cc5Chart" aria-label="k에 따른 SSE"></canvas></div></div>
+    <div class="cplay"><div class="playhead">친구 18명 데이터에서 k를 1부터 7까지 바꿨을 때</div><div class="chartbox sm"><canvas id="cc5Chart" aria-label="k에 따른 SSE"></canvas></div><div class="tblwrap"><table class="t" id="cc5Tbl"></table></div></div>
     <div class="cexp">
       <div class="formula">SSE = <span class="sym" data-sym="sigma">Σ</span> (점과 자기 군집 중심 사이 거리)²</div>
       <p>k를 늘리면 SSE는 계속 줄어듭니다. 점마다 군집을 하나씩 주면 SSE는 0이 되지만 의미가 없지요. 그래서 <b>줄어드는 폭이 갑자기 완만해지는 지점</b>, 팔을 굽힌 팔꿈치(elbow) 모양의 꺾이는 곳을 적절한 k로 고릅니다.</p>
@@ -719,17 +829,80 @@ table.tx tr.dim td{color:var(--ink3)}
   <div class="ai-link"><b>인공지능 기초와 연결</b> · 연관 분석도 정답 없이 데이터 속 규칙을 찾는 <b>비지도 학습</b>입니다.</div>
 </div>
 
-<div data-page="aso-c2" data-concept="aso" data-title="트랜잭션과 지지도" hidden>
-  <div class="chead"><h2>트랜잭션과 지지도</h2><p class="key">주문 한 건을 <b>트랜잭션</b>, 그 안의 상품을 <b>항목</b>이라 합니다. 항목 집합이 전체 주문 중 얼마나 자주 나오는지가 <b>지지도</b>입니다.</p></div>
-  <div class="scene"><div class="slabel">예시 상황</div><p>패스트푸드점의 주문 10건입니다. 아래 상품을 눌러 <b>항목 집합</b>을 만들어 보세요. 그 상품을 모두 포함한 주문이 표시됩니다.</p></div>
+<div data-page="aso-c2" data-concept="aso" data-title="트랜잭션과 항목 집합" hidden>
+  <div class="chead"><h2>트랜잭션과 항목 집합</h2><p class="key">주문 한 건을 <b>트랜잭션</b>, 그 안의 상품을 <b>항목</b>이라 합니다. 항목을 k개씩 묶은 조합이 <b>k-항목 집합</b>이고, 그 개수는 <b>조합</b>으로 구합니다.</p></div>
+  <div class="scene"><div class="slabel">예시 상황</div><p>패스트푸드점의 주문 10건입니다. 항목은 햄버거, 콜라, 피자, 샐러드, 아이스크림 5가지입니다. 함께 팔리는 상품을 찾으려면 항목을 2개씩, 3개씩 묶어 보아야 합니다. 묶음은 모두 몇 개나 될까요?</p></div>
+  <div class="tblwrap"><table class="t"><tr><th style="width:80px">주문</th><th>항목</th><th style="width:80px">주문</th><th>항목</th></tr>
+      <tr><td class="num">1</td><td>햄버거, 콜라</td><td class="num">6</td><td>햄버거, 샐러드, 아이스크림</td></tr>
+      <tr><td class="num">2</td><td>피자, 콜라, 아이스크림</td><td class="num">7</td><td>햄버거, 콜라</td></tr>
+      <tr><td class="num">3</td><td>햄버거, 콜라, 샐러드</td><td class="num">8</td><td>샐러드, 아이스크림</td></tr>
+      <tr><td class="num">4</td><td>피자, 콜라</td><td class="num">9</td><td>햄버거, 콜라, 아이스크림</td></tr>
+      <tr><td class="num">5</td><td>피자, 샐러드</td><td class="num">10</td><td>피자, 콜라, 샐러드</td></tr></table></div>
+  <div class="cgrid">
+    <div class="cexp">
+      <div class="formulacard"><h4>k-항목 집합의 개수 = 조합 <sub>n</sub>C<sub>k</sub></h4>
+        <div class="words">서로 다른 항목 n개 중에서 순서와 관계없이 k개를 고르는 방법의 수</div>
+        <div class="formula"><sub>n</sub>C<sub>k</sub> = <span class="frac"><span>n!</span><span>k! × (n − k)!</span></span></div>
+        <p class="tiny">n! (n 팩토리얼) = n × (n − 1) × … × 2 × 1. 예) 3! = 3 × 2 × 1 = 6<br>예) 항목 5개 중 2개 고르기: <sub>5</sub>C<sub>2</sub> = (5 × 4) ⁄ (2 × 1) = 10</p></div>
+    </div>
+    <div class="cplay">
+      <div class="playhead">계산기 · 항목 수 n과 묶는 개수 k를 바꿔 보세요</div>
+      <div class="grid2"><label class="field" for="ac2N">전체 항목 수 n <span class="mono" id="ac2NV"></span><input type="range" id="ac2N" min="2" max="10" value="5"></label>
+        <label class="field" for="ac2K">묶는 개수 k <span class="mono" id="ac2KV"></span><input type="range" id="ac2K" min="1" max="5" value="2"></label></div>
+      <div class="formula" id="ac2F"></div>
+      <div id="ac2List"></div>
+      <div class="tblwrap"><table class="t" id="ac2All"></table></div>
+    </div>
+  </div>
+  <div class="note warn">항목이 5개만 되어도 가능한 항목 집합이 31개, 항목이 20개면 100만 개가 넘습니다. 그래서 모든 집합을 다 따지지 않고, 자주 나오는 집합(<b>빈발 항목 집합</b>)만 골라 분석합니다. 다음 쪽에서 알아봅시다.</div>
+</div>
+
+<div data-page="aso-c3" data-concept="aso" data-title="지지도와 빈발 항목 집합" hidden>
+  <div class="chead"><h2>지지도와 빈발 항목 집합</h2><p class="key">항목 집합이 전체 트랜잭션 중 얼마나 자주 나오는지가 <b>지지도</b>이고, 지지도가 <b>최소 지지도</b> 이상인 집합이 <b>빈발 항목 집합</b>입니다.</p></div>
+  <div class="scene"><div class="slabel">직접 해 보기</div><p>아래 상품을 눌러 항목 집합을 만들어 보세요. 그 상품을 모두 포함한 주문이 표시되고 지지도가 계산됩니다.</p></div>
   <div class="cgrid wide">
     <div class="cplay"><div class="chips" id="ac2Chips"></div><div class="tblwrap"><table class="t tx" id="ac2Table"></table></div></div>
-    <div class="cexp"><div class="bigout" id="ac2Out"></div>
-      <div class="note">항목이 1개면 1-항목 집합, 2개면 2-항목 집합입니다. 경우의 수가 너무 많으므로 <b>최소 지지도</b>를 넘는 집합(빈발 항목 집합)만 남겨 분석합니다.</div></div>
+    <div class="cexp"><div class="bigout" id="ac2Out"></div></div>
+  </div>
+  <div class="sec"><h3>빈발 항목 집합 찾기</h3>
+    <p>최소 지지도를 정하면 그보다 지지도가 낮은 집합은 버리고, 남은 <b>빈발 항목 집합</b>으로만 규칙을 만듭니다. 또 빈발하지 않은 집합을 포함한 더 큰 집합도 빈발할 수 없으므로 계산할 필요가 없습니다(아프리오리 원리).</p>
+    <div class="cplay">
+      <label class="field" for="ac3Min">최소 지지도 <span class="mono" id="ac3MinV"></span><input type="range" id="ac3Min" min="0.1" max="0.7" step="0.1" value="0.3" style="max-width:300px"></label>
+      <div id="ac3Freq"></div>
+    </div>
   </div>
 </div>
 
-<div data-page="aso-c3" data-concept="aso" data-title="신뢰도와 향상도" hidden>
+<div data-page="aso-c4" data-concept="aso" data-title="세 지표의 공식" hidden>
+  <div class="chead"><h2>지지도, 신뢰도, 향상도 공식</h2><p class="key">세 지표 모두 <b>개수를 세서 나누면</b> 구할 수 있습니다. 규칙 A → B를 예로 공식을 하나씩 익혀 봅시다.</p></div>
+  <div class="scene"><div class="slabel">예시</div><p>패스트푸드 주문 10건에서 규칙 <b>햄버거 → 콜라</b>를 계산합니다. 햄버거가 있는 주문 5건, 콜라가 있는 주문 7건, 둘 다 있는 주문 4건입니다.</p></div>
+  <div class="grid3">
+    <div class="formulacard"><h4>① 지지도 (Support)</h4>
+      <div class="words">A와 B가 <b>함께</b> 들어 있는 트랜잭션의 비율</div>
+      <div class="formula">지지도 = <span class="frac"><span>n(A∩B)</span><span>N</span></span></div>
+      <p class="tiny">n(A∩B): A와 B가 모두 있는 트랜잭션 수, N: 전체 트랜잭션 수</p>
+      <div class="formula">햄버거 → 콜라 : <span class="frac"><span>4</span><span>10</span></span> = <b>0.4</b></div>
+      <p class="tiny">얼마나 <b>자주</b> 일어나는 규칙인지 알려 줍니다. A, B 순서를 바꿔도 값이 같습니다.</p></div>
+    <div class="formulacard"><h4>② 신뢰도 (Confidence)</h4>
+      <div class="words">A가 있는 트랜잭션 중에서 B도 있는 비율</div>
+      <div class="formula">신뢰도 = <span class="frac"><span>n(A∩B)</span><span>n(A)</span></span></div>
+      <p class="tiny">n(A): A가 있는 트랜잭션 수. 분모가 전체 N이 아니라 n(A)입니다.</p>
+      <div class="formula">햄버거 → 콜라 : <span class="frac"><span>4</span><span>5</span></span> = <b>0.8</b></div>
+      <p class="tiny">A가 일어났을 때 B가 일어날 <b>가능성</b>입니다. 콜라 → 햄버거는 4 ⁄ 7 ≈ 0.571로, 방향을 바꾸면 값이 달라집니다.</p></div>
+    <div class="formulacard"><h4>③ 향상도 (Lift)</h4>
+      <div class="words">A가 있을 때 B가 나올 가능성이 원래보다 몇 배인지</div>
+      <div class="formula">향상도 = <span class="frac"><span>P(A∩B)</span><span>P(A) × P(B)</span></span><br>= <span class="frac"><span>신뢰도</span><span>P(B)</span></span></div>
+      <p class="tiny">P(A) = n(A) ⁄ N, P(B) = n(B) ⁄ N, P(A∩B) = 지지도</p>
+      <div class="formula"><span class="frac"><span>0.4</span><span>0.5 × 0.7</span></span> = <span class="frac"><span>0.8</span><span>0.7</span></span> ≈ <b>1.143</b></div>
+      <p class="tiny">1보다 크면 양의 연관, 1이면 관계없음(독립), 1보다 작으면 음의 연관입니다.</p></div>
+  </div>
+  <div class="tblwrap"><table class="t"><tr><th>지표</th><th>분자</th><th>분모</th><th>범위</th><th>무엇을 알려 주나</th></tr>
+    <tr><td><b>지지도</b></td><td>n(A∩B)</td><td>전체 N</td><td>0 ~ 1</td><td>규칙이 얼마나 자주 나타나는가</td></tr>
+    <tr><td><b>신뢰도</b></td><td>n(A∩B)</td><td>n(A)</td><td>0 ~ 1</td><td>A가 있을 때 B도 있을 가능성</td></tr>
+    <tr><td><b>향상도</b></td><td>신뢰도</td><td>P(B)</td><td>0 이상</td><td>A가 B의 가능성을 몇 배로 높이는가</td></tr></table></div>
+</div>
+
+<div data-page="aso-c5" data-concept="aso" data-title="신뢰도와 향상도 체험" hidden>
   <div class="chead"><h2>신뢰도와 향상도</h2><p class="key">규칙 A → B 에서 <b>신뢰도</b>는 A를 산 사람이 B도 살 비율, <b>향상도</b>는 A 때문에 B를 살 가능성이 몇 배 커졌는지입니다.</p></div>
   <div class="row"><label class="field" for="ac3A">선행 항목 A<select id="ac3A"></select></label><span style="font-size:22px;margin-top:14px">→</span><label class="field" for="ac3B">후행 항목 B<select id="ac3B"></select></label><button class="btn sm ghost" id="ac3Swap" style="margin-top:16px">A, B 바꾸기</button></div>
   <div class="cgrid wide">
@@ -745,17 +918,21 @@ table.tx tr.dim td{color:var(--ink3)}
   </div>
 </div>
 
-<div data-page="aso-c4" data-concept="aso" data-title="개념 확인" hidden>
-  <div class="chead"><h2>개념 확인</h2><p class="key">패스트푸드 주문 10건으로 직접 계산해 봅시다.</p></div>
-  
-  
-  
+
+<div data-page="aso-c6" data-concept="aso" data-title="개념 확인" hidden>
+  <div class="chead"><h2>개념 확인</h2><p class="key">아래 패스트푸드 주문 10건을 보고 직접 계산해 봅시다.</p></div>
+  <div class="tblwrap"><table class="t"><tr><th style="width:80px">주문</th><th>항목</th><th style="width:80px">주문</th><th>항목</th></tr>
+      <tr><td class="num">1</td><td>햄버거, 콜라</td><td class="num">6</td><td>햄버거, 샐러드, 아이스크림</td></tr>
+      <tr><td class="num">2</td><td>피자, 콜라, 아이스크림</td><td class="num">7</td><td>햄버거, 콜라</td></tr>
+      <tr><td class="num">3</td><td>햄버거, 콜라, 샐러드</td><td class="num">8</td><td>샐러드, 아이스크림</td></tr>
+      <tr><td class="num">4</td><td>피자, 콜라</td><td class="num">9</td><td>햄버거, 콜라, 아이스크림</td></tr>
+      <tr><td class="num">5</td><td>피자, 샐러드</td><td class="num">10</td><td>피자, 콜라, 샐러드</td></tr></table></div>
 </div>
 
 <!-- ============ 회귀: 시뮬레이터 ============ -->
 <div data-page="reg-sim" hidden>
   <div class="ptitle"><span class="tag">회귀 분석 · 시뮬레이터</span><h2>회귀 모델 시뮬레이터</h2></div>
-  <p class="muted">데이터를 입력하거나 CSV를 불러온 뒤 <b>실행</b>을 누르면 선형, 2차, 지수, 로그 네 가지 회귀 모델을 만들고 결정계수로 비교합니다.</p>
+  <p class="muted">예시 데이터를 고르거나 CSV를 불러오면 바로 선형 회귀와 2차(곡선) 회귀 모델을 만들어 결정계수로 비교합니다. 표의 값을 고친 뒤에는 <b>실행</b>을 누르세요.</p>
   <div class="simgrid">
     <div class="panel">
       <label class="field" for="regSample">예시 데이터
@@ -780,7 +957,7 @@ table.tx tr.dim td{color:var(--ink3)}
       <div class="row" style="justify-content:space-between">
         <h4>회귀 결과</h4>
         <div class="row">
-          <label class="field" for="regShow" style="flex-direction:row;align-items:center;gap:6px">표시 모델<select id="regShow"><option value="best">최적 모델</option><option value="linear">선형</option><option value="quad">2차(곡선)</option><option value="exp">지수</option><option value="log">로그</option></select></label>
+          <label class="field" for="regShow" style="flex-direction:row;align-items:center;gap:6px">표시 모델<select id="regShow"><option value="best">최적 모델</option><option value="linear">선형</option><option value="quad">2차(곡선)</option></select></label>
           <label class="tiny" style="display:flex;gap:5px;align-items:center"><input type="checkbox" id="regResid"> 오차선 보기</label>
         </div>
       </div>
@@ -809,45 +986,6 @@ table.tx tr.dim td{color:var(--ink3)}
     <div class="row" style="margin:10px 0"><label class="field" for="regMY">종속 변수<select id="regMY"></select></label><div id="regMX" class="row"></div></div>
     <div class="grid2"><div class="tblwrap"><table class="t"><thead><tr><th>독립 변수 1개 (단순 회귀)</th><th class="num">R²</th></tr></thead><tbody id="regMSingle"></tbody></table></div>
       <div class="stat hl"><div class="k">선택한 변수로 만든 다중 회귀 R²</div><div class="v" id="regMR2" style="font-size:26px">—</div><div class="tiny" id="regMEq"></div></div></div>
-  </div>
-</div>
-
-
-<!-- ============ 회귀: 오렌지3 ============ -->
-<div data-page="reg-orange" hidden>
-  <div class="ptitle"><span class="tag">회귀 분석 · 오렌지3 실습</span><h2>오렌지3로 회귀 모델 만들기</h2></div>
-  <p class="muted">시뮬레이터에서 확인한 계산을 오렌지3 위젯으로 구현합니다. 단계를 마칠 때마다 체크하면 진행 상황이 이 PC에 저장됩니다.</p>
-  <div class="card sec">
-    <h3>실습 1 · 공부 시간으로 시험 점수 예측하기 (단순 회귀)</h3>
-    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="student_scores.csv">student_scores.csv 내려받기</button><button class="btn sm ghost" data-copy="student_scores.csv">CSV 복사</button></div>
-    <div class="flow"><span class="w data">File</span><span class="arr">→</span><span class="w trans">Data Sampler</span><span class="arr">→</span><span class="w model">Linear Regression</span><span class="arr">/</span><span class="w model">Tree</span><span class="arr">/</span><span class="w model">kNN</span><span class="arr">→</span><span class="w eval">Predictions</span><span class="arr">·</span><span class="w vis">Scatter Plot</span></div>
-    <ul class="tasks" data-tasks="reg1">
-      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b> 위젯으로 student_scores.csv를 불러오고 <kbd>Scores</kbd>의 Role을 <kbd>target</kbd>으로 바꿉니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">02</span><b>Scatter Plot</b>을 연결해 x축 <kbd>Hours</kbd>, y축 <kbd>Scores</kbd>로 데이터 모양을 확인합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">03</span><b>Data Sampler</b>를 연결하고 <kbd>Fixed proportion of data: 70%</kbd>로 학습용과 평가용을 나눕니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">04</span><b>Linear Regression</b>, <b>Tree</b>, <b>kNN</b>(<kbd>Number of neighbors: 5</kbd>)을 Data Sampler에 각각 연결합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">05</span><b>Predictions</b>에 세 모델과 Data Sampler의 <kbd>Remaining Data</kbd>를 연결하고 R², RMSE를 비교합니다.</div></li>
-    </ul>
-    <div class="note ok">기대 결과 · 전체 데이터 기준 선형 회귀는 <span class="mono">y = 9.5572x + 3.0994</span>, R² 약 0.954입니다. 평가용 30%는 무작위로 뽑히므로 오렌지3의 값은 조금씩 다를 수 있습니다. (교과서 예시: Tree R² 약 0.905, kNN R² 약 0.907)</div>
-    <div class="reveal" data-min="15"><b>결과 해석 쓰기</b><textarea placeholder="세 모델의 R²를 비교하고, 공부 시간이 점수를 얼마나 설명하는지 써 보세요."></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>세 모델 모두 R²가 0.9 안팎으로 높아 공부 시간이 시험 점수의 약 90% 이상을 설명합니다. 이 데이터는 점들이 직선 주위에 모여 있어 선형 회귀가 가장 단순하면서도 잘 맞습니다.</div></div>
-  </div>
-  <div class="card sec">
-    <h3>실습 2 · 여러 속성으로 점수 예측하기 (다중 회귀)</h3>
-    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="student_perf.csv">student_perf.csv 내려받기</button><button class="btn sm ghost" data-copy="student_perf.csv">CSV 복사</button></div>
-    <div class="flow"><span class="w data">File</span><span class="arr">→</span><span class="w trans">Select Columns</span><span class="arr">→</span><span class="w model">Linear Regression</span><span class="arr">→</span><span class="w eval">Test and Score</span><span class="arr">·</span><span class="w data">Data Table</span></div>
-    <ul class="tasks" data-tasks="reg2">
-      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 student_perf.csv를 불러오고 <kbd>점수</kbd>를 <kbd>target</kbd>으로 지정합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">02</span><b>Select Columns</b>에서 Features에 <kbd>공부시간</kbd> 하나만 두고 <b>Linear Regression</b>과 <b>Test and Score</b>(<kbd>Cross validation, 5 folds</kbd>)를 연결해 R²를 기록합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">03</span>Features에 <kbd>수면시간</kbd>, <kbd>출석일수</kbd>, <kbd>스마트폰사용</kbd>을 하나씩 더하며 R² 변화를 표로 정리합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">04</span>Linear Regression의 <kbd>Coefficients</kbd> 출력을 <b>Data Table</b>에 연결해 회귀계수의 부호와 크기를 확인합니다.</div></li>
-    </ul>
-    <div class="note ok">기대 결과 · 전체 데이터 기준 공부시간만 쓰면 R² 약 0.80, 네 속성을 모두 쓰면 R² 약 0.97입니다. 시뮬레이터의 <b>다중 회귀 실험</b>에서 같은 값을 먼저 확인할 수 있습니다.</div>
-    <div class="reveal" data-min="15"><b>결과 해석 쓰기</b><textarea placeholder="독립 변수를 늘렸을 때 R²는 어떻게 바뀌었나요? 회귀계수가 음수인 속성은 무엇이었나요?"></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>공부시간 하나만 쓸 때보다 수면시간, 출석일수를 더하면 R²가 올라갑니다. 스마트폰사용의 회귀계수는 음수로, 사용 시간이 길수록 점수가 낮아지는 경향을 보입니다. 단, 종속 변수와 관련이 적은 속성은 더해도 R²가 거의 오르지 않습니다.</div></div>
-  </div>
-  <div class="card sec">
-    <h3>더 해 보기 · 유튜브 조회수 예측</h3>
-    <div class="dlrow"><button class="btn sm soft" data-dl="youtube_views.csv">youtube_views.csv 내려받기</button><button class="btn sm ghost" data-copy="youtube_views.csv">CSV 복사</button></div>
-    <p class="muted" style="font-size:14px">실습 1과 같은 워크플로에서 <kbd>조회수_천회</kbd>를 target으로, <kbd>좋아요수</kbd> 하나로 단순 회귀를 만든 뒤 <kbd>영상길이_분</kbd>, <kbd>구독자수_천명</kbd>, <kbd>댓글수</kbd>를 더해 비교합니다. 좋아요수만으로도 R²가 약 0.99로 매우 높게 나옵니다.</p>
   </div>
 </div>
 
@@ -886,47 +1024,11 @@ table.tx tr.dim td{color:var(--ink3)}
       </div>
       <div class="tblwrap"><table class="t"><thead><tr><th>군집</th><th class="num">데이터 수</th><th class="num" id="cluCxh">중심 x</th><th class="num" id="cluCyh">중심 y</th><th class="num">평균 실루엣</th></tr></thead><tbody id="cluTable"><tr><td colspan="5" class="muted">끝까지 실행하면 군집별 요약이 나타납니다.</td></tr></tbody></table></div>
       <div class="grid2">
-        <div><h4 style="margin-bottom:6px">실루엣 플롯</h4><div class="chartbox sm"><canvas id="cluSilChart" aria-label="실루엣 플롯"></canvas></div></div>
-        <div><h4 style="margin-bottom:6px">k에 따른 SSE와 실루엣 (엘보)</h4><div class="chartbox sm"><canvas id="cluElbow" aria-label="엘보 그래프"></canvas></div></div>
+        <div><h4 style="margin-bottom:6px">실루엣 플롯</h4><div class="chartbox sm"><canvas id="cluSilChart" aria-label="실루엣 플롯"></canvas><div class="chartmsg" id="cluSilMsg">끝까지 실행하면 점마다 실루엣 계수가 막대로 나타납니다.</div></div></div>
+        <div><h4 style="margin-bottom:6px">k에 따른 SSE와 실루엣 (엘보)</h4><div class="chartbox sm"><canvas id="cluElbow" aria-label="엘보 그래프"></canvas></div><div class="tblwrap" style="margin-top:6px"><table class="t" id="cluElbowTbl"></table></div></div>
       </div>
       <div id="cluVerify"></div>
     </div>
-  </div>
-</div>
-
-
-<!-- ============ 군집: 오렌지3 ============ -->
-<div data-page="clu-orange" hidden>
-  <div class="ptitle"><span class="tag">군집 분석 · 오렌지3 실습</span><h2>오렌지3로 군집 모델 만들기</h2></div>
-  <div class="card sec">
-    <h3>실습 1 · Paint Data로 k-평균 원리 익히기</h3>
-    <div class="flow"><span class="w data">Paint Data</span><span class="arr">→</span><span class="w model">k-Means</span><span class="arr">→</span><span class="w vis">Scatter Plot</span><span class="arr">·</span><span class="w trans">Select Rows</span><span class="arr">→</span><span class="w data">Data Table</span></div>
-    <ul class="tasks" data-tasks="clu1">
-      <li><input type="checkbox"><div><span class="sn">01</span><b>Paint Data</b>에서 <kbd>Brush</kbd>로 점 무리 3~4개를 그립니다(약 100개).</div></li>
-      <li><input type="checkbox"><div><span class="sn">02</span><b>k-Means</b>를 연결하고 <kbd>From 2 to 10</kbd>, <kbd>Normalize columns</kbd>를 켭니다. 표에서 실루엣 점수가 가장 높은 k를 확인합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">03</span><b>Scatter Plot</b>에서 <kbd>Color: Cluster</kbd>로 지정해 군집을 색으로 확인합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">04</span><b>Select Rows</b>에서 <kbd>Cluster is C1</kbd> 조건으로 한 군집만 골라 <b>Data Table</b>에서 봅니다.</div></li>
-    </ul>
-    <div class="note">시뮬레이터의 <b>직접 점 찍기</b> 데이터와 같은 활동입니다. 그린 점 무리의 수와 실루엣 점수가 가장 높은 k가 일치하는지 확인해 보세요.</div>
-  </div>
-  <div class="card sec">
-    <h3>실습 2 · 음악 추천 리스트 만들기</h3>
-    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="music_top50.csv">music_top50.csv 내려받기</button><button class="btn sm ghost" data-copy="music_top50.csv">CSV 복사</button></div>
-    <div class="flow"><span class="w data">File</span><span class="arr">→</span><span class="w trans">Select Columns</span><span class="arr">→</span><span class="w model">k-Means</span><span class="arr">→</span><span class="w eval">Silhouette Plot</span><span class="arr">/</span><span class="w vis">Scatter Plot</span><span class="arr">→</span><span class="w trans">Select Rows</span><span class="arr">→</span><span class="w data">Data Table</span></div>
-    <ul class="tasks" data-tasks="clu2">
-      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 데이터를 불러오고 <b>Select Columns</b>에서 <kbd>BeatsPerMinute</kbd>, <kbd>Energy</kbd>만 Features에 둡니다. <kbd>Track</kbd>, <kbd>Artist</kbd>는 Metas로 옮기고 Target은 비웁니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">02</span><b>k-Means</b>를 연결하고 <kbd>Fixed: 3</kbd>, <kbd>Normalize columns</kbd>를 켭니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">03</span><b>Silhouette Plot</b>(<kbd>Distance: Euclidean</kbd>, <kbd>Cluster label: Cluster</kbd>)으로 군집 품질을 확인합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">04</span><b>Scatter Plot</b>에서 x축 BPM, y축 Energy, <kbd>Color: Cluster</kbd>로 템포가 빠르고 에너지가 높은 군집을 찾습니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">05</span><b>Select Rows</b>로 그 군집만 골라 <b>Data Table</b>에서 곡 목록을 추천 리스트로 정리합니다.</div></li>
-    </ul>
-    <div class="note ok">기대 결과 · 정규화 후 k = 3일 때 평균 실루엣 계수 약 0.53, k = 2(약 0.41)나 k = 4(약 0.49)보다 높습니다. 군집 번호(C1, C2, C3)는 실행마다 바뀔 수 있으니 특징으로 군집을 구분하세요.</div>
-    <div class="reveal" data-min="15"><b>결과 해석 쓰기</b><textarea placeholder="세 군집은 각각 어떤 특징의 곡끼리 묶였나요? 신나는 음악 추천 리스트로 쓸 군집은 무엇인가요?"></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>BPM이 빠른 곡 무리(약 150~190), 느리지만 에너지가 높은 곡 무리, 느리고 에너지가 낮은 곡 무리로 나뉩니다. 이 중 BPM과 에너지가 함께 높은 곡이 많은 군집을 신나는 음악 추천 리스트로 쓸 수 있습니다.</div></div>
-  </div>
-  <div class="card sec">
-    <h3>더 해 보기 · 축구 선수 유형 나누기</h3>
-    <div class="dlrow"><button class="btn sm soft" data-dl="soccer_ability.csv">soccer_ability.csv 내려받기</button><button class="btn sm ghost" data-copy="soccer_ability.csv">CSV 복사</button></div>
-    <p class="muted" style="font-size:14px">실습 2와 같은 워크플로에서 <kbd>선수</kbd>는 Metas, <kbd>체력</kbd>과 <kbd>드리블</kbd>을 Features로 두고 k = 3으로 군집화합니다. 평균 실루엣 계수는 약 0.65입니다. 속성을 <kbd>슈팅</kbd>, <kbd>스피드</kbd>로 바꾸거나 k를 바꿔 비교해 보세요.</p>
   </div>
 </div>
 
@@ -952,7 +1054,7 @@ table.tx tr.dim td{color:var(--ink3)}
         <div class="stat hl"><div class="k">연관 규칙</div><div class="v" id="asoR">—</div></div>
       </div>
       <h4>항목별 지지도 <span class="tiny">진한 막대가 최소 지지도 이상(빈발 항목)</span></h4>
-      <div class="chartbox sm"><canvas id="asoChart" aria-label="항목별 지지도 막대그래프"></canvas></div>
+      <div class="chartbox sm"><canvas id="asoChart" aria-label="항목별 지지도 막대그래프"></canvas></div><div class="tblwrap"><table class="t" id="asoItemTbl"></table></div>
       <div class="row" style="justify-content:space-between"><h4>연관 규칙</h4>
         <label class="field" for="asoSort" style="flex-direction:row;align-items:center;gap:6px">정렬<select id="asoSort"><option value="lift">향상도</option><option value="conf">신뢰도</option><option value="sup">지지도</option></select></label></div>
       <div class="tblwrap"><table class="t"><thead><tr><th>규칙 (A → B)</th><th class="num">지지도</th><th class="num">신뢰도</th><th class="num">향상도</th><th>해석</th></tr></thead><tbody id="asoRules"></tbody></table></div>
@@ -964,39 +1066,155 @@ table.tx tr.dim td{color:var(--ink3)}
 </div>
 
 
-<!-- ============ 연관: 오렌지3 ============ -->
-<div data-page="aso-orange" hidden>
-  <div class="ptitle"><span class="tag">연관 분석 · 오렌지3 실습</span><h2>오렌지3로 연관 규칙 찾기</h2></div>
-  <div class="note warn"><b>준비</b> · Association Rules 위젯은 추가 기능입니다. 오렌지3 메뉴 <kbd>Options › Add-ons</kbd>에서 <b>Associate</b>를 체크해 설치하고 오렌지3를 다시 실행하세요.</div>
+<!-- ================= 회귀 오렌지3 ================= -->
+<div data-page="reg-o1" data-orange="reg" data-title="실습 1 · 단순 회귀" hidden>
+  <div class="ptitle"><span class="tag">회귀 분석 · 오렌지3 실습 1</span><h2>공부 시간으로 시험 점수 예측하기</h2></div>
   <div class="card sec">
-    <h3>실습 1 · 마트 영수증으로 마케팅 전략 세우기</h3>
-    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="mart.csv">mart.csv 내려받기</button><button class="btn sm ghost" data-copy="mart.csv">CSV 복사</button></div>
-    <div class="flow"><span class="w data">File</span><span class="arr">→</span><span class="w data">Data Table</span><span class="arr">·</span><span class="w model">Association Rules</span></div>
-    <ul class="tasks" data-tasks="aso1">
-      <li><input type="checkbox"><div><span class="sn">01</span>영수증을 스프레드시트에서 <b>원-핫 인코딩</b>(구매한 항목은 1, 없으면 빈칸)해 mart.csv로 저장합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">02</span><b>File</b>로 불러오고 <b>Data Table</b>로 5건의 트랜잭션을 확인합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">03</span><b>Association Rules</b>를 연결하고 <kbd>Minimal support: 10%</kbd>, <kbd>Minimal confidence: 50%</kbd>로 정합니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">04</span><kbd>Filter rules › Antecedent contains: 삼겹살</kbd>을 입력하고 <kbd>Find Rules</kbd>를 누른 뒤 <kbd>Conf</kbd> 열을 내림차순으로 정렬합니다.</div></li>
+    <h3>실습 1 · 공부 시간으로 시험 점수 예측하기 (단순 회귀)</h3>
+    <p class="muted">문제 상황 · 공부 시간과 시험 점수는 관계가 있을까? 공부 시간(독립 변수 1개)으로 점수를 예측하는 모델 세 가지를 만들고 결정계수로 비교합니다.</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="student_scores.csv">student_scores.csv 내려받기</button><button class="btn sm ghost" data-copy="student_scores.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="reg-o1"></div>
+    <ul class="tasks" data-tasks="reg1">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b> 위젯을 캔버스에 놓고 두 번 눌러 student_scores.csv를 엽니다. 아래 표에서 <kbd>Scores</kbd> 줄의 Role을 <kbd>target</kbd>으로 바꾸고 <kbd>Apply</kbd>를 누릅니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>Scatter Plot</b>을 File에 연결하고 Axis x를 <kbd>Hours</kbd>, Axis y를 <kbd>Scores</kbd>로 골라 점들이 오른쪽 위로 놓이는지 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><b>Data Sampler</b>를 File에 연결하고 <kbd>Fixed proportion of data</kbd>를 <kbd>70 %</kbd>로 맞춘 뒤 <kbd>Sample Data</kbd>를 누릅니다. 25건 중 17~18건이 학습용(Data Sample), 나머지가 평가용(Remaining Data)이 됩니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span><b>Linear Regression</b>, <b>Tree</b>, <b>kNN</b>을 Data Sampler에 각각 연결합니다. 연결선은 기본값인 <kbd>Data Sample → Data</kbd>입니다. kNN은 <kbd>Number of neighbors</kbd>를 <kbd>5</kbd>로 둡니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">05</span><b>Predictions</b>에 세 모델을 연결하고, Data Sampler에서 Predictions로 선을 하나 더 그은 뒤 연결선을 두 번 눌러 <kbd>Remaining Data → Data</kbd>로 바꿉니다. Predictions 아래쪽 표에서 R²와 RMSE를 비교합니다.</div></li>
     </ul>
-    <div class="note ok">기대 결과 · 삼겹살 → 상추 : 지지도 0.4, 신뢰도 0.667, 향상도 1.667 / 삼겹살, 사이다 → 상추 : 신뢰도 1.0. 시뮬레이터에서 마트 데이터를 최소 지지도 0.2로 분석하면 같은 값을 확인할 수 있습니다.</div>
-    <div class="reveal" data-min="15"><b>결과 해석 쓰기</b><textarea placeholder="찾은 규칙을 근거로 마트에서 어떤 마케팅을 할 수 있을지 써 보세요."></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>삼겹살을 산 고객의 약 67%가 상추를 함께 사고 향상도가 1보다 크므로, 삼겹살 매대 옆에 상추를 진열하거나 묶음 할인을 할 수 있습니다. 삼겹살과 사이다를 함께 산 고객은 모두 상추를 샀으므로 세 상품을 묶은 기획전도 생각할 수 있습니다.</div></div>
-  </div>
-  <div class="card sec">
-    <h3>실습 2 · 편의점 장바구니 분석</h3>
-    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="convenience.csv">convenience.csv 내려받기</button><button class="btn sm ghost" data-copy="convenience.csv">CSV 복사</button></div>
-    <div class="flow"><span class="w data">File</span><span class="arr">→</span><span class="w model">Association Rules</span></div>
-    <ul class="tasks" data-tasks="aso2">
-      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 convenience.csv(영수증 14건)를 불러옵니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">02</span><b>Association Rules</b>를 <kbd>Minimal support: 20%</kbd>, <kbd>Minimal confidence: 50%</kbd>로 설정하고 <kbd>Find Rules</kbd>를 누릅니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">03</span><kbd>Lift</kbd> 열을 내림차순으로 정렬해 향상도가 1보다 큰 규칙을 찾습니다.</div></li>
-      <li><input type="checkbox"><div><span class="sn">04</span>최소 지지도를 10%로 낮추면 규칙 수가 어떻게 달라지는지 비교합니다.</div></li>
-    </ul>
-    <div class="note ok">기대 결과 · 컵라면 → 삼각김밥 : 지지도 0.429, 신뢰도 1.0, 향상도 2.0 / 감자칩 → 콜라 : 신뢰도 1.0, 향상도 2.0</div>
-    <div class="reveal" data-min="15"><b>결과 해석 쓰기</b><textarea placeholder="편의점에서 어떤 상품을 가까이 진열하거나 묶음 할인하면 좋을까요?"></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>컵라면을 산 고객은 모두 삼각김밥을 함께 샀고 향상도가 2.0이므로 두 상품을 가까이 진열하거나 세트로 할인할 수 있습니다. 감자칩과 콜라도 같은 방식으로 간식 묶음을 구성할 수 있습니다.</div></div>
+    <div class="note ok">기대 결과 · 전체 데이터 기준 선형 회귀는 <span class="mono">y = 9.5572x + 3.0994</span>, R² 약 0.954입니다. 평가용 30%는 무작위로 뽑히므로 오렌지3의 값은 조금씩 다를 수 있습니다. (교과서 예시: Tree R² 약 0.905, kNN R² 약 0.907)</div>
+    <div class="reveal" data-rid="rev-reg-orange-1" data-min="15" data-prompt="세 모델(Linear Regression, Tree, kNN)의 R²를 비교하고, 공부 시간이 시험 점수를 얼마나 설명하는지 근거를 들어 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>세 모델 모두 R²가 0.9 안팎으로 높아 공부 시간이 시험 점수의 약 90% 이상을 설명합니다. 이 데이터는 점들이 직선 주위에 모여 있어 선형 회귀가 가장 단순하면서도 잘 맞습니다.</div></div>
   </div>
 </div>
 
+<div data-page="reg-o2" data-orange="reg" data-title="실습 2 · 다중 회귀" hidden>
+  <div class="ptitle"><span class="tag">회귀 분석 · 오렌지3 실습 2</span><h2>여러 속성으로 점수 예측하기</h2></div>
+  <div class="card sec">
+    <h3>실습 2 · 여러 속성으로 점수 예측하기 (다중 회귀)</h3>
+    <p class="muted">문제 상황 · 공부 시간 하나보다 수면 시간, 출석 일수, 스마트폰 사용 시간을 함께 보면 점수를 더 정확하게 예측할 수 있을까?</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="student_perf.csv">student_perf.csv 내려받기</button><button class="btn sm ghost" data-copy="student_perf.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="reg-o2"></div>
+    <ul class="tasks" data-tasks="reg2">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 student_perf.csv를 불러오고 <kbd>점수</kbd>의 Role을 <kbd>target</kbd>으로 바꿉니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>Select Columns</b>를 연결하고 Features에 <kbd>공부시간</kbd> 하나만 남깁니다. 나머지 세 속성은 왼쪽 Ignored로 옮깁니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><b>Linear Regression</b>을 Select Columns에 연결하고, <b>Test and Score</b>에 Select Columns(Data)와 Linear Regression(Learner)을 모두 연결합니다. <kbd>Cross validation</kbd>, <kbd>Number of folds: 5</kbd>로 두고 R²를 기록합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span>Select Columns에서 <kbd>수면시간</kbd>, <kbd>출석일수</kbd>, <kbd>스마트폰사용</kbd>을 하나씩 Features로 옮기며 Test and Score의 R² 변화를 표로 정리합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">05</span>Linear Regression에서 <b>Data Table</b>로 선을 잇고 연결선을 <kbd>Coefficients → Data</kbd>로 바꿔 회귀계수의 부호와 크기를 확인합니다.</div></li>
+    </ul>
+    <div class="note ok">기대 결과 · 전체 데이터 기준 공부시간만 쓰면 R² 약 0.80, 네 속성을 모두 쓰면 R² 약 0.97입니다. 시뮬레이터의 <b>다중 회귀 실험</b>에서 같은 값을 먼저 확인할 수 있습니다.</div>
+    <div class="reveal" data-rid="rev-reg-orange-2" data-min="15" data-prompt="독립 변수를 1개에서 4개로 늘렸을 때 R²는 어떻게 바뀌었나요? 회귀계수가 음수인 속성은 무엇이며, 그 뜻은 무엇인지 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>공부시간 하나만 쓸 때보다 수면시간, 출석일수를 더하면 R²가 올라갑니다. 스마트폰사용의 회귀계수는 음수로, 사용 시간이 길수록 점수가 낮아지는 경향을 보입니다. 단, 종속 변수와 관련이 적은 속성은 더해도 R²가 거의 오르지 않습니다.</div></div>
+  </div>
+</div>
 
+<div data-page="reg-o3" data-orange="reg" data-title="더 해 보기 · 유튜브 조회수" hidden>
+  <div class="ptitle"><span class="tag">회귀 분석 · 오렌지3 더 해 보기</span><h2>유튜브 조회수 예측하기</h2></div>
+  <div class="card sec">
+    <h3>더 해 보기 · 유튜브 조회수 예측하기</h3>
+    <p class="muted">문제 상황 · 어떤 영상이 조회수가 높을까? 좋아요 수 하나로 예측한 뒤, 속성을 더해 비교합니다.</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="youtube_views.csv">youtube_views.csv 내려받기</button><button class="btn sm ghost" data-copy="youtube_views.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="reg-o3"></div>
+    <ul class="tasks" data-tasks="reg3">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 불러오고 <kbd>조회수_천회</kbd>를 <kbd>target</kbd>으로 바꿉니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>Select Columns</b>에서 Features에 <kbd>좋아요수</kbd>만 남깁니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span>실습 1과 같이 <b>Data Sampler</b>(70%) → <b>Linear Regression</b>, <b>Tree</b>, <b>kNN</b> → <b>Predictions</b>로 R²를 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span>Select Columns에서 <kbd>영상길이_분</kbd>, <kbd>구독자수_천명</kbd>, <kbd>댓글수</kbd>를 더해 R²가 어떻게 바뀌는지 비교합니다.</div></li>
+    </ul>
+    <div class="note ok">기대 결과 · 좋아요수 하나만으로도 선형 회귀 R²가 약 0.99로 매우 높습니다.</div>
+    <div class="reveal" data-rid="rev-reg-o3-1" data-min="15" data-prompt="좋아요 수 하나만으로 조회수를 얼마나 잘 예측했나요? 속성을 더했을 때 R²의 변화와 그 이유를 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>좋아요 수와 조회수는 함께 늘어나는 관계가 매우 강해 좋아요 수 하나만으로도 R²가 약 0.99입니다. 구독자 수 등을 더하면 조금 더 정확해지지만, 이미 설명력이 높아 차이는 작습니다.</div></div>
+  </div>
+</div>
+
+<!-- ================= 군집 오렌지3 ================= -->
+<div data-page="clu-o1" data-orange="clu" data-title="실습 1 · Paint Data" hidden>
+  <div class="ptitle"><span class="tag">군집 분석 · 오렌지3 실습 1</span><h2>Paint Data로 k-평균 원리 익히기</h2></div>
+  <div class="card sec">
+    <h3>실습 1 · Paint Data로 k-평균(k-means) 원리 익히기</h3>
+    <p class="muted">문제 상황 · 직접 점 무리를 그리고, k-평균이 몇 개의 군집을 찾아내는지 확인합니다.</p>
+    <div class="owf" data-wf="clu-o1"></div>
+    <ul class="tasks" data-tasks="clu1">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>Paint Data</b>를 열고 왼쪽 도구에서 <kbd>Brush</kbd>를 고른 뒤 캔버스에 점 무리 3~4개를 그립니다(약 100개). <b>Data Table</b>을 연결해 x, y 값을 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>k-Means</b>를 연결하고 Number of Clusters를 <kbd>From 2 to 10</kbd>로, <kbd>Normalize columns</kbd>를 켭니다. 오른쪽 표에서 실루엣 점수(Silhouette)가 가장 높은 k를 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><b>Scatter Plot</b>을 k-Means에 연결하고 <kbd>Color: Cluster</kbd>로 지정해 군집을 색으로 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span><b>Select Rows</b>를 k-Means에 연결하고 조건을 <kbd>Cluster</kbd> <kbd>is</kbd> <kbd>C1</kbd>로 정한 뒤 <b>Data Table</b>에서 한 군집만 확인합니다.</div></li>
+    </ul>
+    <div class="note">시뮬레이터의 <b>직접 점 찍기</b> 데이터와 같은 활동입니다. 그린 점 무리의 수와 실루엣 점수가 가장 높은 k가 일치하는지 확인해 보세요.</div>
+    <div class="reveal" data-rid="rev-clu-o1-1" data-min="15" data-prompt="내가 그린 점 무리의 수와 실루엣 점수가 가장 높은 k는 같았나요? 같거나 달랐던 이유를 실루엣 점수를 근거로 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>점 무리 3개를 뚜렷이 떨어뜨려 그렸더니 k = 3에서 실루엣 점수가 가장 높았습니다. 무리끼리 가깝게 그리면 경계의 점들이 섞여 실루엣 점수가 낮아지고, 다른 k가 선택될 수도 있습니다.</div></div>
+  </div>
+</div>
+
+<div data-page="clu-o2" data-orange="clu" data-title="실습 2 · 음악 추천" hidden>
+  <div class="ptitle"><span class="tag">군집 분석 · 오렌지3 실습 2</span><h2>음악 추천 리스트 만들기</h2></div>
+  <div class="card sec">
+    <h3>실습 2 · 음악 추천 리스트 만들기</h3>
+    <p class="muted">문제 상황 · 인기 차트 50곡을 템포(BPM)와 에너지로 묶어, 신나는 노래만 모은 추천 리스트를 만듭니다.</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="music_top50.csv">music_top50.csv 내려받기</button><button class="btn sm ghost" data-copy="music_top50.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="clu-o2"></div>
+    <ul class="tasks" data-tasks="clu2">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 데이터를 불러오고 <b>Select Columns</b>에서 <kbd>BeatsPerMinute</kbd>, <kbd>Energy</kbd>만 Features에 둡니다. <kbd>Track</kbd>, <kbd>Artist</kbd>는 Metas로 옮기고 Target은 비웁니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>k-Means</b>를 연결하고 <kbd>Fixed: 3</kbd>, <kbd>Normalize columns</kbd>를 켭니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><b>Silhouette Plot</b>을 연결해 <kbd>Distance: Euclidean</kbd>, <kbd>Cluster label: Cluster</kbd>로 군집 품질을 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span><b>Scatter Plot</b>에서 x축 BeatsPerMinute, y축 Energy, <kbd>Color: Cluster</kbd>로 템포가 빠르고 에너지가 높은 군집을 찾습니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">05</span><b>Select Rows</b>로 그 군집만 골라 <b>Data Table</b>에서 곡 목록을 추천 리스트로 정리합니다.</div></li>
+    </ul>
+    <div class="note ok">기대 결과 · 정규화 후 k = 3일 때 평균 실루엣 계수 약 0.53으로 k = 2(약 0.41)나 k = 4(약 0.49)보다 높습니다. 군집 번호(C1, C2, C3)는 실행마다 바뀔 수 있으니 특징으로 군집을 구분하세요.</div>
+    <div class="reveal" data-rid="rev-clu-orange-1" data-min="15" data-prompt="세 군집은 각각 어떤 특징의 곡끼리 묶였나요? 신나는 음악 추천 리스트로 쓸 군집과 그 근거(BPM, Energy, 실루엣 계수)를 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>BPM이 빠른 곡 무리(약 150~190), 느리지만 에너지가 높은 곡 무리, 느리고 에너지가 낮은 곡 무리로 나뉩니다. 이 중 BPM과 에너지가 함께 높은 곡이 많은 군집을 신나는 음악 추천 리스트로 쓸 수 있습니다.</div></div>
+  </div>
+</div>
+
+<div data-page="clu-o3" data-orange="clu" data-title="더 해 보기 · 축구 선수 유형" hidden>
+  <div class="ptitle"><span class="tag">군집 분석 · 오렌지3 더 해 보기</span><h2>축구 선수 유형 나누기</h2></div>
+  <div class="card sec">
+    <h3>더 해 보기 · 축구 선수 유형 나누기</h3>
+    <p class="muted">문제 상황 · 선수 30명을 능력치로 몇 가지 유형으로 나누어 맞춤 훈련 프로그램을 만들 수 있을까?</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="soccer_ability.csv">soccer_ability.csv 내려받기</button><button class="btn sm ghost" data-copy="soccer_ability.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="clu-o3"></div>
+    <ul class="tasks" data-tasks="clu3">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 불러온 뒤 <b>Select Columns</b>에서 <kbd>선수</kbd>는 Metas, <kbd>체력</kbd>과 <kbd>드리블</kbd>은 Features로 둡니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>k-Means</b>를 <kbd>Fixed: 3</kbd>, <kbd>Normalize columns</kbd>로 설정합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><b>Silhouette Plot</b>과 <b>Scatter Plot</b>(Color: Cluster)으로 군집을 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span>Features를 <kbd>슈팅</kbd>, <kbd>스피드</kbd>로 바꾸거나 k를 2, 4로 바꿔 군집이 어떻게 달라지는지 비교합니다.</div></li>
+    </ul>
+    <div class="note ok">기대 결과 · 체력과 드리블, k = 3일 때 평균 실루엣 계수는 약 0.65입니다.</div>
+    <div class="reveal" data-rid="rev-clu-o3-1" data-min="15" data-prompt="체력과 드리블로 군집화하면 선수들이 어떤 유형으로 나뉘나요? 각 군집의 특징과 맞춤 훈련 방향을 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>체력이 높고 드리블이 낮은 수비형, 드리블이 높은 공격형, 둘 다 중간인 균형형으로 나뉩니다. 수비형은 볼 다루기 훈련을, 공격형은 체력 훈련을 보강하는 식으로 군집별 훈련을 설계할 수 있습니다.</div></div>
+  </div>
+</div>
+
+<!-- ================= 연관 오렌지3 ================= -->
+<div data-page="aso-o1" data-orange="aso" data-title="실습 1 · 마트 영수증" hidden>
+  <div class="ptitle"><span class="tag">연관 분석 · 오렌지3 실습 1</span><h2>마트 영수증으로 마케팅 전략 세우기</h2></div>
+  <div class="note warn"><b>준비</b> · Association Rules 위젯은 추가 기능입니다. 오렌지3 메뉴 <kbd>Options › Add-ons</kbd>에서 <b>Associate</b>를 체크해 설치하고 오렌지3를 다시 실행하세요.</div>
+  <div class="card sec">
+    <h3>실습 1 · 마트 영수증으로 마케팅 전략 세우기</h3>
+    <p class="muted">문제 상황 · 마트 영수증 5건에서 삼겹살과 함께 팔리는 상품을 찾아 진열과 할인 전략을 세웁니다.</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="mart.csv">mart.csv 내려받기</button><button class="btn sm ghost" data-copy="mart.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="aso-o1"></div>
+    <ul class="tasks" data-tasks="aso1">
+      <li><input type="checkbox"><div><span class="sn">01</span>영수증을 스프레드시트에서 <b>원-핫 인코딩</b>(구매한 항목은 1, 없으면 빈칸)해 mart.csv로 저장합니다. 내려받은 파일을 써도 됩니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>File</b>로 불러오고 <b>Data Table</b>로 5건의 트랜잭션을 확인합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><b>Association Rules</b>를 File에 연결하고 <kbd>Minimal support: 10 %</kbd>, <kbd>Minimal confidence: 50 %</kbd>로 정합니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span><kbd>Filter rules › Antecedent › Contains: 삼겹살</kbd>을 입력하고 <kbd>Find Rules</kbd>를 누른 뒤 <kbd>Conf</kbd> 열 머리를 눌러 내림차순으로 정렬합니다.</div></li>
+    </ul>
+    <div class="note ok">기대 결과 · 삼겹살 → 상추 : 지지도 0.4, 신뢰도 0.667, 향상도 1.667 / 삼겹살, 사이다 → 상추 : 신뢰도 1.0. 시뮬레이터에서 마트 데이터를 최소 지지도 0.2로 분석하면 같은 값을 확인할 수 있습니다.</div>
+    <div class="reveal" data-rid="rev-aso-orange-1" data-min="15" data-prompt="찾은 규칙 중 지지도, 신뢰도, 향상도가 높은 규칙은 무엇인가요? 그 값을 근거로 마트에서 할 수 있는 마케팅 방법을 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>삼겹살을 산 고객의 약 67%가 상추를 함께 사고 향상도가 1보다 크므로, 삼겹살 매대 옆에 상추를 진열하거나 묶음 할인을 할 수 있습니다. 삼겹살과 사이다를 함께 산 고객은 모두 상추를 샀으므로 세 상품을 묶은 기획전도 생각할 수 있습니다.</div></div>
+  </div>
+</div>
+
+<div data-page="aso-o2" data-orange="aso" data-title="실습 2 · 편의점 장바구니" hidden>
+  <div class="ptitle"><span class="tag">연관 분석 · 오렌지3 실습 2</span><h2>편의점 장바구니 분석</h2></div>
+  <div class="card sec">
+    <h3>실습 2 · 편의점 장바구니 분석</h3>
+    <p class="muted">문제 상황 · 편의점에서 어떤 상품을 가까이 진열하거나 묶음 할인하면 좋을까?</p>
+    <div class="dlrow"><span class="tiny">데이터</span><button class="btn sm soft" data-dl="convenience.csv">convenience.csv 내려받기</button><button class="btn sm ghost" data-copy="convenience.csv">CSV 복사</button></div>
+    <div class="owf" data-wf="aso-o2"></div>
+    <ul class="tasks" data-tasks="aso2">
+      <li><input type="checkbox"><div><span class="sn">01</span><b>File</b>로 convenience.csv(영수증 14건)를 불러옵니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">02</span><b>Association Rules</b>를 <kbd>Minimal support: 20 %</kbd>, <kbd>Minimal confidence: 50 %</kbd>로 설정하고 <kbd>Find Rules</kbd>를 누릅니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">03</span><kbd>Lift</kbd> 열 머리를 눌러 내림차순으로 정렬해 향상도가 1보다 큰 규칙을 찾습니다.</div></li>
+      <li><input type="checkbox"><div><span class="sn">04</span>최소 지지도를 10%로 낮추면 규칙 수가 어떻게 달라지는지 비교합니다.</div></li>
+    </ul>
+    <div class="note ok">기대 결과 · 컵라면 → 삼각김밥 : 지지도 0.429, 신뢰도 1.0, 향상도 2.0 / 감자칩 → 콜라 : 신뢰도 1.0, 향상도 2.0</div>
+    <div class="reveal" data-rid="rev-aso-orange-2" data-min="15" data-prompt="향상도가 1보다 큰 규칙을 골라 지지도, 신뢰도, 향상도 값을 쓰고, 편의점에서 어떤 상품을 가까이 진열하거나 묶음 할인하면 좋을지 써 보세요."><b>결과 해석 쓰기</b><textarea></textarea><button class="btn sm ghost" disabled>예시 해석 보기</button><div class="note" hidden>컵라면을 산 고객은 모두 삼각김밥을 함께 샀고 향상도가 2.0이므로 두 상품을 가까이 진열하거나 세트로 할인할 수 있습니다. 감자칩과 콜라도 같은 방식으로 간식 묶음을 구성할 수 있습니다.</div></div>
+  </div>
+</div>
 
 <div data-page="project" hidden>
       <div class="sec"><h3>어떤 분석 방법을 쓸까?</h3>
@@ -1110,7 +1328,7 @@ E.logFit = function(x,y){
   return {name:'로그',key:'log',a:l.a,b:l.b,f:t=>l.a*Math.log(t)+l.b,eq:`y = ${E.f(l.a)} · ln(x) ${E.sg(l.b)}`};
 };
 E.fitAll = function(x,y){
-  return [E.linFit(x,y),E.quadFit(x,y),E.expFit(x,y),E.logFit(x,y)].filter(Boolean).map(m=>{m.m=E.metrics(y,x.map(m.f));return m;});
+  return [E.linFit(x,y),E.quadFit(x,y)].filter(Boolean).map(m=>{m.m=E.metrics(y,x.map(m.f));return m;});
 };
 /* 다중 선형 회귀 (정규방정식) */
 E.multiFit = function(X,y){
@@ -1195,7 +1413,7 @@ E.apriori = function(T,minSup,minConf,maxK=3){
 
 const SAMPLES = {"student_scores.csv":"Hours,Scores\n2.5,21\n5.1,47\n3.2,27\n8.5,75\n3.5,30\n1.5,20\n9.2,88\n5.5,60\n8.3,81\n2.7,25\n7.7,85\n5.9,62\n4.5,41\n3.3,42\n1.1,17\n8.9,95\n2.5,30\n1.9,24\n6.1,67\n7.4,69\n2.7,30\n4.8,54\n3.8,35\n6.9,76\n7.8,74\n","student_perf.csv":"공부시간,수면시간,출석일수,스마트폰사용,점수\n4.3,6.8,19,3.0,56\n2.1,8.0,19,4.0,41\n1.3,5.5,13,3.5,27\n5.9,7.0,18,5.8,55\n5.7,4.8,12,5.1,40\n0.8,8.4,12,4.8,19\n5.5,5.0,15,4.0,49\n6.1,6.3,16,2.7,60\n8.4,4.4,16,2.2,69\n3.0,4.4,13,2.7,37\n3.8,8.8,12,1.7,52\n0.9,5.9,18,2.8,29\n2.2,7.4,17,1.0,41\n8.7,7.8,13,1.2,81\n0.6,6.3,19,1.5,33\n4.3,5.0,14,2.8,43\n3.9,9.0,12,2.0,53\n7.3,5.5,12,1.7,63\n7.8,7.2,13,0.7,70\n4.3,4.0,17,5.1,38\n1.1,5.0,15,0.6,29\n5.8,4.6,19,5.1,48\n3.8,7.1,16,5.5,43\n2.6,4.9,20,1.6,47\n8.0,7.0,18,0.8,76\n4.9,5.3,18,1.9,58\n5.6,5.5,14,5.6,50\n1.6,6.4,13,2.0,35\n2.2,4.1,16,2.8,29\n0.9,5.4,20,3.6,24\n3.6,8.5,17,4.1,48\n5.5,4.7,12,5.6,41\n","youtube_views.csv":"영상길이_분,구독자수_천명,좋아요수,댓글수,조회수_천회\n15.3,325,272,16,346\n4.4,203,101,18,125\n3.6,258,292,24,341\n23.7,321,418,79,502\n7.6,126,66,8,114\n13.1,142,175,29,216\n20.6,231,262,36,334\n19.7,428,524,70,599\n9.2,169,131,18,165\n17.0,78,68,12,116\n15.6,254,193,17,258\n15.6,345,197,14,279\n19.8,133,58,2,110\n18.0,367,258,19,351\n6.3,474,308,49,383\n8.3,212,266,41,297\n22.5,180,201,21,262\n4.5,466,330,48,395\n10.3,391,551,100,620\n10.4,371,320,38,377\n10.7,398,196,35,279\n16.1,172,127,16,170\n11.8,294,319,28,388\n13.1,452,613,33,693\n18.6,236,145,23,226\n11.8,178,63,10,124\n23.1,467,388,70,489\n11.1,381,177,23,248\n10.6,133,123,17,166\n4.0,336,452,64,503\n11.2,496,357,23,447\n8.2,19,16,1,40\n24.7,210,261,42,328\n12.2,268,149,21,212\n","music_top50.csv":"Track,Artist,BeatsPerMinute,Energy\nSenorita,Shawn Mendes,117,55\nChina,Anuel AA,105,81\nboyfriend,Ariana Grande,190,55\nBeautiful People,Ed Sheeran,93,65\nGoodbyes,Post Malone,150,65\nI Don't Care,Ed Sheeran,102,84\nRansom,Lil Tecca,180,64\nHow Do You Sleep?,Sam Smith,111,68\nOld Town Road,Lil Nas X,136,62\nbad guy,Billie Eilish,135,43\nCallaita,Bad Bunny,176,62\nLoco Contigo,DJ Snake,96,71\nSomeone You Loved,Lewis Capaldi,110,41\nOtro Trago,Sech,176,65\nMoney In The Grave,Drake,101,50\nNo Guidance,Chris Brown,93,45\nLA CANCION,J Balvin,176,65\n Me gusta,Anitta,97,79\nSunflower,Post Malone,90,48\nLalala,Y2K,130,39\nTruth Hurts,Lizzo,158,62\nPiece Of Your Heart,MEDUZA,124,74\nPanini,Lil Nas X,154,59\nNo Me Conoce,Jhay Cortez,92,79\nSoltera,Lunay,92,78\nbad guy 2,Billie,120,45\nCallaita2,Bad,100,60\nAntisocial,Travis Scott,152,82\nSucker,Jonas Brothers,138,73\n\"fuck, i'm lonely\",Lauv,95,54\nHigher Love,Kygo,104,68\n11 Minutes,Yungblud,150,75\nCon Calma,Daddy Yankee,94,86\nQUE PRETENDES,J Balvin,93,79\nTakeaway,The Chainsmokers,164,52\nSe Rebela,Manuel Turizo,176,60\nOtro Trago Remix,Sech,176,65\nNunca Es Suficiente,Los Angeles Azules,88,60\nSummer Days,Martin Garrix,114,52\nLa Plena,J Balvin,90,80\nVete,Bad Bunny,176,63\nLoco,Beret,172,73\nNe Me Quitte Pas,Maluma,93,81\nIf I Can't Have You,Shawn Mendes,124,82\nDance Monkey,Tones and I,98,59\nIt's You,Ali Gatie,96,42\nCross Me,Ed Sheeran,95,68\nRewrite The Stars,James Arthur,151,53\nOnly Human,Jonas Brothers,95,68\nNever Really Over,Katy Perry,100,88\n","soccer_ability.csv":"선수,체력,드리블,슈팅,스피드\n선수01,89,45,41,62\n선수02,91,52,54,63\n선수03,90,54,48,61\n선수04,97,48,47,59\n선수05,92,58,36,52\n선수06,89,51,48,46\n선수07,89,52,49,58\n선수08,86,54,46,55\n선수09,92,61,50,66\n선수10,85,49,58,61\n선수11,46,84,78,88\n선수12,53,80,77,79\n선수13,65,89,87,85\n선수14,59,85,79,86\n선수15,58,87,86,83\n선수16,62,89,89,92\n선수17,67,92,81,91\n선수18,57,86,89,81\n선수19,55,80,83,83\n선수20,60,88,74,85\n선수21,81,77,68,72\n선수22,80,80,67,81\n선수23,72,70,68,74\n선수24,75,71,68,76\n선수25,83,72,68,83\n선수26,76,71,77,73\n선수27,75,69,75,80\n선수28,73,82,73,78\n선수29,69,70,74,76\n선수30,73,67,74,77\n","fastfood.csv":"transaction,items\n1,햄버거;콜라\n2,피자;콜라;아이스크림\n3,햄버거;콜라;샐러드\n4,피자;콜라\n5,피자;샐러드\n6,햄버거;샐러드;아이스크림\n7,햄버거;콜라\n8,샐러드;아이스크림\n9,햄버거;콜라;아이스크림\n10,피자;콜라;샐러드\n","mart.csv":"삼겹살,상추,사이다,깻잎,닭고기,사워타올,콜라\n1,1,,,,,\n1,1,1,,,,\n1,,,1,,,\n,,,,1,1,\n,,1,,1,,1\n","convenience.csv":"삼각김밥,컵라면,생수,콜라,초코바,아이스크림,우유,감자칩\n1,1,,,,,,\n1,1,,1,,,,\n,,,1,1,,,1\n1,1,1,,,,,\n,,,1,,1,,\n1,1,,,,,,\n,,,,1,,1,\n,,,1,,,,1\n1,1,,1,,,,\n,,1,,,1,,\n,,,1,1,,,1\n1,1,,,,,,\n1,,,,1,,1,\n,,,1,1,,,\n","brake.csv":"속도_kmh,제동거리_m\n20,7.1\n30,10.8\n40,18.3\n50,24.2\n60,34.5\n70,42.6\n80,55.3\n90,65.9\n100,80.8\n"};
 const META = {"reg":{"scores":{"file":"student_scores.csv","x":"Hours","y":"Scores","label":"공부 시간 → 시험 점수"},"brake":{"file":"brake.csv","x":"속도_kmh","y":"제동거리_m","label":"자동차 속도 → 제동 거리 (곡선, 가상 데이터)"},"youtube":{"file":"youtube_views.csv","x":"좋아요수","y":"조회수_천회","label":"좋아요 수 → 유튜브 조회수"},"perf":{"file":"student_perf.csv","x":"공부시간","y":"점수","label":"학생 생활 데이터 (다중 회귀 실험)"}},"clu":{"music":{"file":"music_top50.csv","x":"BeatsPerMinute","y":"Energy","k":3,"label":"인기 음악 BPM · 에너지 (50곡)"},"soccer":{"file":"soccer_ability.csv","x":"체력","y":"드리블","k":3,"label":"축구 선수 체력 · 드리블 (30명)"},"paint":{"paint":true,"points":[[12.9,74.6],[33.7,67.6],[26.8,69.5],[26.8,72.6],[32.3,68.7],[30.7,69.6],[18.8,66],[23.7,75.2],[33.2,69.8],[28.9,67.2],[28.5,55.4],[17.7,65.4],[69.3,69.6],[69.1,75],[71.8,76.2],[71.1,66],[67,89.2],[71.2,77.4],[66,73.7],[63.8,67.3],[74.6,74.1],[67,70.9],[77,88.8],[71.8,77.2],[53.4,27.2],[49.8,24.4],[53.5,30.5],[50.6,31.9],[50.5,22.6],[58.9,25.4],[47.1,28.4],[49.7,27.2],[54.8,22.9],[45.9,19.7],[48.5,22.2],[36.1,34.4]],"k":3,"label":"직접 점 찍기 (Paint Data처럼)"}},"aso":{"fastfood":{"file":"fastfood.csv","sup":0.3,"conf":0.5,"label":"패스트푸드 주문 10건 (교과서)"},"mart":{"file":"mart.csv","sup":0.2,"conf":0.5,"label":"마트 영수증 5건 (교과서)"},"convenience":{"file":"convenience.csv","sup":0.2,"conf":0.5,"label":"편의점 영수증 14건"}}};
-const VERIFY = {"reg":{"scores":{"models":[{"key":"linear","name":"선형","eq":"y = 9.5572x + 3.0994","r2":0.953696},{"key":"quad","name":"2차(곡선)","eq":"y = 0.0208x² + 9.3398x + 3.5401","r2":0.953715},{"key":"exp","name":"지수","eq":"y = 16.1463 · e^(0.2039x)","r2":0.900523},{"key":"log","name":"로그","eq":"y = 39.0043 · ln(x) − 6.0811","r2":0.873372}],"lin":{"mae":4.7796320634870835,"mse":27.14529477266668,"rmse":5.210114660222621}},"brake":{"models":[{"key":"linear","name":"선형","eq":"y = 0.9208x − 17.5278","r2":0.97549},{"key":"quad","name":"2차(곡선)","eq":"y = 0.0063x² + 0.1628x + 1.0024","r2":0.999056},{"key":"exp","name":"지수","eq":"y = 4.834 · e^(0.0299x)","r2":0.938146},{"key":"log","name":"로그","eq":"y = 44.2777 · ln(x) − 138.54","r2":0.864956}],"lin":{"mae":3.046913580246913,"mse":14.203487654320984,"rmse":3.7687514715514188}},"youtube":{"models":[{"key":"linear","name":"선형","eq":"y = 1.0681x + 45.7531","r2":0.988832},{"key":"quad","name":"2차(곡선)","eq":"y = -0.0002x² + 1.1888x + 32.7785","r2":0.989947},{"key":"exp","name":"지수","eq":"y = 104.43 · e^(0.0038x)","r2":0.693669},{"key":"log","name":"로그","eq":"y = 187.91 · ln(x) − 683.57","r2":0.826532}],"lin":{"mae":13.703873851629725,"mse":274.1759933393477,"rmse":16.55826057710615}},"perf":{"models":[{"key":"linear","name":"선형","eq":"y = 5.6499x + 22.9808","r2":0.803522},{"key":"quad","name":"2차(곡선)","eq":"y = 0.2005x² + 3.8844x + 25.724","r2":0.80911},{"key":"exp","name":"지수","eq":"y = 26.1757 · e^(0.1249x)","r2":0.807295},{"key":"log","name":"로그","eq":"y = 16.7713 · ln(x) + 26.3753","r2":0.708366}],"lin":{"mae":5.6298679327894305,"mse":43.95880989951362,"rmse":6.630144033089599}}},"clu":{"music":{"byK":[{"k":2,"sse":55.756559,"sil":0.408715},{"k":3,"sse":23.724856,"sil":0.531214},{"k":4,"sse":17.772248,"sil":0.493823},{"k":5,"sse":12.584883,"sil":0.509596},{"k":6,"sse":9.887375,"sil":0.494782}],"bestK":3},"soccer":{"byK":[{"k":2,"sse":18.043015,"sil":0.597385},{"k":3,"sse":5.864995,"sil":0.646587},{"k":4,"sse":4.352726,"sil":0.603869},{"k":5,"sse":3.161599,"sil":0.57552},{"k":6,"sse":2.508212,"sil":0.482878}],"bestK":3},"paint":{"byK":[{"k":2,"sse":35.980826,"sil":0.541843},{"k":3,"sse":5.023521,"sil":0.787671},{"k":4,"sse":3.909429,"sil":0.679349},{"k":5,"sse":2.999412,"sil":0.599122},{"k":6,"sse":2.26273,"sil":0.527723}],"bestK":3}},"aso":{"fastfood":{"sup":0.3,"conf":0.5,"count":3,"rules":[{"A":["햄버거"],"B":["콜라"],"sup":0.4,"conf":0.8,"lift":1.142857142857143},{"A":["콜라"],"B":["햄버거"],"sup":0.4,"conf":0.5714285714285715,"lift":1.142857142857143},{"A":["피자"],"B":["콜라"],"sup":0.3,"conf":0.7499999999999999,"lift":1.0714285714285714}]},"mart":{"sup":0.2,"conf":0.5,"count":25,"rules":[{"A":["콜라"],"B":["닭고기","사이다"],"sup":0.2,"conf":1,"lift":4.999999999999999},{"A":["닭고기","사이다"],"B":["콜라"],"sup":0.2,"conf":1,"lift":4.999999999999999},{"A":["사워타올"],"B":["닭고기"],"sup":0.2,"conf":1,"lift":2.4999999999999996},{"A":["콜라"],"B":["닭고기"],"sup":0.2,"conf":1,"lift":2.4999999999999996}]},"convenience":{"sup":0.2,"conf":0.5,"count":4,"rules":[{"A":["컵라면"],"B":["삼각김밥"],"sup":0.42857142857142855,"conf":1,"lift":2},{"A":["감자칩"],"B":["콜라"],"sup":0.21428571428571427,"conf":1,"lift":2},{"A":["삼각김밥"],"B":["컵라면"],"sup":0.42857142857142855,"conf":0.8571428571428571,"lift":2},{"A":["초코바"],"B":["콜라"],"sup":0.21428571428571427,"conf":0.6,"lift":1.2}]}}};
+const VERIFY = {"reg":{"scores":{"models":[{"key":"linear","name":"선형","eq":"y = 9.5572x + 3.0994","r2":0.953696},{"key":"quad","name":"2차(곡선)","eq":"y = 0.0208x² + 9.3398x + 3.5401","r2":0.953715}],"lin":{"mae":4.7796320634870835,"mse":27.14529477266668,"rmse":5.210114660222621}},"brake":{"models":[{"key":"linear","name":"선형","eq":"y = 0.9208x − 17.5278","r2":0.97549},{"key":"quad","name":"2차(곡선)","eq":"y = 0.0063x² + 0.1628x + 1.0024","r2":0.999056}],"lin":{"mae":3.046913580246913,"mse":14.203487654320984,"rmse":3.7687514715514188}},"youtube":{"models":[{"key":"linear","name":"선형","eq":"y = 1.0681x + 45.7531","r2":0.988832},{"key":"quad","name":"2차(곡선)","eq":"y = -0.0002x² + 1.1888x + 32.7785","r2":0.989947}],"lin":{"mae":13.703873851629725,"mse":274.1759933393477,"rmse":16.55826057710615}},"perf":{"models":[{"key":"linear","name":"선형","eq":"y = 5.6499x + 22.9808","r2":0.803522},{"key":"quad","name":"2차(곡선)","eq":"y = 0.2005x² + 3.8844x + 25.724","r2":0.80911}],"lin":{"mae":5.6298679327894305,"mse":43.95880989951362,"rmse":6.630144033089599}}},"clu":{"music":{"byK":[{"k":2,"sse":55.756559,"sil":0.408715},{"k":3,"sse":23.724856,"sil":0.531214},{"k":4,"sse":17.772248,"sil":0.493823},{"k":5,"sse":12.584883,"sil":0.509596},{"k":6,"sse":9.887375,"sil":0.494782}],"bestK":3},"soccer":{"byK":[{"k":2,"sse":18.043015,"sil":0.597385},{"k":3,"sse":5.864995,"sil":0.646587},{"k":4,"sse":4.352726,"sil":0.603869},{"k":5,"sse":3.161599,"sil":0.57552},{"k":6,"sse":2.508212,"sil":0.482878}],"bestK":3},"paint":{"byK":[{"k":2,"sse":35.980826,"sil":0.541843},{"k":3,"sse":5.023521,"sil":0.787671},{"k":4,"sse":3.909429,"sil":0.679349},{"k":5,"sse":2.999412,"sil":0.599122},{"k":6,"sse":2.26273,"sil":0.527723}],"bestK":3}},"aso":{"fastfood":{"sup":0.3,"conf":0.5,"count":3,"rules":[{"A":["햄버거"],"B":["콜라"],"sup":0.4,"conf":0.8,"lift":1.142857142857143},{"A":["콜라"],"B":["햄버거"],"sup":0.4,"conf":0.5714285714285715,"lift":1.142857142857143},{"A":["피자"],"B":["콜라"],"sup":0.3,"conf":0.7499999999999999,"lift":1.0714285714285714}]},"mart":{"sup":0.2,"conf":0.5,"count":25,"rules":[{"A":["콜라"],"B":["닭고기","사이다"],"sup":0.2,"conf":1,"lift":4.999999999999999},{"A":["닭고기","사이다"],"B":["콜라"],"sup":0.2,"conf":1,"lift":4.999999999999999},{"A":["사워타올"],"B":["닭고기"],"sup":0.2,"conf":1,"lift":2.4999999999999996},{"A":["콜라"],"B":["닭고기"],"sup":0.2,"conf":1,"lift":2.4999999999999996}]},"convenience":{"sup":0.2,"conf":0.5,"count":4,"rules":[{"A":["컵라면"],"B":["삼각김밥"],"sup":0.42857142857142855,"conf":1,"lift":2},{"A":["감자칩"],"B":["콜라"],"sup":0.21428571428571427,"conf":1,"lift":2},{"A":["삼각김밥"],"B":["컵라면"],"sup":0.42857142857142855,"conf":0.8571428571428571,"lift":2},{"A":["초코바"],"B":["콜라"],"sup":0.21428571428571427,"conf":0.6,"lift":1.2}]}}};
 /* ===================== 공통 ===================== */
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -1263,7 +1481,7 @@ const REC = { mode: 'pending', user: null, items: {}, quizzes: [], fb: {}, teach
 const BR = { outbox: [], key: null, chat: {} };
 const uidGen = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 function stSend(type, extra) { try { window.parent.postMessage({ isStreamlitMessage: true, type, ...extra }, '*'); } catch (e) {} }
-function setHeight() { stSend('streamlit:setFrameHeight', { height: Math.max(700, Math.round(window.innerHeight || 900)) }); }
+function setHeight() { let h = 0; try { h = window.parent.innerHeight - 70; } catch (e) {} stSend('streamlit:setFrameHeight', { height: Math.max(640, Math.round(h || window.innerHeight || 900)) }); }
 
 window.addEventListener('message', e => { const d = e.data; if (d && d.type === 'streamlit:render') onArgs(d.args || {}); });
 stSend('streamlit:componentReady', { apiVersion: 1 });
@@ -1323,11 +1541,11 @@ const CHECKS = {
     ['c', '기온과 요일로 편의점 아이스크림 판매량을 예측하려고 합니다. 어떤 회귀일까요?', ['단순 선형 회귀', '다중 선형 회귀', '로지스틱 회귀'], 1, '독립 변수가 기온과 요일 두 개이므로 다중 선형 회귀입니다.'],
     ['c', '기상 시각으로 오늘 지각할지 안 할지를 예측하려고 합니다. 어떤 회귀일까요?', ['단순 선형 회귀', '다중 선형 회귀', '로지스틱 회귀'], 2, '결과가 "지각한다, 안 한다" 둘 중 하나이므로 로지스틱 회귀를 씁니다.']],
   'reg-c3': [
-    ['n', 'x값이 1, 5, 6일 때 x̄(x의 평균)는?', 4, 0, '(1 + 5 + 6) ⁄ 3 = 12 ⁄ 3 = 4입니다.'],
+    ['n', 'x값이 1, 5, 6일 때 x의 평균(엑스 바)은?', 4, 0, '(1 + 5 + 6) ⁄ 3 = 12 ⁄ 3 = 4입니다.'],
     ['n', 'y값이 2, 3, 5일 때 Σy는?', 10, 0, 'Σ는 모두 더하라는 기호이므로 2 + 3 + 5 = 10입니다.'],
     ['c', 'ŷ(와이 햇)의 뜻은?', ['실젯값', '모델의 예측값', 'y의 평균'], 1, '모자(^)를 쓴 ŷ는 예측값, 막대를 쓴 ȳ는 평균입니다.']],
   'reg-c4': [
-    ['c', '최소 제곱법이 가장 작게 만드는 값은?', ['오차의 합', '오차 제곱의 합', '기울기'], 1, '오차를 그냥 더하면 양수와 음수가 지워지므로 제곱해서 더한 값을 가장 작게 만듭니다.'],
+    ['c', '최소 제곱법이 가장 작게 만드는 값은?', ['오차의 합', '오차 제곱의 합', '기울기'], 1, '오차를 그냥 더하면 양수와 음수가 상쇄되므로 제곱해서 더한 값을 가장 작게 만듭니다.'],
     ['c', '어떤 점의 오차 y − ŷ가 음수라면?', ['점이 회귀선보다 위에 있다', '점이 회귀선보다 아래에 있다', '점이 회귀선 위에 정확히 있다'], 1, '실젯값 y가 예측값 ŷ보다 작으면 오차가 음수이고, 점은 선보다 아래에 있습니다.']],
   'reg-c5': [
     ['n', '회귀식 ŷ = 3x + 2, x = 4, y = 15일 때 오차 제곱 (y − ŷ)²은?', 1, 0, 'ŷ = 3 × 4 + 2 = 14, 오차 = 15 − 14 = 1, 오차 제곱 = 1입니다.'],
@@ -1335,17 +1553,22 @@ const CHECKS = {
   'reg-c6': [
     ['n', 'kNN 회귀(k = 2)에서 가장 가까운 두 날의 판매량이 90개, 100개라면 예측값은?', 95, 0, '(90 + 100) ⁄ 2 = 95입니다.'],
     ['c', 'k = 1인 kNN 회귀의 특징은?', ['가장 가까운 한 날의 값을 그대로 쓴다', '모든 데이터의 평균을 쓴다', '직선 식을 구해서 계산한다'], 0, '이웃이 하나뿐이라 그 값을 그대로 씁니다. 학습 데이터를 외우는 과대적합이 생기기 쉽습니다.'],
-    ['c', '데이터가 곡선 모양일 때 더 잘 따라가는 모델은?', ['통계적 회귀(직선)', 'kNN 회귀'], 1, 'kNN은 식 없이 가까운 데이터의 평균을 쓰므로 데이터 모양을 따라갑니다.']],
+    ['c', '데이터가 곡선 모양일 때 더 잘 따라가는 모델은?', ['통계적 회귀(직선)', 'kNN 회귀'], 1, 'kNN은 식 없이 가까운 데이터의 평균을 쓰므로 데이터 모양을 따라갑니다.'],
+    ['c', '의사결정트리 회귀가 예측값을 정하는 방법은?', ['조건으로 나눈 구간에 속한 데이터의 평균', '가장 가까운 k개 이웃의 평균', '직선 식에 x를 대입한 값'], 0, '트리는 예/아니오 질문으로 데이터를 나누고, 도착한 구간(잎)에 속한 데이터의 평균을 예측값으로 씁니다.'],
+    ['n', '트리에서 "기온 ≤ 25℃?"에 "아니오"로 간 구간의 판매량이 90, 100, 110개라면 이 구간의 예측값은?', 100, 0, '(90 + 100 + 110) ⁄ 3 = 100개입니다.'],
+    ['c', '의사결정트리의 깊이를 너무 깊게 하면 생길 수 있는 문제는?', ['학습 데이터를 외워 새 데이터 예측이 나빠질 수 있다', '예측값이 모두 같아진다', '항상 더 정확해진다'], 0, '깊이가 깊으면 구간마다 데이터가 1~2개만 남아 학습 데이터를 외우는 과대적합이 생기기 쉽습니다.']],
   'reg-c7': [
     ['n', '오차가 2, −2, 4, −4일 때 MAE는?', 3, 0, '절댓값 2, 2, 4, 4의 평균이므로 12 ⁄ 4 = 3입니다.'],
     ['n', 'MSE가 16이면 RMSE는?', 4, 0, 'RMSE = √MSE = √16 = 4입니다.'],
-    ['c', 'R² = 0인 모델은?', ['평균으로만 예측한 것과 같다', '완벽하게 예측한다', '오차가 0이다'], 0, 'R² = 1 − SSE ⁄ SST에서 SSE와 SST가 같으면 0입니다. 평균선보다 나을 것이 없다는 뜻입니다.']],
+    ['c', 'R² = 0인 모델은?', ['평균으로만 예측한 것과 같다', '완벽하게 예측한다', '오차가 0이다'], 0, 'R² = 1 − SSE ⁄ SST에서 SSE와 SST가 같으면 0입니다. 평균선보다 나을 것이 없다는 뜻입니다.'],
+    ['c', '같은 데이터에서 선형 회귀의 RMSE가 6.8, 의사결정트리의 RMSE가 5.3이라면?', ['선형 회귀가 더 정확하다', '의사결정트리의 평균적인 오차가 더 작다', '두 모델의 성능은 비교할 수 없다'], 1, 'RMSE는 오차의 크기이므로 작을수록 평균적으로 더 정확하게 예측한 모델입니다.']],
   'reg-c8': [
     ['c', '두 모델의 결과가 A: R² 0.62, RMSE 9.1 / B: R² 0.91, RMSE 4.3일 때 더 좋은 모델은?', ['A 모델', '판단할 수 없다', 'B 모델'], 2, '결정계수는 1에 가까울수록, 오차 지표는 작을수록 좋습니다.'],
     ['n', '회귀식 ŷ = 2x + 1 에서 x = 4, y = 6일 때 (y − ŷ)²은?', 9, 0, 'ŷ = 9, 오차 = −3, 오차 제곱 = 9입니다.'],
     ['n', 'kNN 회귀(k = 3)에서 이웃 3개의 y값이 4, 5, 6이면 예측값은?', 5, 0, '(4 + 5 + 6) ⁄ 3 = 5입니다.'],
-    ['c', '오차를 그냥 더하지 않고 제곱해서 더하는 이유는?', ['양수와 음수 오차가 지워지지 않게 하려고', '계산을 빠르게 하려고', '오차를 작게 만들려고'], 0, '오차의 부호가 섞여 있어 그냥 더하면 서로 지워집니다.'],
-    ['c', '오렌지3에서 학습용 70%, 평가용 30%로 나누는 위젯은?', ['Data Sampler', 'Scatter Plot', 'Predictions'], 0, 'Data Sampler의 Remaining Data(30%)를 평가에 씁니다.'],
+    ['c', '오차를 그냥 더하지 않고 제곱해서 더하는 이유는?', ['양수와 음수 오차가 서로 상쇄되지 않게 하려고', '계산을 빠르게 하려고', '오차를 작게 만들려고'], 0, '오차의 부호가 섞여 있어 그냥 더하면 서로 상쇄됩니다.'],
+    ['c', '데이터를 학습용과 평가용으로 나누어 평가하는 이유는?', ['학습에 쓰지 않은 새 데이터로 성능을 공정하게 확인하려고', '계산을 빠르게 하려고', '데이터의 개수를 늘리려고'], 0, '학습한 데이터로만 평가하면 외운 것을 맞히는 셈이라 실제 성능보다 좋게 보일 수 있습니다.'],
+    ['c', '의사결정트리 회귀에 대한 설명으로 옳은 것은?', ['예/아니오 질문으로 데이터를 나누고 구간 평균으로 예측한다', '오차 제곱의 합이 최소인 직선을 구한다', '가장 가까운 k개 이웃을 찾는다'], 0, '트리는 조건으로 나눈 구간의 평균을 씁니다. 나머지는 통계적 회귀와 kNN 설명입니다.'],
     ['n', 'y = 10, ŷ = 7일 때 |y − ŷ|는?', 3, 0, '|10 − 7| = 3입니다.']],
   'clu-c1': [
     ['c', '군집 분석은 어떤 학습인가요?', ['지도 학습', '비지도 학습', '강화 학습'], 1, '정답(target) 없이 비슷한 데이터끼리 묶으므로 비지도 학습입니다.'],
@@ -1369,23 +1592,33 @@ const CHECKS = {
     ['n', '점 (1, 1)과 (4, 5) 사이의 맨해튼 거리는?', 7, 0, '|4 − 1| + |5 − 1| = 3 + 4 = 7입니다.'],
     ['c', '어떤 점의 a = 0.2, b = 1.0일 때 옳은 설명은?', ['자기 군집에 잘 맞게 배정되었다 (s = 0.8)', '두 군집의 경계에 있다 (s = 0)', '잘못된 군집에 배정되었다 (s = −0.8)'], 0, 's = (1.0 − 0.2) ⁄ 1.0 = 0.8로 1에 가깝습니다.'],
     ['c', '키(cm)와 시력(0.1~2.0)으로 군집화할 때 먼저 할 일은?', ['k를 크게 정한다', '정규화로 두 속성의 범위를 맞춘다', '맨해튼 거리로 바꾼다'], 1, '범위가 큰 키가 거리를 좌우하지 않도록 정규화합니다.'],
-    ['c', '오렌지3에서 군집 품질을 막대그래프로 확인하는 위젯은?', ['Silhouette Plot', 'Scatter Plot', 'Data Table'], 0, 'Silhouette Plot은 점마다 실루엣 계수를 막대로 보여 줍니다.'],
+    ['c', '평균 실루엣 계수가 k = 2: 0.41, k = 3: 0.53, k = 4: 0.49일 때 고를 군집 수는?', ['k = 2', 'k = 3', 'k = 4'], 1, '평균 실루엣 계수가 가장 높은(1에 가장 가까운) k = 3을 고릅니다.'],
     ['c', 'k-평균에서 처음 중심점을 정하는 방법은?', ['무작위로 정한다', '항상 원점에 둔다', '가장 큰 값에 둔다'], 0, '초기 중심이 무작위라서 실행할 때마다 결과가 조금씩 달라질 수 있습니다.']],
   'aso-c1': [
     ['c', '연관 분석에 알맞은 질문은?', ['어떤 상품이 함께 팔릴까?', '내일 매출은 얼마일까?', '고객을 몇 무리로 나눌까?'], 0, '함께 일어나는 항목을 찾는 것이 연관 분석입니다.'],
     ['c', '연관 규칙 A → B의 뜻은?', ['A가 일어나면 B도 일어날 가능성이 높다', 'A와 B는 관계가 없다', 'B가 일어나면 A가 반드시 일어난다'], 0, 'A는 선행 항목, B는 후행 항목입니다.']],
   'aso-c2': [
-    ['n', '주문 10건 중 콜라가 있는 주문이 7건입니다. {콜라}의 지지도는?', 0.7, 0.005, '7 ⁄ 10 = 0.7입니다.'],
-    ['n', '표에서 햄버거, 콜라, 아이스크림이 모두 있는 주문은 몇 건인가요?', 1, 0, '9번 주문 한 건뿐입니다. 위에서 세 상품을 모두 눌러 확인해 보세요.']],
+    ['n', '항목 4개(A, B, C, D)로 만들 수 있는 2-항목 집합은 몇 개인가요?', 6, 0, '₄C₂ = (4 × 3) ⁄ (2 × 1) = 6개입니다. {A,B}, {A,C}, {A,D}, {B,C}, {B,D}, {C,D}'],
+    ['n', '항목 5개로 만들 수 있는 3-항목 집합은 몇 개인가요?', 10, 0, '₅C₃ = (5 × 4 × 3) ⁄ (3 × 2 × 1) = 10개입니다.'],
+    ['c', '주문 한 건(영수증 한 장)을 무엇이라고 하나요?', ['항목', '트랜잭션', '규칙'], 1, '거래 하나가 트랜잭션, 그 안의 상품 하나하나가 항목입니다.']],
   'aso-c3': [
+    ['n', '주문 10건 중 콜라가 있는 주문이 7건입니다. {콜라}의 지지도는?', 0.7, 0.005, '7 ⁄ 10 = 0.7입니다.'],
+    ['c', '최소 지지도가 0.3일 때 지지도 0.2인 {햄버거, 샐러드}는?', ['빈발 항목 집합이다', '빈발 항목 집합이 아니다'], 1, '0.2는 최소 지지도 0.3보다 작으므로 빈발 항목 집합에서 빠집니다.'],
+    ['c', '{피자}가 빈발 항목 집합이 아니라면 {피자, 콜라}는?', ['빈발할 수도 있다', '빈발할 수 없다'], 1, '피자를 포함한 집합은 피자보다 자주 나올 수 없으므로 빈발할 수 없습니다(아프리오리 원리).']],
+  'aso-c4': [
+    ['n', '전체 12건 중 A와 B가 함께 있는 거래가 3건이면 지지도는?', 0.25, 0.005, '3 ⁄ 12 = 0.25입니다.'],
+    ['n', 'A가 있는 거래 6건 중 B도 있는 거래가 3건이면 A → B의 신뢰도는?', 0.5, 0.005, 'n(A∩B) ⁄ n(A) = 3 ⁄ 6 = 0.5입니다.'],
+    ['n', '신뢰도가 0.5이고 P(B)가 0.25이면 향상도는?', 2, 0.005, '향상도 = 신뢰도 ⁄ P(B) = 0.5 ⁄ 0.25 = 2입니다. A가 B의 가능성을 2배로 높입니다.']],
+  'aso-c5': [
     ['n', '규칙 콜라 → 햄버거의 신뢰도는? (소수 셋째 자리까지)', 0.571, 0.002, '콜라가 있는 주문 7건 중 햄버거가 함께 있는 주문 4건이므로 4 ⁄ 7 ≈ 0.571입니다.'],
     ['c', '향상도가 1보다 크다는 것은?', ['A를 산 사람이 B를 살 확률이 원래보다 높다', 'A를 산 사람이 B를 살 확률이 원래보다 낮다', '두 확률이 같다'], 0, '향상도 = 신뢰도 ⁄ P(B)이므로 1보다 크면 A가 B의 가능성을 높입니다.']],
-  'aso-c4': [
+  'aso-c6': [
     ['n', '{피자, 콜라}의 지지도는? (소수로 입력)', 0.3, 0.005, '2, 4, 10번 3건이므로 3 ⁄ 10 = 0.3입니다.'],
     ['n', '규칙 피자 → 콜라의 신뢰도는?', 0.75, 0.005, '피자가 있는 주문 4건 중 3건에 콜라가 있으므로 0.75입니다.'],
     ['c', '어떤 규칙의 향상도가 1.0일 때 옳은 해석은?', ['두 항목은 항상 함께 팔린다', '두 항목은 서로 관계가 없다', '두 항목은 함께 팔리지 않는다'], 1, 'A를 사든 안 사든 B를 살 확률이 같으므로 독립입니다.'],
     ['n', '{햄버거, 샐러드}의 지지도는?', 0.2, 0.005, '3, 6번 2건이므로 2 ⁄ 10 = 0.2입니다.'],
-    ['c', '오렌지3에서 연관 규칙을 찾는 위젯은?', ['Association Rules', 'k-Means', 'Linear Regression'], 0, 'Options › Add-ons에서 Associate를 설치하면 Association Rules 위젯을 쓸 수 있습니다.']]
+    ['c', '최소 지지도를 높이면 찾는 연관 규칙의 수는 대체로 어떻게 되나요?', ['늘어난다', '줄어든다', '변하지 않는다'], 1, '기준을 넘는 빈발 항목 집합이 줄어들어 규칙도 줄어듭니다.'],
+    ['n', '항목 5개로 만들 수 있는 2-항목 집합의 수는?', 10, 0, '₅C₂ = 10개입니다.']]
 };
 const REQ_ACT = { 'reg-c5': 'act-reg-c5' };
 const RATE = ['아직 헷갈려요', '대체로 알겠어요', '친구에게 설명할 수 있어요'];
@@ -1543,7 +1776,22 @@ $('#chatReset').onclick = () => { if (CHAT.pending) return; CHAT.turns = []; cha
 const MODELS = { reg: '회귀 분석', clu: '군집 분석', aso: '연관 분석' };
 const CPAGES = {};
 Object.keys(MODELS).forEach(m => CPAGES[m] = $$(`[data-concept="${m}"]`).map(p => ({ id: p.dataset.page, title: p.dataset.title })));
-const ALIAS = { 'reg-concept': 'reg-c1', 'clu-concept': 'clu-c1', 'aso-concept': 'aso-c1' };
+const OPAGES = {};
+Object.keys(MODELS).forEach(m => OPAGES[m] = $$(`[data-orange="${m}"]`).map(p => ({ id: p.dataset.page, title: p.dataset.title })));
+function decorateOrange() {
+  for (const m in OPAGES) OPAGES[m].forEach((p, i, arr) => {
+    const el = $(`[data-page="${p.id}"]`);
+    const prog = document.createElement('div'); prog.className = 'cprog';
+    prog.innerHTML = `<span class="lab">${MODELS[m]} 오렌지3 실습 ${i + 1} ⁄ ${arr.length}</span><div class="segs">${arr.map((q, j) => `<button data-go="${q.id}" class="${j < i ? 'done' : j === i ? 'on' : ''}" title="${esc(q.title)}" aria-label="${esc(q.title)}"></button>`).join('')}</div>`;
+    el.prepend(prog);
+    const prev = arr[i - 1], next = arr[i + 1], pg = document.createElement('div'); pg.className = 'pager';
+    pg.innerHTML = (prev ? `<button data-go="${prev.id}"><span class="tiny">← 이전 실습</span><b>${esc(prev.title)}</b></button>` : `<button data-go="${m}-sim"><span class="tiny">← 시뮬레이터</span><b>${MODELS[m]} 시뮬레이터</b></button>`) +
+      (next ? `<button data-go="${next.id}" class="nx"><span class="tiny">다음 실습 →</span><b>${esc(next.title)}</b></button>` : `<button data-go="myrec" class="nx"><span class="tiny">실습 끝 →</span><b>내 학습 기록 보기</b></button>`);
+    el.appendChild(pg);
+  });
+}
+decorateOrange();
+const ALIAS = { 'reg-concept': 'reg-c1', 'clu-concept': 'clu-c1', 'aso-concept': 'aso-c1', 'reg-orange': 'reg-o1', 'clu-orange': 'clu-o1', 'aso-orange': 'aso-o1' };
 const inited = {};
 const INITS = {};
 const REDRAW = {};
@@ -1553,7 +1801,7 @@ const SYM = {
   n: ['n', '엔', '데이터(점)의 개수', '점이 4개면 n = 4'],
   i: ['xᵢ, yᵢ', '엑스 아이', 'i번째 데이터의 값. 오른쪽 아래 작은 i는 몇 번째인지 나타내는 번호', 'x₂ = 두 번째 데이터의 x'],
   sigma: ['Σ', '시그마', '뒤에 오는 값을 모두 더하라는 기호', 'Σx = x₁ + x₂ + x₃ = 2 + 4 + 6 = 12'],
-  xbar: ['x̄', '엑스 바', 'x의 평균. 글자 위의 막대는 평균이라는 뜻', 'x̄ = (2 + 4 + 6) ⁄ 3 = 4'],
+  xbar: ['<span class="ov">x</span>', '엑스 바', 'x의 평균. 글자 위의 막대는 평균이라는 뜻', '<span class="ov">x</span> = (2 + 4 + 6) ⁄ 3 = 4'],
   ybar: ['ȳ', '와이 바', 'y의 평균', 'ȳ = (3 + 7 + 8) ⁄ 3 = 6'],
   yhat: ['ŷ', '와이 햇', '모델이 예측한 값. 모자(^)를 쓰면 예측값이라는 뜻', 'ŷ = 1.25x + 1에 x = 4를 넣으면 ŷ = 6'],
   err: ['y − ŷ', '오차', '실젯값에서 예측값을 뺀 값. 점이 선보다 위에 있으면 양수, 아래면 음수', 'y = 7, ŷ = 6 → 오차 = 1'],
@@ -1569,7 +1817,7 @@ const SYM = {
 };
 const PAGE_SYMS = {
   'reg-c5': ['yhat', 'err', 'sq', 'sigma'], 'reg-c6': ['yhat', 'abs', 'sigma'], 'reg-c7': ['n', 'yhat', 'ybar', 'abs', 'sq', 'sqrt', 'sigma', 'r2'],
-  'reg-c4': ['xbar', 'ybar'], 'clu-c6': ['max'], 'aso-c2': ['N', 'NA', 'cap'], 'aso-c3': ['N', 'NA', 'cap', 'PA']
+  'reg-c4': ['xbar', 'ybar'], 'clu-c6': ['max'], 'aso-c3': ['N', 'NA', 'cap'], 'aso-c4': ['N', 'NA', 'cap', 'PA'], 'aso-c5': ['N', 'NA', 'cap', 'PA']
 };
 const sym = (k, txt) => `<span class="sym" data-sym="${k}">${txt || SYM[k][0]}</span>`;
 function symItem(k) { const s = SYM[k]; return `<div class="si"><div class="s">${s[0]}</div><div><b>${s[1]}</b> · ${s[2]}<div class="tiny mono">예) ${s[3]}</div></div></div>`; }
@@ -1615,15 +1863,25 @@ function route() {
   $$('[data-page]').forEach(p => p.hidden = p.dataset.page !== h);
   pop.hidden = true;
   const m = h.split('-')[0], ph = $('#phead');
-  if (MODELS[m]) { const kind = /-c\d+$/.test(h) ? '개념 학습' : h.endsWith('-sim') ? '시뮬레이터' : '오렌지3 실습'; ph.hidden = false; ph.innerHTML = `<b>${MODELS[m]}</b><span>${kind}</span>`; }
+  if (MODELS[m]) { const kind = /-c\d+$/.test(h) ? '개념 학습' : h.endsWith('-sim') ? '시뮬레이터' : '오렌지3 실습' + ($(`[data-page="${h}"]`).dataset.title ? ' · ' + $(`[data-page="${h}"]`).dataset.title : ''); ph.hidden = false; ph.innerHTML = `<b>${MODELS[m]}</b><span>${kind}</span>`; }
   else if (h === 'project') { ph.hidden = false; ph.innerHTML = '<b>데이터 분석 프로젝트 실습</b><span>배운 분석 방법을 내 문제에 적용하기</span>'; }
   else if (h === 'myrec') { ph.hidden = false; ph.innerHTML = '<b>내 학습 기록</b><span>문제 풀이, 결과 해석, 선생님 피드백</span>'; renderMyRec(); }
   else ph.hidden = true;
   updateGate(); if (CHAT.open) chatRender();
   if (INITS[h] && !inited[h]) { inited[h] = true; INITS[h](); }
-  else $$(`[data-page="${h}"] canvas`).forEach(c => CHARTS[c.id] && CHARTS[c.id].resize());
+  fixCharts(h);
   window.scrollTo(0, 0); const mn = $('#main'); if (mn) mn.scrollTop = 0;
 }
+/* 숨겨진 상태에서 만들어졌거나 크기를 놓친 그래프를 다시 맞춤 */
+function fixCharts(h) {
+  const go = () => $$(`[data-page="${h}"] canvas`).forEach(c => {
+    const ch = CHARTS[c.id]; if (!ch) return;
+    ch.resize();
+    if ((!c.width || !c.height) && REDRAW[h]) { try { REDRAW[h](); } catch (e) {} }
+  });
+  requestAnimationFrame(go); setTimeout(go, 250); setTimeout(go, 900);
+}
+window.addEventListener('resize', () => fixCharts(currentPage()));
 function buildSidenav(h) {
   const m = h.split('-')[0], on = id => id === h ? ' on' : '';
   let html = `<button data-go="home" class="top${on('home')}">홈</button>`;
@@ -1631,7 +1889,9 @@ function buildSidenav(h) {
     const inC = m === k && /-c\d+$/.test(h);
     html += `<div class="grp">${name}</div><button data-go="${k}-c1" class="${inC ? 'on' : ''}"><span class="n">1</span>개념 학습</button>`;
     if (inC) html += '<div class="clist">' + CPAGES[k].map((p, i) => { const lk = isLocked(p.id), dn = !lk && pageDone(p.id); return `<button data-go="${p.id}" class="${p.id === h ? 'on' : ''}${lk ? ' lk' : ''}"${lk ? ' aria-disabled="true"' : ''}><span class="mono">${dn ? '✓' : i + 1}</span>${esc(p.title)}${lk ? '<em>잠김</em>' : ''}</button>`; }).join('') + '</div>';
-    html += `<button data-go="${k}-sim" class="${on(k + '-sim')}"><span class="n">2</span>시뮬레이터</button><button data-go="${k}-orange" class="${on(k + '-orange')}"><span class="n">3</span>오렌지3 실습</button>`;
+    const inO = m === k && /-o\d+$/.test(h);
+    html += `<button data-go="${k}-sim" class="${on(k + '-sim')}"><span class="n">2</span>시뮬레이터</button><button data-go="${k}-o1" class="${inO ? 'on' : ''}"><span class="n">3</span>오렌지3 실습</button>`;
+    if (inO) html += '<div class="clist">' + OPAGES[k].map((p, i) => `<button data-go="${p.id}" class="${p.id === h ? 'on' : ''}"><span class="mono">${i + 1}</span>${esc(p.title)}</button>`).join('') + '</div>';
   }
   html += `<div class="grp">프로젝트와 기록</div><button data-go="project" class="${on('project')}"><span class="n">P</span>프로젝트 실습</button><button data-go="myrec" class="${on('myrec')}"><span class="n">R</span>내 학습 기록</button>`;
   $('#sidenav').innerHTML = html;
@@ -1676,12 +1936,12 @@ const SYMPLAY = [
   ['n', 'n = 3', '점이 3개이므로 데이터의 개수 n은 3입니다.', [['x', 0], ['x', 1], ['x', 2]]],
   ['x₂', 'x₂ = 4', '아래 작은 2는 "두 번째"라는 뜻입니다.', [['x', 1]]],
   ['Σx', 'Σx = x₁ + x₂ + x₃ = 2 + 4 + 6 = 12', 'Σ(시그마)는 "모두 더하라"는 기호입니다.', [['x', 0], ['x', 1], ['x', 2]]],
-  ['x̄', 'x̄ = Σx ⁄ n = 12 ⁄ 3 = 4', '모두 더해서 개수로 나누면 평균입니다.', [['x', 0], ['x', 1], ['x', 2]]],
+  ['<span class="ov">x</span>', '<span class="ov">x</span> = Σx ⁄ n = 12 ⁄ 3 = 4', '모두 더해서 개수로 나누면 평균입니다.', [['x', 0], ['x', 1], ['x', 2]]],
   ['ȳ', 'ȳ = (3 + 7 + 8) ⁄ 3 = 18 ⁄ 3 = 6', 'y의 평균입니다.', [['y', 0], ['y', 1], ['y', 2]]],
   ['ŷ₂', 'ŷ₂ = 1.25 × x₂ + 1 = 1.25 × 4 + 1 = 6', '회귀식에 두 번째 x를 넣은 예측값입니다.', [['x', 1], ['yh', 1]]],
   ['y₂ − ŷ₂', 'y₂ − ŷ₂ = 7 − 6 = 1', '두 번째 점의 오차입니다. 양수이므로 점이 선보다 1만큼 위에 있습니다.', [['y', 1], ['yh', 1]]],
-  ['Σ(y − ŷ)', '(3 − 3.5) + (7 − 6) + (8 − 8.5) = −0.5 + 1 − 0.5 = 0', '오차를 그냥 더하면 양수와 음수가 지워져 0이 됩니다.', [['y', 0], ['y', 1], ['y', 2], ['yh', 0], ['yh', 1], ['yh', 2]]],
-  ['Σ(y − ŷ)²', '(−0.5)² + 1² + (−0.5)² = 0.25 + 1 + 0.25 = 1.5', '제곱하면 모두 양수가 되어 지워지지 않습니다. 이것이 오차 제곱의 합입니다.', [['y', 0], ['y', 1], ['y', 2], ['yh', 0], ['yh', 1], ['yh', 2]]],
+  ['Σ(y − ŷ)', '(3 − 3.5) + (7 − 6) + (8 − 8.5) = −0.5 + 1 − 0.5 = 0', '오차를 그냥 더하면 양수와 음수가 서로 상쇄되어 0이 됩니다.', [['y', 0], ['y', 1], ['y', 2], ['yh', 0], ['yh', 1], ['yh', 2]]],
+  ['Σ(y − ŷ)²', '(−0.5)² + 1² + (−0.5)² = 0.25 + 1 + 0.25 = 1.5', '제곱하면 모두 양수가 되어 상쇄되지 않습니다. 이것이 오차 제곱의 합입니다.', [['y', 0], ['y', 1], ['y', 2], ['yh', 0], ['yh', 1], ['yh', 2]]],
   ['|y₁ − ŷ₁|', '|3 − 3.5| = |−0.5| = 0.5', '절댓값은 부호를 떼어 낸 크기입니다.', [['y', 0], ['yh', 0]]],
   ['√1.5', '√1.5 ≈ 1.22', '제곱해서 1.5가 되는 수입니다. RMSE를 구할 때 씁니다.', []]
 ];
@@ -1726,9 +1986,9 @@ function rc4Draw() {
   $('#rc4Gap').textContent = gap < 0.05 ? '최솟값에 도달했습니다.' : `가능한 최솟값 ${f2(best)}보다 ${f2(gap)} 큽니다.`;
   $('#rc4Sum').textContent = f2(sum);
   $('#rc4Msg').innerHTML = gap < 0.05 ? '<b>최소 제곱법으로 구한 직선입니다.</b> 이보다 오차 제곱의 합이 작은 직선은 없습니다.'
-    : Math.abs(sum) < 0.05 && gap > 5 ? '오차를 그냥 더한 값은 0인데, 직선은 점들과 잘 맞지 않습니다. 그래서 <b>제곱해서</b> 더합니다.'
+    : Math.abs(sum) < 0.05 && gap > 5 ? '오차를 그냥 더한 값은 0인데(양수와 음수가 상쇄됨), 직선은 점들과 잘 맞지 않습니다. 그래서 <b>제곱해서</b> 더합니다.'
     : '초록 점선은 점이 선보다 위(오차 +), 빨간 점선은 아래(오차 −)입니다. 점선이 전체적으로 짧아지도록 a와 b를 움직여 보세요.';
-  $('#rc4Formula').innerHTML = `<div style="text-align:left;font-size:13.5px">최소 제곱법의 답 (${sym('xbar')} = ${f2(L.mx)}, ${sym('ybar')} = ${f2(L.my)})<br>a = ${sym('sigma')}(x − x̄)(y − ȳ) ⁄ Σ(x − x̄)² = ${f2(L.sxy)} ⁄ ${f2(L.sxx)} = <b>${f3(L.a)}</b><br>b = ȳ − a·x̄ = ${f2(L.my)} − ${f3(L.a)} × ${f2(L.mx)} = <b>${f3(L.b)}</b></div>`;
+  $('#rc4Formula').innerHTML = `<div style="text-align:left;font-size:13.5px">최소 제곱법의 답 (${sym('xbar')} = ${f2(L.mx)}, ${sym('ybar')} = ${f2(L.my)})<br>a = ${sym('sigma')}(x − <span class="ov">x</span>)(y − ȳ) ⁄ Σ(x − <span class="ov">x</span>)² = ${f2(L.sxy)} ⁄ ${f2(L.sxx)} = <b>${f3(L.a)}</b><br>b = ȳ − a·<span class="ov">x</span> = ${f2(L.my)} − ${f3(L.a)} × ${f2(L.mx)} = <b>${f3(L.b)}</b></div>`;
 }
 REDRAW['reg-c4'] = rc4Draw;
 
@@ -1816,7 +2076,43 @@ REDRAW['reg-c5'] = rc5Chart;
 const ICE = [[10, 22], [12, 30], [14, 35], [16, 45], [18, 52], [20, 60], [22, 72], [24, 80], [26, 92], [28, 98], [30, 104], [32, 100], [34, 93], [36, 85]];
 const RC6 = {};
 function knn(x0, k) { const nb = ICE.map((d, i) => ({ i, x: d[0], y: d[1], d: Math.abs(d[0] - x0) })).sort((p, q) => p.d - q.d || p.i - q.i).slice(0, k); return { nb, y: E.mean(nb.map(n => n.y)) }; }
-INITS['reg-c6'] = () => { RC6.L = E.linFit(ICE.map(d => d[0]), ICE.map(d => d[1])); $('#rc6X').oninput = rc6Draw; $('#rc6K').oninput = rc6Draw; rc6Draw(); };
+/* 회귀 트리: 오차 제곱합이 가장 작아지는 기준으로 나누기 */
+function buildTree(pts, depth, minLeaf = 2) {
+  const mean = a => a.reduce((t, p) => t + p[1], 0) / a.length, sse = a => { const m = mean(a); return a.reduce((t, p) => t + (p[1] - m) ** 2, 0); };
+  const node = { n: pts.length, value: mean(pts), pts };
+  if (depth <= 0 || pts.length < 2 * minLeaf) return node;
+  const s2 = [...pts].sort((a, b) => a[0] - b[0]); let best = null;
+  for (let i = minLeaf; i <= s2.length - minLeaf; i++) { if (s2[i - 1][0] === s2[i][0]) continue; const L = s2.slice(0, i), R = s2.slice(i), v = sse(L) + sse(R); if (!best || v < best.v - 1e-9) best = { v, t: (s2[i - 1][0] + s2[i][0]) / 2, L, R }; }
+  if (!best || best.v >= sse(pts) - 1e-9) return node;
+  node.t = best.t; node.left = buildTree(best.L, depth - 1, minLeaf); node.right = buildTree(best.R, depth - 1, minLeaf); return node;
+}
+function treePred(node, x) { while (node.left) node = x <= node.t ? node.left : node.right; return node.value; }
+function treeHTML(node, x, unit, onPath = true, label = '') {
+  const leaf = !node.left, here = onPath;
+  const box = leaf ? `<div class="tbox leaf${here ? ' path' : ''}">${node.n}일 평균<br>${f1(node.value)}개</div>` : `<div class="tbox q${here ? ' path' : ''}">기온 ≤ ${E.f(node.t, 1)}${unit}?</div>`;
+  if (leaf) return `<div class="tnode">${label ? `<div class="tlab">${label}</div>` : ''}${box}</div>`;
+  const goL = x <= node.t;
+  return `<div class="tnode">${label ? `<div class="tlab">${label}</div>` : ''}${box}<div class="tkids">${treeHTML(node.left, x, unit, here && goL, '예')}${treeHTML(node.right, x, unit, here && !goL, '아니오')}</div></div>`;
+}
+INITS['reg-c6'] = () => { RC6.L = E.linFit(ICE.map(d => d[0]), ICE.map(d => d[1])); $('#rc6X').oninput = () => { rc6Draw(); rc6TreeDraw(); }; $('#rc6K').oninput = rc6Draw; $('#rc6D').oninput = rc6TreeDraw; rc6Draw(); rc6TreeDraw(); };
+function rc6TreeDraw() {
+  const d = +$('#rc6D').value, x0 = +$('#rc6X').value, T = buildTree(ICE, d, 2), yp = treePred(T, x0);
+  $('#rc6DV').textContent = d;
+  const curve = []; for (let t = 9; t <= 37.001; t += 0.1) curve.push({ x: t, y: treePred(T, t) });
+  const ok = cssv('--ok');
+  upChart('rc6TChart', { type: 'scatter', data: { datasets: [
+    { label: '기록', data: ptsOf(ICE), backgroundColor: cssv('--ink3'), pointRadius: 4.5 },
+    { type: 'line', label: `의사결정트리 (깊이 ${d})`, data: curve, borderColor: ok, borderWidth: 2.5, pointRadius: 0, stepped: true },
+    { type: 'line', label: '', data: [{ x: x0, y: 0 }, { x: x0, y: 130 }], borderColor: cssv('--line2'), borderWidth: 1, pointRadius: 0 },
+    { label: '', data: [{ x: x0, y: yp }], pointStyle: 'rectRot', pointRadius: 9, backgroundColor: ok, borderColor: ok }] },
+    options: { maintainAspectRatio: false, animation: false, scales: { x: axis('기온 (℃)', { type: 'linear', min: 8, max: 38 }), y: axis('아이스크림 판매량 (개)', { min: 0, max: 130 }) }, plugins: { legend: { labels: { filter: i => i.text !== '', boxWidth: 12 } } } } });
+  $('#rc6Tree').innerHTML = treeHTML(T, x0, '℃');
+  let leaf = T; const path = []; while (leaf.left) { const yes = x0 <= leaf.t; path.push(`기온 ${x0}℃ ${yes ? '≤' : '>'} ${E.f(leaf.t, 1)}℃ → ${yes ? '예' : '아니오'}`); leaf = yes ? leaf.left : leaf.right; }
+  const r2 = E.metrics(ICE.map(p => p[1]), ICE.map(p => treePred(T, p[0]))).r2;
+  $('#rc6TOut').innerHTML = `<b>${x0}℃의 예측 경로</b><br>${path.join('<br>')}<br>도착한 구간: ${leaf.n}일 (${leaf.pts.map(p => p[0] + '℃').join(', ')})<div class="formula" style="margin-top:6px">(${leaf.pts.map(p => p[1]).join(' + ')}) ⁄ ${leaf.n} = <b>${f1(yp)}개</b></div><div class="tiny">이 데이터 전체의 R² = ${f3(r2)}</div>`;
+  $('#rc6TWarn').innerHTML = d >= 3 ? '깊이를 늘리면 구간이 잘게 나뉘어 학습 데이터에 더 잘 맞지만, 구간마다 데이터가 2~3개뿐이라 새 데이터에는 오히려 틀릴 수 있습니다(과대적합).' : '그래프의 초록 계단선이 트리의 예측입니다. 같은 구간 안에서는 기온이 달라도 예측값이 같습니다. 깊이를 바꿔 계단 수가 어떻게 달라지는지 보세요.';
+}
+REDRAW['reg-c6b'] = rc6TreeDraw;
 function rc6Draw() {
   const L = RC6.L, x0 = +$('#rc6X').value, k = +$('#rc6K').value, K = knn(x0, k), ys = L.f(x0);
   $('#rc6XV').textContent = x0 + '℃'; $('#rc6KV').textContent = k;
@@ -1843,11 +2139,12 @@ function rc6Draw() {
     : x0 > 30 ? `30℃가 넘으면 판매량이 줄어드는데, 직선은 계속 늘어난다고 예측합니다(${f1(ys)}개). kNN은 가까운 날들을 보고 ${f1(K.y)}개로 예측해 실제 흐름을 따라갑니다.`
     : '기온 슬라이더를 30℃보다 높게 옮겨 두 모델의 예측이 어떻게 달라지는지 비교해 보세요.';
 }
-REDRAW['reg-c6'] = rc6Draw;
+REDRAW['reg-c6'] = () => { rc6Draw(); rc6TreeDraw(); };
 
 /* ---------- 회귀 7: 성능 지표 ---------- */
 const RC7D = [[5, 16], [10, 23], [15, 31], [20, 50]];
-const RC7M = [['ŷ = 2x + 5', x => 2 * x + 5], ['ŷ = 1.5x + 10', x => 1.5 * x + 10], ['ŷ = 30 (평균)', () => 30]];
+const RC7T = buildTree([[5, 16], [10, 23], [15, 31], [20, 50]], 1, 1);
+const RC7M = [['통계적 회귀 ŷ = 2x + 5', x => 2 * x + 5], ['통계적 회귀 ŷ = 1.5x + 10', x => 1.5 * x + 10], [`의사결정트리 (x ≤ ${E.f(RC7T.t, 1)} → ${f1(RC7T.left.value)}, 아니면 ${f1(RC7T.right.value)})`, x => treePred(RC7T, x)], ['평균으로만 ŷ = 30', () => 30]];
 let rc7i = 0;
 INITS['reg-c7'] = () => {
   $('#rc7Models').innerHTML = RC7M.map((m, i) => `<button data-i="${i}" class="${i === 0 ? 'on' : ''}">${m[0]}</button>`).join('');
@@ -1877,13 +2174,24 @@ const FR_FIT = () => FR_FIT.r || (FR_FIT.r = E.kmeans(FRIENDS, 3, 7, 10));
 function groupName(c) { return c[0] > c[1] + 1 ? '게임을 많이 하는 무리' : c[1] > c[0] + 1 ? '운동을 많이 하는 무리' : '둘 다 적당히 하는 무리'; }
 
 /* 군집 1 */
-let cc1On = false;
-INITS['clu-c1'] = () => { $('#cc1Go').onclick = () => { cc1On = true; cc1Draw(); }; $('#cc1Reset').onclick = () => { cc1On = false; cc1Draw(); }; cc1Draw(); };
+let cc1On = false, cc1Me = null;
+INITS['clu-c1'] = () => {
+  $('#cc1Go').onclick = () => { cc1On = true; cc1Draw(); }; $('#cc1Reset').onclick = () => { cc1On = false; cc1Me = null; cc1Draw(); };
+  $('#cc1Tbl').innerHTML = `<div class="tblwrap"><table class="t"><tr><th>친구</th><th class="num">게임 시간 (x)</th><th class="num">운동 시간 (y)</th><th>좌표</th></tr>${FRIENDS.map((p, i) => `<tr><td>친구 ${i + 1}</td><td class="num">${p[0]}</td><td class="num">${p[1]}</td><td class="mono">(${p[0]}, ${p[1]})</td></tr>`).join('')}</table></div>`;
+  cc1Draw();
+};
 function cc1Draw() {
-  const r = FR_FIT(), ds = cc1On ? [0, 1, 2].map(c => ({ label: groupName(r.C[c]), data: FRIENDS.filter((_, i) => r.lab[i] === c).map(p => ({ x: p[0], y: p[1] })), backgroundColor: alpha(ccol(c), .85), pointRadius: 6 }))
-    : [{ label: '친구', data: ptsOf(FRIENDS), backgroundColor: cssv('--ink3'), pointRadius: 6 }];
-  upChart('cc1Chart', { type: 'scatter', data: { datasets: ds }, options: { maintainAspectRatio: false, animation: { duration: 300 }, scales: FR_AX(), plugins: { legend: { display: cc1On, labels: { boxWidth: 12 } } } } });
-  $('#cc1Out').innerHTML = cc1On ? `k-평균으로 3무리로 묶었습니다. ${[0, 1, 2].map(c => `<b style="color:${ccol(c)}">${groupName(r.C[c])}</b>(${r.lab.filter(l => l === c).length}명)`).join(', ')}. 정답을 알려 주지 않았는데도 생활 습관이 비슷한 친구끼리 모였습니다.` : '점들을 보고 몇 무리로 나뉠지 먼저 예상해 보세요.';
+  const r = FR_FIT(), lab = i => `친구 ${i + 1} (${FRIENDS[i][0]}, ${FRIENDS[i][1]})`;
+  const ds = cc1On ? [0, 1, 2].map(c => ({ label: groupName(r.C[c]), data: FRIENDS.map((p, i) => ({ x: p[0], y: p[1], n: lab(i) })).filter((_, i) => r.lab[i] === c), backgroundColor: alpha(ccol(c), .85), pointRadius: 7 }))
+    : [{ label: '친구 18명', data: FRIENDS.map((p, i) => ({ x: p[0], y: p[1], n: lab(i) })), backgroundColor: cssv('--accent'), pointRadius: 7 }];
+  if (cc1On) r.C.forEach((c, i) => ds.push({ label: '', data: [{ x: c[0], y: c[1], n: `${groupName(c)}의 중심점(centroid)` }], pointStyle: 'crossRot', pointRadius: 12, borderWidth: 3, borderColor: ccol(i), backgroundColor: ccol(i) }));
+  let meG = null;
+  if (cc1Me) { meG = cc1On ? E.assign([cc1Me], r.C)[0] : null; ds.push({ label: '나', data: [{ x: cc1Me[0], y: cc1Me[1], n: `나 (${cc1Me[0]}, ${cc1Me[1]})` }], pointStyle: 'rectRot', pointRadius: 11, backgroundColor: meG == null ? cssv('--warm') : ccol(meG), borderColor: cssv('--ink'), borderWidth: 2 }); }
+  upChart('cc1Chart', { type: 'scatter', data: { datasets: ds }, options: { maintainAspectRatio: false, animation: false, scales: FR_AX(),
+    plugins: { legend: { display: true, labels: { filter: it => it.text !== '', boxWidth: 12 } }, tooltip: { callbacks: { label: c => c.raw.n || `(${c.parsed.x}, ${c.parsed.y})` } } },
+    onClick: (evt, els, chart) => { const x = chart.scales.x.getValueForPixel(evt.x), y = chart.scales.y.getValueForPixel(evt.y); if (!isFinite(x) || !isFinite(y) || x < 0 || y < 0 || x > 5 || y > 4) return; cc1Me = [Math.round(x * 10) / 10, Math.round(y * 10) / 10]; cc1Draw(); } } });
+  const me = cc1Me ? `<br><b>나의 점</b> (게임 ${cc1Me[0]}시간, 운동 ${cc1Me[1]}시간)${meG != null ? ` → 가장 가까운 중심점은 <b style="color:${ccol(meG)}">${groupName(r.C[meG])}</b>입니다.` : ' · 묶기를 누르면 어느 무리에 들어가는지 알 수 있습니다.'}` : '';
+  $('#cc1Out').innerHTML = (cc1On ? `k-평균(k-means)으로 3무리로 묶었습니다. ${[0, 1, 2].map(c => `<b style="color:${ccol(c)}">${groupName(r.C[c])}</b>(${r.lab.filter(l => l === c).length}명)`).join(', ')}. ×는 각 무리의 중심점(centroid)입니다. 정답을 알려 주지 않았는데도 생활 습관이 비슷한 친구끼리 모였습니다.` : '점 하나가 친구 한 명입니다(가로 x = 게임 시간, 세로 y = 운동 시간). 점에 마우스를 올리면 좌표가 보입니다. 몇 무리로 나뉠지 먼저 예상해 보세요.') + me;
 }
 REDRAW['clu-c1'] = cc1Draw;
 
@@ -1963,6 +2271,7 @@ function cc5Draw() {
   const ks = [1, 2, 3, 4, 5, 6, 7], sse = ks.map(k => E.kmeans(FRIENDS, k, 7, 10).sse);
   upChart('cc5Chart', { type: 'line', data: { labels: ks.map(k => 'k=' + k), datasets: [{ label: 'SSE', data: sse, borderColor: cssv('--accent'), backgroundColor: ks.map(k => k === 3 ? cssv('--warm') : cssv('--accent')), pointRadius: ks.map(k => k === 3 ? 8 : 4), tension: .15 }] },
     options: { maintainAspectRatio: false, scales: { y: axis('SSE', { beginAtZero: true }), x: axis('군집 수') }, plugins: { legend: { display: false } } } });
+  $('#cc5Tbl').innerHTML = `<tr><th>군집 수 k</th>${ks.map(k => `<th class="num">${k}</th>`).join('')}</tr><tr><td>SSE</td>${sse.map((v, i) => `<td class="num"${ks[i] === 3 ? ' style="color:var(--warm);font-weight:700"' : ''}>${f2(v)}</td>`).join('')}</tr><tr><td>줄어든 양</td><td class="num">—</td>${sse.slice(1).map((v, i) => `<td class="num">${f2(sse[i] - v)}</td>`).join('')}</tr>`;
   $('#cc5Out').innerHTML = `k = 1 → 2에서 SSE가 ${f2(sse[0] - sse[1])}, k = 2 → 3에서 ${f2(sse[1] - sse[2])} 줄었지만 k = 3 → 4에서는 ${f2(sse[2] - sse[3])}만 줄었습니다. 그래프가 <b style="color:var(--warm)">k = 3</b>에서 꺾이므로 3무리로 나누는 것이 적절합니다.`;
 }
 REDRAW['clu-c5'] = cc5Draw;
@@ -1994,9 +2303,34 @@ REDRAW['clu-c6'] = cc6Draw;
 const FAST = () => FAST.t || (FAST.t = E.toTrans(E.parseCSV(SAMPLES['fastfood.csv'])));
 const FAST_ITEMS = () => { const T = FAST(), c = {}; T.flat().forEach(i => c[i] = (c[i] || 0) + 1); return Object.keys(c).sort((a, b) => c[b] - c[a]); };
 
+/* 연관 2: 항목 집합의 개수 (조합) */
+const fact = n => n <= 1 ? 1 : n * fact(n - 1);
+const nCk = (n, k) => k > n ? 0 : Math.round(fact(n) / (fact(k) * fact(n - k)));
+INITS['aso-c2'] = () => { $('#ac2N').oninput = ac2nDraw; $('#ac2K').oninput = ac2nDraw; ac2nDraw(); };
+function ac2nDraw() {
+  const n = +$('#ac2N').value; $('#ac2K').max = n; let k = Math.min(+$('#ac2K').value, n); $('#ac2K').value = k;
+  $('#ac2NV').textContent = n; $('#ac2KV').textContent = k;
+  const top = Array.from({ length: k }, (_, i) => n - i).join(' × '), bot = Array.from({ length: k }, (_, i) => k - i).join(' × ');
+  $('#ac2F').innerHTML = `<sub>${n}</sub>C<sub>${k}</sub> = <span class="frac"><span>${n}!</span><span>${k}! × ${n - k}!</span></span> = <span class="frac"><span>${top}</span><span>${bot}</span></span> = <b>${nCk(n, k)}</b>개`;
+  const names = ['햄버거', '콜라', '피자', '샐러드', '아이스크림', '감자튀김', '너겟', '커피', '우유', '쿠키'].slice(0, n);
+  const combos = E.combos(names, k);
+  $('#ac2List').innerHTML = `<p class="tiny" style="margin-bottom:4px">${k}-항목 집합 ${combos.length}개${combos.length > 60 ? ' (앞 60개만 표시)' : ''}</p><div class="combo">${combos.slice(0, 60).map(c => `<span>{${c.join(', ')}}</span>`).join('')}</div>`;
+  let tot = 0; const rows = Array.from({ length: n }, (_, i) => { const c = nCk(n, i + 1); tot += c; return `<td class="num"${i + 1 === k ? ' style="color:var(--accent);font-weight:700"' : ''}>${c}</td>`; });
+  $('#ac2All').innerHTML = `<tr><th>k</th>${Array.from({ length: n }, (_, i) => `<th class="num">${i + 1}</th>`).join('')}<th class="num">합계</th></tr><tr><td>k-항목 집합 수</td>${rows.join('')}<td class="num"><b>${tot}</b></td></tr>`;
+}
+/* 연관 3: 빈발 항목 집합 */
+function ac3FreqInit() { $('#ac3Min').oninput = ac3FreqDraw; ac3FreqDraw(); }
+function ac3FreqDraw() {
+  const ms = +$('#ac3Min').value, T = FAST(), N = T.length, items = FAST_ITEMS(); $('#ac3MinV').textContent = ms.toFixed(1);
+  const sup = c => T.filter(t => c.every(i => t.includes(i))).length;
+  const lv = [1, 2, 3].map(k => E.combos(items, k).map(c => ({ c, n: sup(c) })));
+  const freq1 = new Set(lv[0].filter(o => o.n / N >= ms - 1e-9).map(o => o.c[0]));
+  $('#ac3Freq').innerHTML = lv.map((L, i) => { const f = L.filter(o => o.n / N >= ms - 1e-9); return `<p style="font-size:14px;margin:8px 0 4px"><b>${i + 1}-항목 집합</b> · 후보 ${L.length}개 중 빈발 <b style="color:var(--ok)">${f.length}개</b></p><div class="combo">${L.map(o => { const pruned = i > 0 && !o.c.every(x => freq1.has(x)); return `<span class="${o.n / N >= ms - 1e-9 ? 'fq' : ''}" title="${o.n}건"${pruned ? ' style="opacity:.45;text-decoration:line-through"' : ''}>{${esc(o.c.join(', '))}} ${E.f(o.n / N, 2)}</span>`; }).join('')}</div>`; }).join('') +
+    `<p class="tiny" style="margin-top:8px">초록색이 최소 지지도 ${ms.toFixed(1)} 이상인 빈발 항목 집합입니다. 줄이 그어진 집합은 빈발하지 않은 상품을 포함해 계산할 필요가 없는 집합입니다.</p>`;
+}
 /* 연관 2: 지지도 */
 const AC2 = { sel: new Set(['햄버거', '콜라']) };
-INITS['aso-c2'] = () => {
+INITS['aso-c3'] = () => { ac3FreqInit();
   $('#ac2Chips').innerHTML = FAST_ITEMS().map(i => `<button data-i="${esc(i)}">${esc(i)}</button>`).join('');
   $('#ac2Chips').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = b.dataset.i; AC2.sel.has(i) ? AC2.sel.delete(i) : AC2.sel.add(i); ac2Draw(); };
   ac2Draw();
@@ -2010,7 +2344,7 @@ function ac2Draw() {
 }
 
 /* 연관 3: 신뢰도와 향상도 */
-INITS['aso-c3'] = () => {
+INITS['aso-c5'] = () => {
   const items = FAST_ITEMS(), opt = items.map(i => `<option>${esc(i)}</option>`).join('');
   $('#ac3A').innerHTML = opt; $('#ac3B').innerHTML = opt; $('#ac3A').value = '햄버거'; $('#ac3B').value = '콜라';
   $('#ac3A').onchange = () => { if ($('#ac3A').value === $('#ac3B').value) $('#ac3B').value = items.find(i => i !== $('#ac3A').value); ac3Draw(); };
@@ -2037,14 +2371,16 @@ function ac3Draw() {
 $$('.reveal').forEach(r => {
   const ta = $('textarea', r), btn = $('button', r), ans = $('.note', r), min = +r.dataset.min || 10;
   const page = r.closest('[data-page]'), pid = page.dataset.page, title = $('h3', r.closest('.sec')).textContent;
-  const id = `rev-${pid}-${$$('.reveal', page).indexOf(r) + 1}`, key = 'dsapp.reveal.' + id;
+  const id = r.dataset.rid || `rev-${pid}-${$$('.reveal', page).indexOf(r) + 1}`, key = 'dsapp.reveal.' + id;
+  const prompt = r.dataset.prompt || ta.placeholder;
+  if (r.dataset.prompt) { const pr = document.createElement('div'); pr.className = 'rprompt'; pr.textContent = r.dataset.prompt; ta.before(pr); ta.placeholder = '여기에 결과 해석을 써 보세요. (15자 이상 쓰면 제출 버튼이 켜집니다)'; ta.setAttribute('aria-label', r.dataset.prompt); }
   const stamp = document.createElement('div'); stamp.className = 'tiny'; stamp.style.marginTop = '6px'; r.appendChild(stamp);
   btn.textContent = '제출하고 예시 해석 보기';
   ta.value = S.get(key, ''); btn.disabled = ta.value.trim().length < min;
   ta.addEventListener('input', () => { btn.disabled = ta.value.trim().length < min; S.set(key, ta.value); });
   r._sync = () => { const it = REC.items[id]; if (it) { if (!ta.value.trim()) ta.value = it.a || ''; ta.readOnly = true; ans.hidden = false; btn.hidden = true; stamp.textContent = `제출 완료 · ${new Date(it.t || Date.now()).toLocaleString('ko-KR')} · 선생님이 확인하고 피드백을 남깁니다.`; } };
   btn.addEventListener('click', () => {
-    recPut(id, { type: '결과 해석', page: pid, title, q: ta.placeholder, a: ta.value.trim(), extra: { model: ans.textContent.trim() } });
+    recPut(id, { type: '결과 해석', page: pid, title, q: prompt, a: ta.value.trim(), extra: { model: ans.textContent.trim() } });
     r._sync(); toast('결과 해석을 제출했습니다.');
   });
 });
@@ -2173,10 +2509,13 @@ const REG = { rows: [], src: null, dirty: false, full: null, xName: 'x', yName: 
 function initReg() {
   $('#regSample').innerHTML = Object.entries(META.reg).map(([k, m]) => `<option value="${k}">${m.label}</option>`).join('');
   $('#regLoad').onclick = () => loadRegSample($('#regSample').value);
+  $('#regSample').onchange = () => loadRegSample($('#regSample').value);
+  $('#regXcol').onchange = () => $('#regApplyCols').click(); $('#regYcol').onchange = () => $('#regApplyCols').click();
   $('#regAddRow').onclick = () => { REG.rows.push({ x: '', y: '' }); REG.dirty = true; renderRegTable(); const ins = $$('#regBody input'); ins[ins.length - 2].focus(); };
   $('#regRun').onclick = () => regRun(true);
   $('#regClear').onclick = () => { REG.rows = [{ x: '', y: '' }, { x: '', y: '' }, { x: '', y: '' }]; REG.src = 'manual'; REG.full = null; REG.xName = 'x'; REG.yName = 'y'; $('#regMultiCard').hidden = true; renderRegTable(); clearRegOut(); };
-  $('#regShow').onchange = regRender; $('#regResid').onchange = regRender; $('#regPredX').oninput = regRender;
+  $('#regShow').onchange = regRender;
+  $('#regResid').onchange = regRender; $('#regPredX').oninput = regRender;
   $('#regFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const rd = new FileReader(); rd.onload = () => regCSV(rd.result, f.name); rd.readAsText(f, 'utf-8'); e.target.value = ''; };
   $('#regApplyCols').onclick = () => {
     const d = REG.full, xi = d.header.indexOf($('#regXcol').value), yi = d.header.indexOf($('#regYcol').value);
@@ -2191,8 +2530,9 @@ function regCSV(text, name) {
   const nc = E.numericCols(d); if (nc.length < 2) { toast('숫자 열이 2개 이상 있어야 합니다.'); return; }
   REG.full = d; REG.csvKey = 'csv';
   $('#regXcol').innerHTML = nc.map(c => `<option>${esc(c)}</option>`).join(''); $('#regYcol').innerHTML = nc.map(c => `<option>${esc(c)}</option>`).join('');
-  $('#regYcol').value = nc[nc.length - 1]; $('#regColPick').hidden = false;
-  $('#regInfo').textContent = `${name}: ${d.rows.length}행, 숫자 열 ${nc.length}개. x와 y를 고르고 적용을 누르세요.`;
+  $('#regXcol').value = nc[0]; $('#regYcol').value = nc[nc.length - 1]; $('#regColPick').hidden = false;
+  $('#regApplyCols').click();
+  $('#regInfo').textContent = `${name}: ${d.rows.length}행, 숫자 열 ${nc.length}개. 위에서 x와 y 열을 바꾸면 바로 다시 그립니다.`;
 }
 function loadRegSample(key) {
   const m = META.reg[key], d = E.parseCSV(SAMPLES[m.file]);
@@ -2221,7 +2561,7 @@ function regRun(log) {
   REG.models = E.fitAll(x, y); REG.P = P;
   REG.best = REG.models.reduce((a, b) => b.m.r2 > a.m.r2 + 1e-12 ? b : a);
   const lin = REG.models.find(m => m.key === 'linear'); if (lin && lin.m.r2 >= REG.best.m.r2 - 0.005) REG.best = lin;
-  $('#regInfo').textContent = `데이터 ${P.length}쌍으로 모델 ${REG.models.length}개를 만들었습니다.` + (REG.models.length < 4 ? ' (0 이하 값이 있어 지수 또는 로그 모델은 제외)' : '');
+  $('#regInfo').textContent = `데이터 ${P.length}쌍으로 선형, 2차 회귀 모델을 만들었습니다.`;
   if (log) logRec({ type: '시뮬레이터', src: '회귀', q: `${REG.xName} → ${REG.yName} (${P.length}쌍)`, a: `최적 ${REG.best.name}, R² ${E.f(REG.best.m.r2)}`, ok: null });
   regRender();
 }
@@ -2253,8 +2593,8 @@ $('#regCmp').addEventListener('click', e => { const r = e.target.closest('tr[dat
 function regSteps() {
   const L = REG.models.find(m => m.key === 'linear'), P = REG.P;
   const rows = P.slice(0, 8).map(p => { const dx = p.x - L.mx, dy = p.y - L.my; return `<tr><td class="num">${E.f(p.x, 3)}</td><td class="num">${E.f(p.y, 3)}</td><td class="num">${E.f(dx, 3)}</td><td class="num">${E.f(dy, 3)}</td><td class="num">${E.f(dx * dy, 3)}</td><td class="num">${E.f(dx * dx, 3)}</td></tr>`; }).join('');
-  $('#regStepsBody').innerHTML = `<p style="font-size:14px">1단계 · 평균 x̄ = <b class="mono">${E.f(L.mx)}</b>, ȳ = <b class="mono">${E.f(L.my)}</b></p>
-    <div class="tblwrap" style="margin:8px 0"><table class="t"><tr><th class="num">x</th><th class="num">y</th><th class="num">x−x̄</th><th class="num">y−ȳ</th><th class="num">(x−x̄)(y−ȳ)</th><th class="num">(x−x̄)²</th></tr>${rows}
+  $('#regStepsBody').innerHTML = `<p style="font-size:14px">1단계 · 평균 <span class="ov">x</span> = <b class="mono">${E.f(L.mx)}</b>, ȳ = <b class="mono">${E.f(L.my)}</b></p>
+    <div class="tblwrap" style="margin:8px 0"><table class="t"><tr><th class="num">x</th><th class="num">y</th><th class="num">x−<span class="ov">x</span></th><th class="num">y−ȳ</th><th class="num">(x−<span class="ov">x</span>)(y−ȳ)</th><th class="num">(x−<span class="ov">x</span>)²</th></tr>${rows}
     <tr><td colspan="4" style="text-align:right"><b>전체 합계 Σ</b>${P.length > 8 ? ` <span class="tiny">(표는 앞 8행)</span>` : ''}</td><td class="num"><b>${E.f(L.sxy, 3)}</b></td><td class="num"><b>${E.f(L.sxx, 3)}</b></td></tr></table></div>
     <div class="formula" style="text-align:left">2단계 · a = ${E.f(L.sxy, 3)} ⁄ ${E.f(L.sxx, 3)} = <b>${E.f(L.a)}</b><br>3단계 · b = ${E.f(L.my)} − (${E.f(L.a)})(${E.f(L.mx)}) = <b>${E.f(L.b)}</b><br>4단계 · R² = 1 − ${E.f(L.m.sse, 3)} ⁄ ${E.f(L.m.sst, 3)} = <b>${E.f(L.m.r2)}</b></div>`;
 }
@@ -2331,11 +2671,16 @@ function cluPrepare() {
     else { CLU.P = CLU.raw.map(p => p.slice()); CLU.mu = [0, 0]; CLU.sd = [1, 1]; }
   } else CLU.P = [];
   $('#cluCxh').textContent = '중심 ' + CLU.xName; $('#cluCyh').textContent = '중심 ' + CLU.yName;
-  cluReset(); cluElbow();
+  cluReset(); cluElbow(); cluAuto();
+}
+function cluAuto() {
+  if (CLU.P.length < CLU.k) return;
+  CLU.silent = true; cluInit(); let g = 0; while (!CLU.done && g++ < 500) cluStep(); CLU.silent = false;
+  $('#cluInfo').textContent += ' · 끝까지 실행한 결과입니다. 중심 무작위 배치를 누르면 한 단계씩 다시 볼 수 있습니다.';
 }
 function cluReset() {
   stopRun(); CLU.C = null; CLU.lab = null; CLU.phase = 'idle'; CLU.iter = 0; CLU.done = false;
-  if (CHARTS.cluSilChart) { CHARTS.cluSilChart.destroy(); CHARTS.cluSilChart = null; }
+  if (CHARTS.cluSilChart) { CHARTS.cluSilChart.destroy(); CHARTS.cluSilChart = null; } if ($('#cluSilMsg')) $('#cluSilMsg').hidden = false;
   $('#cluTable').innerHTML = '<tr><td colspan="5" class="muted">끝까지 실행하면 군집별 요약이 나타납니다.</td></tr>'; $('#cluVerify').innerHTML = '';
   $('#cluInfo').textContent = `데이터 ${CLU.raw.length}개 · ${CLU.xName}, ${CLU.yName}` + ($('#cluNorm').checked ? ' · 정규화 후 계산' : '');
   cluDraw();
@@ -2389,6 +2734,7 @@ function cluDraw() {
   if (!CLU.done) $('#cluSil').textContent = '—';
 }
 function cluFinal(log = true) {
+  if (CLU.silent) log = false; const sm = $('#cluSilMsg'); if (sm) sm.hidden = true;
   const s = E.silhouette(CLU.P, CLU.lab, CLU.k), sse = E.sse(CLU.P, CLU.lab, CLU.C); CLU.sil = s;
   $('#cluSil').textContent = E.f(s.avg, 3);
   $('#cluTable').innerHTML = [...Array(CLU.k)].map((_, c) => { const idx = CLU.lab.map((l, i) => l === c ? i : -1).filter(i => i >= 0); const sv = idx.length ? E.mean(idx.map(i => s.vals[i])) : 0;
@@ -2410,9 +2756,10 @@ function cluFinal(log = true) {
   }
 }
 function cluElbow() {
-  const n = CLU.P.length; if (n < 3) { if (CHARTS.cluElbow) { CHARTS.cluElbow.destroy(); CHARTS.cluElbow = null; } return; }
+  const n = CLU.P.length; if (n < 3) { if (CHARTS.cluElbow) { CHARTS.cluElbow.destroy(); CHARTS.cluElbow = null; } $('#cluElbowTbl').innerHTML = '<tr><td class="muted">점이 3개 이상 있어야 계산합니다.</td></tr>'; return; }
   const ks = [], sse = [], sil = [];
   for (let k = 1; k <= Math.min(8, n - 1); k++) { const r = E.kmeans(CLU.P, k, 11, 6); ks.push(k); sse.push(r.sse); sil.push(k >= 2 ? E.silhouette(CLU.P, r.lab, k).avg : null); }
+  $('#cluElbowTbl').innerHTML = `<tr><th>k</th>${ks.map(k => `<th class="num">${k}</th>`).join('')}</tr><tr><td>SSE</td>${sse.map(v => `<td class="num">${E.f(v, 2)}</td>`).join('')}</tr><tr><td>실루엣</td>${sil.map(v => `<td class="num">${v == null ? '—' : E.f(v, 3)}</td>`).join('')}</tr>`;
   makeChart('cluElbow', { type: 'line', data: { labels: ks.map(k => 'k=' + k), datasets: [
     { label: 'SSE', data: sse, borderColor: cssv('--accent'), backgroundColor: cssv('--accent'), yAxisID: 'y', tension: .2 },
     { label: '실루엣', data: sil, borderColor: cssv('--c2'), backgroundColor: cssv('--c2'), yAxisID: 'y1', borderDash: [5, 4], tension: .2 }] },
@@ -2448,6 +2795,7 @@ function asoRun() {
   const one = R.levels[0].slice().sort((a, b) => b.sup - a.sup);
   makeChart('asoChart', { type: 'bar', data: { labels: one.map(o => o.items[0]), datasets: [{ data: one.map(o => o.sup), backgroundColor: one.map(o => o.freq ? cssv('--accent') : alpha(cssv('--ink3'), .35)), borderRadius: 4 }] },
     options: { maintainAspectRatio: false, scales: { y: axis('지지도', { min: 0, max: 1 }), x: axis('') }, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `지지도 ${E.f(c.parsed.y, 3)} (${one[c.dataIndex].n}/${R.N}건)` } } } } });
+  $('#asoItemTbl').innerHTML = `<tr><th>항목</th><th class="num">포함 거래 수</th><th class="num">지지도</th><th>판정</th></tr>` + one.map(o => `<tr><td>${esc(o.items[0])}</td><td class="num">${o.n} ⁄ ${R.N}</td><td class="num">${E.f(o.sup, 3)}</td><td>${o.freq ? '<span class="badge g4">빈발</span>' : '<span class="badge g1">최소 지지도 미달</span>'}</td></tr>`).join('');
   $('#asoSets').innerHTML = R.levels.map((lv, i) => { const f = lv.filter(o => o.freq); return `<p style="font-size:14px;margin:6px 0"><b>${i + 1}-항목 집합</b> · 후보 ${lv.length}개 중 빈발 ${f.length}개</p>` + (f.length ? `<div class="tblwrap"><table class="t"><tr><th>항목 집합</th><th class="num">거래 수</th><th class="num">지지도</th></tr>${f.sort((a, b) => b.sup - a.sup).map(o => `<tr><td>{${esc(o.items.join(', '))}}</td><td class="num">${o.n}</td><td class="num">${E.f(o.sup, 3)}</td></tr>`).join('')}</table></div>` : ''); }).join('');
   asoRules(); asoDetail(); asoVerify();
 }
@@ -2479,13 +2827,129 @@ function asoVerify() {
 
 /* ===================== 시작 ===================== */
 chartBase();
-function rethemeCharts() { chartBase(); if (inited['reg-sim'] && REG.models) regRender(); if (inited['clu-sim']) { cluDraw(); cluElbow(); if (CLU.done) cluFinal(false); } if (inited['aso-sim']) asoRun(); Object.keys(REDRAW).forEach(k => inited[k] && REDRAW[k]()); if (inited['reg-c7']) rc7Draw(); if (inited['aso-c2']) ac2Draw(); if (inited['aso-c3']) ac3Draw(); if (inited['clu-c2']) cc2Draw(); if (inited['clu-c3']) cc3Draw(); }
+function rethemeCharts() { chartBase(); if (inited['reg-sim'] && REG.models) regRender(); if (inited['clu-sim']) { cluDraw(); cluElbow(); if (CLU.done) cluFinal(false); } if (inited['aso-sim']) asoRun(); Object.keys(REDRAW).forEach(k => inited[k] && REDRAW[k]()); if (inited['reg-c7']) rc7Draw(); if (inited['aso-c3']) ac2Draw(); if (inited['aso-c5']) ac3Draw(); if (inited['clu-c2']) cc2Draw(); if (inited['clu-c3']) cc3Draw(); }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', rethemeCharts);
 new MutationObserver(rethemeCharts).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 setMenu(S.get('dsapp.menuHidden', false));
 showRefl(); updateQuizLast();
 window.addEventListener('hashchange', route); route();
 window.addEventListener('resize', () => { if (REC.mode === 'st') setHeight(); });
+/* ===================== 오렌지3 워크플로 그림 · 위젯 설정 화면 ===================== */
+const OCAT = { data: ['#FFD39F', '#d99a45', '데이터'], vis: ['#FFB7B1', '#d97a72', '시각화'], model: ['#FAC1D9', '#d27fa4', '모델'], eval: ['#C3F3F3', '#5fb8b8', '평가'], uns: ['#CAE1EF', '#6fa0c4', '비지도'], asso: ['#C8D9F7', '#6b8fd0', '연관'] };
+const OW = {
+  'File': ['data', 'F'], 'Data Table': ['data', '▦'], 'Select Columns': ['data', '⇄'], 'Select Rows': ['data', '≡'], 'Data Sampler': ['data', '%'], 'Paint Data': ['data', '✎'],
+  'Scatter Plot': ['vis', '∴'], 'Silhouette Plot': ['vis', '▤'], 'Linear Regression': ['model', '╱'], 'Tree': ['model', '⋔'], 'kNN': ['model', '⁘'],
+  'Predictions': ['eval', '?'], 'Test and Score': ['eval', '✓'], 'k-Means': ['uns', '◎'], 'Association Rules': ['asso', '⇒']
+};
+/* 설정 화면 조각 */
+const MK = {
+  r: (on, t, hl) => `<div class="mk-r${on ? ' on' : ''}${hl ? ' mk-hl' : ''}"><i></i><span>${t}</span></div>`,
+  c: (on, t, hl) => `<div class="mk-c${on ? ' on' : ''}${hl ? ' mk-hl' : ''}"><i></i><span>${t}</span></div>`,
+  in: (v, hl) => `<span class="mk-in${hl ? ' mk-hl' : ''}">${v}</span>`,
+  sel: (v, hl) => `<span class="mk-sel${hl ? ' mk-hl' : ''}">${v}<b>▾</b></span>`,
+  btn: (t, hl) => `<span class="mk-btn${hl ? ' mk-hl' : ''}">${t}</span>`,
+  box: (t, b) => `<div class="mk-box"><div class="mk-lg">${t}</div>${b}</div>`,
+  row: (...a) => `<div class="mk-row">${a.join('')}</div>`,
+  tbl: (h, rows, hlRows = []) => `<table class="mk-tbl"><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr>${rows.map((r, i) => `<tr class="${hlRows.includes(i) ? 'mk-hlrow' : ''}">${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</table>`,
+  list: (t, items, hl) => `<div class="mk-list${hl ? ' mk-hl' : ''}"><div class="mk-lt">${t}</div>${items.map(i => `<div>${i}</div>`).join('') || '<div class="mk-empty">(비어 있음)</div>'}</div>`
+};
+const P = {
+  file: (fname, cols, hl) => MK.row(`<span class="mk-k">File:</span>`, MK.sel(fname), MK.btn('…'), MK.btn('Reload')) +
+    MK.box('Columns (Double click to edit)', MK.tbl(['Name', 'Type', 'Role', 'Values'], cols.map(c => [c[0], c[1], c[2] === 'target' ? `<b>target</b>` : c[2], '']), cols.map((c, i) => c[2] === 'target' || c[3] ? i : -1))) + MK.row(MK.btn('Reset'), MK.btn('Apply', true)),
+  sampler: () => MK.box('Sampling Type', MK.r(true, `Fixed proportion of data: ${MK.in('70 %', true)}`, false) + `<div class="mk-slider"><i style="width:70%"></i></div>` + MK.r(false, 'Fixed sample size') + MK.r(false, 'Cross validation') + MK.r(false, 'Bootstrap')) +
+    MK.box('Options', MK.c(true, 'Replicable (deterministic) sampling') + MK.c(false, 'Stratify sample (when possible)')) + MK.row(MK.btn('Sample Data', true)) +
+    `<div class="mk-out">출력 · <b>Data Sample</b> 70% (학습용) · <b>Remaining Data</b> 30% (평가용)</div>`,
+  linreg: () => MK.row('<span class="mk-k">Name</span>', MK.in('Linear Regression')) + MK.box('Regularization', MK.r(true, 'No regularization', true) + MK.r(false, 'Ridge regression (L2)') + MK.r(false, 'Lasso regression (L1)') + MK.r(false, 'Elastic net regression')) + MK.c(true, 'Fit intercept') + MK.row(MK.c(true, 'Apply Automatically')),
+  tree: () => MK.row('<span class="mk-k">Name</span>', MK.in('Tree')) + MK.box('Parameters', MK.c(true, `Min. number of instances in leaves: ${MK.in('2')}`) + MK.c(true, `Do not split subsets smaller than: ${MK.in('5')}`) + MK.c(true, `Limit the maximal tree depth to: ${MK.in('100')}`)) + MK.row(MK.c(true, 'Apply Automatically')),
+  knn: k => MK.row('<span class="mk-k">Name</span>', MK.in('kNN')) + MK.box('Neighbors', MK.row('Number of neighbors:', MK.in(k, true)) + MK.row('Metric:', MK.sel('Euclidean')) + MK.row('Weight:', MK.sel('Uniform'))) + MK.row(MK.c(true, 'Apply Automatically')),
+  pred: (target, rows) => MK.tbl([target, 'Linear Regression', 'Tree', 'kNN'], rows) + MK.c(true, 'Show performance scores') + MK.box('성능 표 (Remaining Data 기준)', MK.tbl(['Model', 'MSE', 'RMSE', 'MAE', 'R2'], [['Linear Regression', '…', '…', '…', '<b>…</b>'], ['Tree', '…', '…', '…', '<b>…</b>'], ['kNN', '…', '…', '…', '<b>…</b>']], [0, 1, 2])) + `<div class="mk-out">R2 열의 값이 1에 가까울수록, RMSE가 작을수록 좋은 모델입니다.</div>`,
+  scatter: (x, y, color) => MK.box('Axes', MK.row('Axis x:', MK.sel(x, true)) + MK.row('Axis y:', MK.sel(y, true))) + MK.box('Attributes', MK.row('Color:', MK.sel(color, color !== '(Same color)')) + MK.row('Shape:', MK.sel('(Same shape)')) + MK.row('Label:', MK.sel('(No labels)'))),
+  selcols: (ign, feat, target, metas) => `<div class="mk-cols">${MK.list('Ignored', ign)}<div class="mk-arr">⇄</div><div class="mk-colr">${MK.list('Features', feat, true)}${MK.list('Target', target, !!target.length)}${MK.list('Metas', metas)}</div></div>` + MK.row(MK.btn('Reset'), MK.c(true, 'Send automatically')),
+  test: () => MK.box('Sampling', MK.r(true, `Cross validation · Number of folds: ${MK.in('5', true)}`) + MK.r(false, 'Random sampling') + MK.r(false, 'Leave one out') + MK.r(false, 'Test on train data')) + MK.tbl(['Model', 'MSE', 'RMSE', 'MAE', 'R2'], [['Linear Regression', '…', '…', '…', '<b>…</b>']], [0]) + `<div class="mk-out">Features를 바꿀 때마다 R2 값이 다시 계산됩니다.</div>`,
+  table: desc => MK.c(true, 'Show variable labels (if present)') + MK.box('Data Table', `<div class="mk-out" style="margin:0">${desc}</div>`),
+  coef: () => MK.tbl(['name', 'coef'], [['intercept', '…'], ['공부시간', '+ …'], ['수면시간', '+ …'], ['출석일수', '+ …'], ['스마트폰사용', '<b>− …</b>']], [4]) + `<div class="mk-out">Linear Regression → Data Table 연결선을 두 번 눌러 <b>Coefficients → Data</b>로 바꿔야 이 표가 나옵니다.</div>`,
+  kmeans: mode => MK.box('Number of Clusters', MK.r(mode === 'fixed', `Fixed: ${MK.in('3', mode === 'fixed')}`, mode === 'fixed') + MK.r(mode === 'range', `From ${MK.in('2', mode === 'range')} to ${MK.in('10', mode === 'range')}`, mode === 'range')) +
+    MK.box('Preprocessing', MK.c(true, 'Normalize columns', true)) + MK.box('Initialization', MK.row(MK.sel('Initialize with KMeans++')) + MK.row('Re-runs:', MK.in('10')) + MK.row('Maximum iterations:', MK.in('300'))) +
+    (mode === 'range' ? MK.box('Silhouette Scores', MK.tbl(['k', 'Silhouette'], [['2', '0.5…'], ['<b>3</b>', '<b>0.7…</b>'], ['4', '0.6…'], ['5', '0.5…']], [1])) + `<div class="mk-out">점수가 가장 높은 k가 자동으로 선택됩니다.</div>` : ''),
+  sil: () => MK.row('Distance:', MK.sel('Euclidean', true)) + MK.row('Cluster label:', MK.sel('Cluster', true)) + MK.c(false, 'Group by cluster') + `<div class="mk-silbars">${[.9, .85, .8, .7, .6, .5, .82, .76, .66, .55, .4, .3, .75, .6, .45, .2, .05].map((v, i) => `<i style="width:${v * 100}%;background:${['#4e79a7', '#f28e2b', '#59a14f'][i < 6 ? 0 : i < 12 ? 1 : 2]}"></i>`).join('')}</div><div class="mk-out">막대가 길수록(1에 가까울수록) 그 점이 자기 군집에 잘 맞습니다.</div>`,
+  selrows: () => MK.box('Conditions', MK.row(MK.sel('Cluster', true), MK.sel('is', true), MK.sel('C1', true), MK.btn('×')) + MK.row(MK.btn('Add Condition'), MK.btn('Add All Variables'))) + MK.c(true, 'Send automatically') + `<div class="mk-out">C1 대신 원하는 군집 번호를 고르세요. 번호는 실행할 때마다 바뀔 수 있습니다.</div>`,
+  paint: () => `<div class="mk-cols"><div class="mk-list" style="min-width:110px"><div class="mk-lt">Tools</div><div class="mk-hl">Brush</div><div>Put</div><div>Select</div><div>Jitter</div><div>Magnet</div><div>Clear</div></div><div class="mk-canvas">${Array.from({ length: 42 }, (_, i) => { const g = i % 3, cx = [25, 70, 50][g], cy = [30, 35, 75][g]; const a = (i * 137.5) % 360, r = 4 + (i * 7) % 11; return `<i style="left:${cx + r * Math.cos(a)}%;top:${cy + r * Math.sin(a)}%"></i>`; }).join('')}</div></div>` + MK.row('Variable names:', MK.in('x'), MK.in('y')) + MK.row('Labels:', MK.sel('C1')),
+  assoc: (sup, conf, ante, rows) => `<div class="mk-cols"><div style="flex:1;min-width:0">${MK.tbl(['Supp', 'Conf', 'Lift', 'Antecedent', '', 'Consequent'], rows, [0])}</div><div style="min-width:200px">${MK.box('Find association rules', MK.row('Minimal support:', MK.in(sup, true)) + MK.row('Minimal confidence:', MK.in(conf, true)) + MK.row('Max. number of rules:', MK.in('10000')) + MK.c(false, 'Induce classification (itemset → class) rules'))}${MK.box('Filter rules', MK.row('Antecedent', MK.sel('Contains:'), MK.in(ante || ' ', !!ante)) + MK.row('Consequent', MK.sel('Contains:'), MK.in(' ')))}${MK.row(MK.btn('Find Rules', true))}</div></div>`
+};
+const WF = {
+  'reg-o1': { h: 330, low: ['ds>pr'], nodes: [['f', 'File', 70, 150], ['sp', 'Scatter Plot', 240, 55], ['ds', 'Data Sampler', 240, 200], ['lr', 'Linear Regression', 440, 80], ['tr', 'Tree', 440, 175], ['kn', 'kNN', 440, 265], ['pr', 'Predictions', 650, 175]],
+    links: [['f', 'sp'], ['f', 'ds'], ['ds', 'lr', 'Data Sample → Data'], ['ds', 'tr'], ['ds', 'kn'], ['lr', 'pr'], ['tr', 'pr'], ['kn', 'pr'], ['ds', 'pr', 'Remaining Data → Data', 1]],
+    panels: { f: () => P.file('student_scores.csv', [['Hours', 'numeric', 'feature'], ['Scores', 'numeric', 'target']]), sp: () => P.scatter('Hours', 'Scores', '(Same color)'), ds: P.sampler, lr: P.linreg, tr: P.tree, kn: () => P.knn('5'),
+      pr: () => P.pred('Scores', [['30', '31.8', '27.0', '28.4'], ['81', '82.4', '77.5', '80.2'], ['…', '…', '…', '…']]) } },
+  'reg-o2': { h: 260, nodes: [['f', 'File', 70, 150], ['sc', 'Select Columns', 230, 150], ['lr', 'Linear Regression', 420, 70], ['ts', 'Test and Score', 640, 190], ['dt', 'Data Table', 640, 60]],
+    links: [['f', 'sc'], ['sc', 'lr'], ['sc', 'ts', 'Data'], ['lr', 'ts', 'Learner'], ['lr', 'dt', 'Coefficients → Data', 1]],
+    panels: { f: () => P.file('student_perf.csv', [['공부시간', 'numeric', 'feature'], ['수면시간', 'numeric', 'feature'], ['출석일수', 'numeric', 'feature'], ['스마트폰사용', 'numeric', 'feature'], ['점수', 'numeric', 'target']]),
+      sc: () => P.selcols(['수면시간', '출석일수', '스마트폰사용'], ['공부시간'], ['점수'], []), lr: P.linreg, ts: P.test, dt: P.coef } },
+  'reg-o3': { h: 330, low: ['ds>pr'], nodes: [['f', 'File', 60, 150], ['sc', 'Select Columns', 190, 150], ['ds', 'Data Sampler', 330, 150], ['lr', 'Linear Regression', 480, 60], ['tr', 'Tree', 480, 150], ['kn', 'kNN', 480, 245], ['pr', 'Predictions', 670, 150]],
+    links: [['f', 'sc'], ['sc', 'ds'], ['ds', 'lr'], ['ds', 'tr'], ['ds', 'kn'], ['lr', 'pr'], ['tr', 'pr'], ['kn', 'pr'], ['ds', 'pr', 'Remaining Data → Data', 1]],
+    panels: { f: () => P.file('youtube_views.csv', [['영상길이_분', 'numeric', 'feature'], ['구독자수_천명', 'numeric', 'feature'], ['좋아요수', 'numeric', 'feature'], ['댓글수', 'numeric', 'feature'], ['조회수_천회', 'numeric', 'target']]),
+      sc: () => P.selcols(['영상길이_분', '구독자수_천명', '댓글수'], ['좋아요수'], ['조회수_천회'], []), ds: P.sampler, lr: P.linreg, tr: P.tree, kn: () => P.knn('5'), pr: () => P.pred('조회수_천회', [['…', '…', '…', '…']]) } },
+  'clu-o1': { h: 280, nodes: [['pd', 'Paint Data', 70, 150], ['dt1', 'Data Table', 250, 55], ['km', 'k-Means', 260, 190], ['sp', 'Scatter Plot', 460, 95], ['sr', 'Select Rows', 460, 220], ['dt2', 'Data Table', 660, 220]],
+    links: [['pd', 'dt1'], ['pd', 'km'], ['km', 'sp'], ['km', 'sr'], ['sr', 'dt2', 'Matching Data → Data']],
+    panels: { pd: P.paint, dt1: () => P.table('Paint Data로 그린 점의 x, y 값이 표로 나타납니다.'), km: () => P.kmeans('range'), sp: () => P.scatter('x', 'y', 'Cluster'), sr: P.selrows, dt2: () => P.table('조건(Cluster is C1)에 맞는 점만 나타납니다.') } },
+  'clu-o2': { h: 300, nodes: [['f', 'File', 60, 150], ['sc', 'Select Columns', 200, 150], ['km', 'k-Means', 340, 150], ['sil', 'Silhouette Plot', 520, 55], ['sp', 'Scatter Plot', 520, 150], ['sr', 'Select Rows', 520, 250], ['dt', 'Data Table', 690, 250]],
+    links: [['f', 'sc'], ['sc', 'km'], ['km', 'sil'], ['km', 'sp'], ['km', 'sr'], ['sr', 'dt']],
+    panels: { f: () => P.file('music_top50.csv', [['Track', 'text', 'meta'], ['Artist', 'text', 'meta'], ['BeatsPerMinute', 'numeric', 'feature'], ['Energy', 'numeric', 'feature']]),
+      sc: () => P.selcols([], ['BeatsPerMinute', 'Energy'], [], ['Track', 'Artist']), km: () => P.kmeans('fixed'), sil: P.sil, sp: () => P.scatter('BeatsPerMinute', 'Energy', 'Cluster'), sr: P.selrows, dt: () => P.table('선택한 군집에 속한 곡의 Track, Artist, BPM, Energy가 나타납니다. 이 목록이 추천 리스트입니다.') } },
+  'clu-o3': { h: 240, nodes: [['f', 'File', 70, 120], ['sc', 'Select Columns', 230, 120], ['km', 'k-Means', 390, 120], ['sil', 'Silhouette Plot', 600, 50], ['sp', 'Scatter Plot', 600, 190]],
+    links: [['f', 'sc'], ['sc', 'km'], ['km', 'sil'], ['km', 'sp']],
+    panels: { f: () => P.file('soccer_ability.csv', [['선수', 'text', 'meta'], ['체력', 'numeric', 'feature'], ['드리블', 'numeric', 'feature'], ['슈팅', 'numeric', 'feature'], ['스피드', 'numeric', 'feature']]),
+      sc: () => P.selcols(['슈팅', '스피드'], ['체력', '드리블'], [], ['선수']), km: () => P.kmeans('fixed'), sil: P.sil, sp: () => P.scatter('체력', '드리블', 'Cluster') } },
+  'aso-o1': { h: 230, nodes: [['f', 'File', 90, 115], ['dt', 'Data Table', 340, 50], ['ar', 'Association Rules', 340, 180]],
+    links: [['f', 'dt'], ['f', 'ar']],
+    panels: { f: () => P.file('mart.csv', [['삼겹살', 'numeric', 'feature'], ['상추', 'numeric', 'feature'], ['사이다', 'numeric', 'feature'], ['깻잎', 'numeric', 'feature'], ['…', '', '']]), dt: () => P.table('5건의 영수증이 1(구매)과 빈칸으로 표시됩니다.'),
+      ar: () => P.assoc('10 %', '50 %', '삼겹살', [['0.400', '1.000', '1.667', '삼겹살, 사이다', '→', '상추'], ['0.400', '0.667', '1.667', '삼겹살', '→', '상추'], ['…', '…', '…', '…', '→', '…']]) } },
+  'aso-o2': { h: 200, nodes: [['f', 'File', 120, 100], ['ar', 'Association Rules', 400, 100]],
+    links: [['f', 'ar']],
+    panels: { f: () => P.file('convenience.csv', [['삼각김밥', 'numeric', 'feature'], ['컵라면', 'numeric', 'feature'], ['생수', 'numeric', 'feature'], ['콜라', 'numeric', 'feature'], ['…', '', '']]),
+      ar: () => P.assoc('20 %', '50 %', '', [['0.429', '1.000', '2.000', '컵라면', '→', '삼각김밥'], ['0.286', '1.000', '2.000', '감자칩', '→', '콜라'], ['…', '…', '…', '…', '→', '…']]) } }
+};
+const WHELP = {
+  'File': '데이터 파일을 불러오고 열마다 역할(feature, target, meta, skip)을 정합니다.', 'Data Sampler': '데이터를 학습용과 평가용으로 나눕니다.', 'Linear Regression': '최소 제곱법으로 선형 회귀 모델을 만듭니다.', 'Tree': '조건으로 데이터를 나누는 의사결정트리 모델을 만듭니다.',
+  'kNN': '가장 가까운 k개 이웃의 평균으로 예측하는 모델을 만듭니다.', 'Predictions': '평가용 데이터에 모델을 적용해 예측값과 성능(R2, RMSE 등)을 보여 줍니다.', 'Scatter Plot': '두 속성으로 산점도를 그립니다.', 'Select Columns': '분석에 쓸 속성(Features)과 목표(Target)를 고릅니다.',
+  'Test and Score': '교차 검증으로 모델 성능을 평가합니다.', 'Data Table': '데이터를 표로 봅니다.', 'Paint Data': '마우스로 점을 찍어 데이터를 직접 만듭니다.', 'k-Means': 'k-평균(k-means) 군집 모델을 만듭니다.', 'Silhouette Plot': '점마다 실루엣 계수를 막대로 보여 줍니다.',
+  'Select Rows': '조건에 맞는 행만 골라냅니다.', 'Association Rules': '최소 지지도와 신뢰도로 연관 규칙을 찾습니다(Associate 추가 기능).'
+};
+function renderWF(el) {
+  const key = el.dataset.wf, wf = WF[key]; if (!wf) return;
+  const pos = Object.fromEntries(wf.nodes.map(n => [n[0], n]));
+  const R = 26, W = 760;
+  let links = '', nodes = '';
+  wf.links.forEach(([a, b, label, hl]) => {
+    const A = pos[a], B = pos[b], mx = (A[2] + B[2]) / 2;
+    if (hl === 1 && wf.low && wf.low.includes(a + '>' + b)) {  /* 다른 위젯을 피해 아래로 돌아가는 선 */
+      const yb = wf.h + 8, x1 = A[2], y1 = A[3] + R + 2, x2 = B[2], y2 = B[3] + R + 8;
+      links += `<path d="M${x1},${y1} C${x1},${yb} ${x1 + 40},${yb} ${mx},${yb} S${x2},${yb} ${x2},${y2}" class="ow-link hl" marker-end="url(#owArrH-${key})"/>`;
+      links += `<text x="${mx}" y="${yb - 7}" class="ow-ll hl" text-anchor="middle">${label}</text>`; return;
+    }
+    const x1 = A[2] + R + 2, y1 = A[3], x2 = B[2] - R - 6, y2 = B[3];
+    links += `<path d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}" class="ow-link${hl ? ' hl' : ''}" marker-end="url(#owArr${hl ? 'H' : ''}-${key})"/>`;
+    if (label) { const ly = (y1 + y2) / 2 - 6; links += `<text x="${mx}" y="${ly}" class="ow-ll${hl ? ' hl' : ''}" text-anchor="middle">${label}</text>`; }
+  });
+  wf.nodes.forEach(([id, name, x, y]) => {
+    const [cat, glyph] = OW[name], c = OCAT[cat];
+    nodes += `<g class="ow-node" data-n="${id}" tabindex="0" role="button" aria-label="${name} 설정 보기"><circle cx="${x}" cy="${y}" r="${R}" fill="${c[0]}" stroke="${c[1]}" stroke-width="2"/><text x="${x}" y="${y + 7}" text-anchor="middle" class="ow-g" fill="${c[1]}">${glyph}</text><text x="${x}" y="${y + R + 17}" text-anchor="middle" class="ow-name">${name}</text></g>`;
+  });
+  el.innerHTML = `<div class="ow-head"><b>완성된 워크플로</b><span class="tiny">그림의 위젯을 누르면 아래에 그 위젯의 설정 화면이 나옵니다. 빨간 연결선은 연결 종류를 바꿔야 하는 선입니다.</span></div>
+    <div class="ow-canvas"><svg viewBox="0 0 ${W} ${wf.h + 30}" role="img" aria-label="오렌지3 워크플로"><defs><marker id="owArr-${key}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ow-arr"/></marker><marker id="owArrH-${key}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ow-arr hl"/></marker></defs>${links}${nodes}</svg></div>
+    <div class="ow-chips">${wf.nodes.map(([id, name]) => `<button data-n="${id}">${name}</button>`).join('')}</div>
+    <div class="ow-panel"></div>`;
+  const show = id => {
+    const name = pos[id][1];
+    $$('.ow-node', el).forEach(g => g.classList.toggle('on', g.dataset.n === id));
+    $$('.ow-chips button', el).forEach(b => b.classList.toggle('on', b.dataset.n === id));
+    $('.ow-panel', el).innerHTML = `<div class="mk-win"><div class="mk-title"><span class="mk-dot" style="background:${OCAT[OW[name][0]][0]};border-color:${OCAT[OW[name][0]][1]}"></span>${name}<span class="mk-cat">${OCAT[OW[name][0]][2]}</span></div><div class="mk-help">${WHELP[name] || ''} <span class="mk-hlnote">주황 테두리</span>가 이 실습에서 바꾸거나 확인할 곳입니다.</div><div class="mk-body">${wf.panels[id] ? wf.panels[id]() : ''}</div></div>`;
+  };
+  el.addEventListener('click', e => { const t = e.target.closest('[data-n]'); if (t) show(t.dataset.n); });
+  el.addEventListener('keydown', e => { const t = e.target.closest('.ow-node'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); show(t.dataset.n); } });
+  show(wf.nodes[0][0]);
+}
+$$('.owf').forEach(renderWF);
 
 </script>
 </body></html>
