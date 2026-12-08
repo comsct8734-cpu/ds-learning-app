@@ -51,6 +51,7 @@ def build_summary(records, users, feedback, include_test=True) -> pd.DataFrame:
             "결과 해석 제출": sum(1 for i in items.values() if i["type"] == "결과 해석"),
             "퀴즈 평균(%)": round(sum(i["extra"]["score"] / i["extra"]["total"] for i in quiz) / len(quiz) * 100) if quiz else None,
             "챗봇 질문": sum(1 for r in rs if r.get("type") == "챗봇 질문"),
+            "탭 이탈": sum(1 for r in rs if r.get("type") == "집중 경고"),
             "최근 활동": max((r.get("timestamp", "") for r in rs), default=u.get("last_seen", "")),
             "총점": fb_total.get(k, {}).get("score", ""),
         })

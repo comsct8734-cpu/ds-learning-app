@@ -475,6 +475,77 @@ table.tx tr.dim td{color:var(--ink3)}
 .mcmp.trm b{color:var(--ok)}
 .chartbox{position:relative}
 .chartmsg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font-size:13px;color:var(--ink3);pointer-events:none}
+table.wide-k th,table.wide-k td{white-space:nowrap;padding:6px 8px}
+table.wide-k td:first-child,table.wide-k th:first-child{position:sticky;left:0;background:var(--raise);font-weight:700}
+
+/* ===== v5: 퀴즈 챌린지, 생각 노트 ===== */
+.qz-card{background:linear-gradient(160deg,var(--accent-soft),var(--win) 70%);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.qz-top{display:flex;gap:12px;align-items:center}
+.qz-top h3{margin:0;font-size:18px}.qz-top p{margin:2px 0 0}
+.qz-badge{width:46px;height:46px;flex:none}
+.qz-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.qz-stats div{background:var(--win);border:1px solid var(--line);border-radius:10px;padding:8px 4px;text-align:center;display:flex;flex-direction:column}
+.qz-stats b{font-size:17px;color:var(--accent);font-variant-numeric:tabular-nums}.qz-stats span{font-size:11.5px;color:var(--ink2)}
+.qz-lab{font-size:13px;font-weight:700;color:var(--ink2);margin-top:2px}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pills button{flex:1;min-width:56px;border:1.5px solid var(--line2);background:var(--win);color:var(--ink);border-radius:999px;padding:7px 10px;font:inherit;font-size:13.5px;cursor:pointer;transition:transform .12s}
+.pills button:hover{border-color:var(--accent)}
+.pills button.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.qz-go{width:100%;font-size:16px;padding:12px;border-radius:12px;margin-top:4px}
+.nt-card{background:var(--warnbg);border:1px solid var(--line);border-radius:4px 16px 16px 16px;padding:18px;display:flex;flex-direction:column;gap:10px;position:relative;box-shadow:0 2px 0 var(--line)}
+.nt-card::before{content:"";position:absolute;top:-7px;left:22px;width:54px;height:14px;background:var(--accent-soft);opacity:.9;border-radius:2px;transform:rotate(-3deg)}
+.nt-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.nt-top h3{margin:0;font-size:18px}
+.nt-count{font-size:12px;font-weight:700;color:var(--warn);background:var(--win);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:var(--win);border-radius:12px;padding:12px 14px}
+.bubble p{margin:0;font-weight:600;line-height:1.5}
+.bq{flex:none;width:26px;height:26px;border-radius:50%;background:var(--warn);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.nt-card input[type=text]{width:100%;border:1.5px solid var(--line2);border-radius:10px;padding:10px 12px;font:inherit;background:var(--win);color:var(--ink)}
+.nt-card input[type=text]:focus{outline:none;border-color:var(--accent)}
+.nt-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.nt-dot{width:100%;aspect-ratio:1;max-width:26px;border-radius:50%;border:1.5px solid var(--line2);background:var(--win);font:inherit;font-size:11.5px;color:var(--ink2);cursor:pointer;padding:0}
+.nt-dot.ok{background:var(--ok);border-color:var(--ok);color:#fff}.nt-dot.bad{border-color:var(--bad);color:var(--bad)}
+.nt-dot.cur{outline:2px solid var(--accent);outline-offset:1px}
+.nt-fb{border-radius:12px;padding:11px 14px;display:flex;flex-direction:column;gap:3px;font-size:14px;line-height:1.55}
+.nt-fb b{font-size:15px}.nt-fb em{font-style:normal;font-size:12.5px;opacity:.85}
+.nt-fb.ok{background:var(--okbg);color:var(--ok);border:1.5px solid var(--ok)}
+.nt-fb.ok b::before{content:"✓ ";}
+.nt-fb.bad{background:var(--badbg);color:var(--bad);border:1.5px solid var(--bad)}
+.nt-fb.retry{background:var(--warnbg);color:var(--warn);border:1.5px dashed var(--warn)}
+.nt-fb.hint{background:var(--win);color:var(--ink);border:1.5px dashed var(--line2)}
+.nt-fb span,.nt-fb em{color:var(--ink)}
+.pop{animation:pop .35s ease}.shake{animation:shake .4s ease}
+@keyframes pop{0%{transform:scale(.94)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+.qz-steps{display:flex;gap:4px}.qz-steps i{flex:1;height:7px;border-radius:4px;background:var(--line)}
+.qz-steps i.ok{background:var(--ok)}.qz-steps i.bad{background:var(--bad)}.qz-steps i.cur{background:var(--accent)}
+.qz-q{font-size:18px;line-height:1.5;margin:4px 0}
+.qopts .opt{display:flex;gap:10px;align-items:center;text-align:left}
+.ql{flex:none;width:26px;height:26px;border-radius:8px;background:var(--raise);border:1px solid var(--line2);display:grid;place-items:center;font-weight:800;font-size:13px}
+.opt.right .ql{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.wrong .ql{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.qz-fire{color:var(--bad)}
+.qz-end{text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.qz-end h3{font-size:22px;margin:4px 0 0}.qz-end p{margin:4px 0;max-width:46ch}
+.qz-stars span{font-size:40px;color:var(--line2);display:inline-block;margin:0 2px}
+.qz-stars span.on{color:#f5b301;animation:pop .45s ease both}
+.qz-score{font-size:18px;color:var(--ink2);text-align:center}
+.qz-score b{font-size:40px;color:var(--accent);line-height:1.1}.qz-score small{display:block;font-size:12.5px}
+.qz-review{background:var(--raise);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.qz-rv{display:flex;flex-direction:column;border-top:1px dashed var(--line);padding-top:6px}.qz-rv em{font-style:normal;color:var(--ok);font-weight:700}
+
+/* ===== 집중 경고 ===== */
+.focuswarn{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:repeating-linear-gradient(-45deg,rgba(200,0,0,.94) 0 26px,rgba(150,0,0,.94) 26px 52px)}
+.focuswarn.go{animation:fwflash .6s steps(2) 3}
+@keyframes fwflash{50%{background:rgba(20,0,0,.96)}}
+.fw-box{background:#fff;color:#1a0000;border:6px solid #1a0000;border-radius:18px;padding:28px 26px;max-width:460px;width:100%;text-align:center;box-shadow:0 0 0 8px #ffd23f,0 20px 60px rgba(0,0,0,.5);animation:fwin .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes fwin{0%{transform:scale(.4) rotate(-6deg);opacity:0}100%{transform:none;opacity:1}}
+.fw-icon{width:84px;height:84px;animation:shake .5s ease 2}
+.fw-tag{display:inline-block;background:#d00000;color:#fff;font-weight:900;letter-spacing:.3em;padding:3px 14px 3px 18px;border-radius:4px;margin:6px 0}
+.fw-box h2{font-size:28px;margin:6px 0 10px;color:#c00000;font-weight:900}
+.fw-box p{font-size:16px;line-height:1.6;margin:0 0 18px}.fw-box p b{color:#c00000}
+.fw-btn{font:inherit;font-size:16px;font-weight:800;background:#1a0000;color:#fff;border:0;border-radius:12px;padding:12px 22px;cursor:pointer;width:100%}
+.fw-btn:disabled{background:#8a7a7a;cursor:wait}
+@media (prefers-reduced-motion:reduce){.focuswarn.go,.fw-box,.fw-icon,.pop,.shake,.qz-stars span.on{animation:none}}
 [data-page]{display:flex;flex-direction:column;gap:18px}
 </style>
 <div class="window" id="app">
@@ -513,33 +584,33 @@ table.tx tr.dim td{color:var(--ink3)}
           <p>학습한 분석 방법을 활용해 문제 정의부터 결론까지 6단계 프로젝트를 진행합니다.</p>
           <div class="go"><button class="btn sm ghost" data-go="project">프로젝트 시작</button></div>
         </div>
-        <div class="note tiny" style="font-size:13px">학습 순서: 교과서 진도에 맞춰 <b>개념</b>을 읽고, <b>시뮬레이터</b>로 계산 과정을 확인한 뒤, <b>오렌지3</b>로 직접 구현합니다. 로그인 없이 사용하며, 실습 체크와 메모는 이 PC의 브라우저에 저장됩니다.</div>
+        <div class="note tiny" style="font-size:13px">학습 순서: 교과서 진도에 맞춰 <b>개념</b>을 읽고, <b>시뮬레이터</b>로 계산 과정을 확인한 뒤, <b>오렌지3</b>로 직접 구현합니다. 개념 확인 문제를 모두 맞히고 자기 평가를 해야 다음 페이지가 열리며, 학습 기록은 선생님께 전달됩니다.</div>
       </div>
       <div class="side">
-        <div class="quizcard">
-          <h3>데이터 분석 객관식 퀴즈 생성</h3>
-          <div class="row" style="justify-content:center;margin-bottom:12px">
-            <label class="field" for="quizTopic">범위
-              <select id="quizTopic"><option value="all">전체</option><option value="reg">회귀 분석</option><option value="clu">군집 분석</option><option value="aso">연관 분석</option></select>
-            </label>
-            <label class="field" for="quizCount">문항 수
-              <select id="quizCount"><option>5</option><option>8</option><option>10</option></select>
-            </label>
-          </div>
-          <button class="btn pill" id="btnQuiz">퀴즈 시작</button>
-          <p class="tiny" id="quizLast" style="margin-top:10px"></p>
+        <div class="qz-card">
+          <div class="qz-top"><svg class="qz-badge" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="var(--accent)"/><path d="M15 14h18v6a9 9 0 0 1-18 0z" fill="#fff"/><path d="M15 16h-4a4 4 0 0 0 4 6M33 16h4a4 4 0 0 1-4 6" stroke="#fff" stroke-width="2.4" fill="none"/><rect x="21" y="28" width="6" height="5" fill="#fff"/><rect x="17" y="33" width="14" height="4" rx="1.5" fill="#fff"/></svg>
+            <div><h3>개념 퀴즈 챌린지</h3><p class="tiny">회귀, 군집, 연관 개념을 객관식으로 빠르게 점검해요.</p></div></div>
+          <div class="qz-stats"><div><b id="qzBest">—</b><span>최고 점수</span></div><div><b id="qzTimes">0</b><span>도전 횟수</span></div><div><b id="qzRecent">—</b><span>최근 결과</span></div></div>
+          <div class="qz-lab">어떤 단원으로 도전할까요?</div>
+          <div class="pills" data-for="quizTopic" role="radiogroup" aria-label="퀴즈 범위"><button data-v="all" class="on">전체</button><button data-v="reg">회귀</button><button data-v="clu">군집</button><button data-v="aso">연관</button></div>
+          <div class="qz-lab">몇 문제에 도전할까요?</div>
+          <div class="pills" data-for="quizCount" role="radiogroup" aria-label="문항 수"><button data-v="5" class="on">5문제</button><button data-v="8">8문제</button><button data-v="10">10문제</button></div>
+          <input type="hidden" id="quizTopic" value="all"><input type="hidden" id="quizCount" value="5">
+          <button class="btn qz-go" id="btnQuiz">도전 시작</button>
+          <p class="tiny" id="quizLast" style="text-align:center"></p>
         </div>
-        <div class="refl">
-          <h3>Reflection 공간</h3>
-          <p class="tiny">아래 학습 질문에 답해 보세요.</p>
-          <p class="q" id="reflQ"></p>
-          <input type="text" id="reflA" placeholder="답을 입력하세요" style="width:100%">
-          <div class="row" style="margin-top:8px"><button class="btn sm" id="reflCheck">답 확인</button><button class="btn sm ghost" id="reflNext">다른 질문</button><span class="tiny" id="reflCount"></span></div>
-          <div id="reflFb"></div>
+        <div class="nt-card">
+          <div class="nt-top"><h3>오늘의 생각 노트</h3><span class="nt-count" id="reflCount"></span></div>
+          <p class="tiny">배운 개념을 내 말로 떠올려 보는 짧은 질문이에요. 틀려도 힌트를 보고 다시 도전할 수 있어요.</p>
+          <div class="bubble"><span class="bq">Q</span><p id="reflQ"></p></div>
+          <input type="text" id="reflA" placeholder="생각나는 답을 적어 보세요" aria-label="생각 노트 답">
+          <div class="row"><button class="btn sm" id="reflCheck">확인하기</button><button class="btn sm ghost" id="reflHint">힌트</button><button class="btn sm ghost" id="reflNext">다른 질문</button></div>
+          <div id="reflFb" aria-live="polite"></div>
+          <div class="nt-dots" id="reflDots" aria-label="질문별 진행 상황"></div>
         </div>
       </div>
     </div>
-  </div>
+</div>
 <!-- ================= 회귀 개념 ================= -->
 <div data-page="reg-c1" data-concept="reg" data-title="회귀 분석이란?" hidden>
   <div class="chead"><h2>회귀 분석이란?</h2><p class="key">원인이 되는 값(x)으로 결과가 되는 숫자(y)를 <b>예측</b>하는 식을 만드는 방법입니다.</p></div>
@@ -859,6 +930,10 @@ table.tx tr.dim td{color:var(--ink3)}
 
 <div data-page="aso-c3" data-concept="aso" data-title="지지도와 빈발 항목 집합" hidden>
   <div class="chead"><h2>지지도와 빈발 항목 집합</h2><p class="key">항목 집합이 전체 트랜잭션 중 얼마나 자주 나오는지가 <b>지지도</b>이고, 지지도가 <b>최소 지지도</b> 이상인 집합이 <b>빈발 항목 집합</b>입니다.</p></div>
+  <div class="formulacard"><h4>지지도 (Support) 공식</h4>
+    <div class="words">A와 B가 <b>함께</b> 들어 있는 트랜잭션이 전체에서 차지하는 비율</div>
+    <div class="formula">지지도(A, B) = <span class="frac"><span>n(A∩B)</span><span>N</span></span></div>
+    <p class="tiny">n(A∩B): A와 B가 모두 들어 있는 트랜잭션 수 · N: 전체 트랜잭션 수 · 예) 햄버거와 콜라를 함께 산 주문 4건 ⁄ 전체 10건 = 0.4. 지지도는 A와 B의 순서를 바꿔도 같습니다.</p></div>
   <div class="scene"><div class="slabel">직접 해 보기</div><p>아래 상품을 눌러 항목 집합을 만들어 보세요. 그 상품을 모두 포함한 주문이 표시되고 지지도가 계산됩니다.</p></div>
   <div class="cgrid wide">
     <div class="cplay"><div class="chips" id="ac2Chips"></div><div class="tblwrap"><table class="t tx" id="ac2Table"></table></div></div>
@@ -873,53 +948,47 @@ table.tx tr.dim td{color:var(--ink3)}
   </div>
 </div>
 
-<div data-page="aso-c4" data-concept="aso" data-title="세 지표의 공식" hidden>
-  <div class="chead"><h2>지지도, 신뢰도, 향상도 공식</h2><p class="key">세 지표 모두 <b>개수를 세서 나누면</b> 구할 수 있습니다. 규칙 A → B를 예로 공식을 하나씩 익혀 봅시다.</p></div>
-  <div class="scene"><div class="slabel">예시</div><p>패스트푸드 주문 10건에서 규칙 <b>햄버거 → 콜라</b>를 계산합니다. 햄버거가 있는 주문 5건, 콜라가 있는 주문 7건, 둘 다 있는 주문 4건입니다.</p></div>
-  <div class="grid3">
-    <div class="formulacard"><h4>① 지지도 (Support)</h4>
-      <div class="words">A와 B가 <b>함께</b> 들어 있는 트랜잭션의 비율</div>
-      <div class="formula">지지도 = <span class="frac"><span>n(A∩B)</span><span>N</span></span></div>
-      <p class="tiny">n(A∩B): A와 B가 모두 있는 트랜잭션 수, N: 전체 트랜잭션 수</p>
-      <div class="formula">햄버거 → 콜라 : <span class="frac"><span>4</span><span>10</span></span> = <b>0.4</b></div>
-      <p class="tiny">얼마나 <b>자주</b> 일어나는 규칙인지 알려 줍니다. A, B 순서를 바꿔도 값이 같습니다.</p></div>
-    <div class="formulacard"><h4>② 신뢰도 (Confidence)</h4>
-      <div class="words">A가 있는 트랜잭션 중에서 B도 있는 비율</div>
-      <div class="formula">신뢰도 = <span class="frac"><span>n(A∩B)</span><span>n(A)</span></span></div>
-      <p class="tiny">n(A): A가 있는 트랜잭션 수. 분모가 전체 N이 아니라 n(A)입니다.</p>
-      <div class="formula">햄버거 → 콜라 : <span class="frac"><span>4</span><span>5</span></span> = <b>0.8</b></div>
-      <p class="tiny">A가 일어났을 때 B가 일어날 <b>가능성</b>입니다. 콜라 → 햄버거는 4 ⁄ 7 ≈ 0.571로, 방향을 바꾸면 값이 달라집니다.</p></div>
-    <div class="formulacard"><h4>③ 향상도 (Lift)</h4>
-      <div class="words">A가 있을 때 B가 나올 가능성이 원래보다 몇 배인지</div>
-      <div class="formula">향상도 = <span class="frac"><span>P(A∩B)</span><span>P(A) × P(B)</span></span><br>= <span class="frac"><span>신뢰도</span><span>P(B)</span></span></div>
+<div data-page="aso-c4" data-concept="aso" data-title="향상도와 신뢰도" hidden>
+  <div class="chead"><h2>향상도와 신뢰도</h2><p class="key">지지도만으로는 "원래 많이 팔리는 상품"인지 "함께 팔리는 상품"인지 구별할 수 없습니다. 그래서 <b>향상도</b>와 <b>신뢰도</b>로 규칙 A → B를 함께 평가합니다.</p></div>
+  <div class="scene"><div class="slabel">예시</div><p>패스트푸드 주문 10건에서 규칙 <b>햄버거 → 콜라</b>를 봅시다. 햄버거가 있는 주문 5건, 콜라가 있는 주문 7건, 둘 다 있는 주문 4건입니다. 콜라는 원래 10건 중 7건에서 팔리는 인기 상품인데, 햄버거와 정말 관계가 있을까요?</p></div>
+  <div class="sec"><h3>① 향상도 (Lift)</h3>
+    <p>두 항목이 <b>서로 관계없이(독립적으로) 나타날 때보다 함께 나타날 확률이 얼마나 큰지</b>를 나타냅니다. 각각 많이 팔리는 항목이라 우연히 함께 나오는 경우를 걸러 내는 지표입니다.</p>
+    <div class="formulacard"><h4>향상도 공식</h4>
+      <div class="formula">향상도(A, B) = <span class="frac"><span>P(A∩B)</span><span>P(A) × P(B)</span></span></div>
       <p class="tiny">P(A) = n(A) ⁄ N, P(B) = n(B) ⁄ N, P(A∩B) = 지지도</p>
-      <div class="formula"><span class="frac"><span>0.4</span><span>0.5 × 0.7</span></span> = <span class="frac"><span>0.8</span><span>0.7</span></span> ≈ <b>1.143</b></div>
-      <p class="tiny">1보다 크면 양의 연관, 1이면 관계없음(독립), 1보다 작으면 음의 연관입니다.</p></div>
+      <div class="formula">햄버거, 콜라 : <span class="frac"><span>0.4</span><span>0.5 × 0.7</span></span> = <span class="frac"><span>0.4</span><span>0.35</span></span> ≈ <b>1.143</b></div>
+      <div class="tblwrap"><table class="t"><tr><th>향상도</th><th>의미</th></tr><tr><td class="mono">&gt; 1</td><td>함께 나타날 가능성이 높음 (양의 연관)</td></tr><tr><td class="mono">= 1</td><td>서로 관계없음 (독립)</td></tr><tr><td class="mono">&lt; 1</td><td>함께 나타날 가능성이 낮음 (음의 연관)</td></tr></table></div></div>
   </div>
-  <div class="tblwrap"><table class="t"><tr><th>지표</th><th>분자</th><th>분모</th><th>범위</th><th>무엇을 알려 주나</th></tr>
-    <tr><td><b>지지도</b></td><td>n(A∩B)</td><td>전체 N</td><td>0 ~ 1</td><td>규칙이 얼마나 자주 나타나는가</td></tr>
-    <tr><td><b>신뢰도</b></td><td>n(A∩B)</td><td>n(A)</td><td>0 ~ 1</td><td>A가 있을 때 B도 있을 가능성</td></tr>
-    <tr><td><b>향상도</b></td><td>신뢰도</td><td>P(B)</td><td>0 이상</td><td>A가 B의 가능성을 몇 배로 높이는가</td></tr></table></div>
-</div>
-
-<div data-page="aso-c5" data-concept="aso" data-title="신뢰도와 향상도 체험" hidden>
-  <div class="chead"><h2>신뢰도와 향상도</h2><p class="key">규칙 A → B 에서 <b>신뢰도</b>는 A를 산 사람이 B도 살 비율, <b>향상도</b>는 A 때문에 B를 살 가능성이 몇 배 커졌는지입니다.</p></div>
-  <div class="row"><label class="field" for="ac3A">선행 항목 A<select id="ac3A"></select></label><span style="font-size:22px;margin-top:14px">→</span><label class="field" for="ac3B">후행 항목 B<select id="ac3B"></select></label><button class="btn sm ghost" id="ac3Swap" style="margin-top:16px">A, B 바꾸기</button></div>
-  <div class="cgrid wide">
-    <div class="cplay"><div class="tblwrap"><table class="t tx" id="ac3Table"></table></div>
-      <div class="legend"><span><i style="background:var(--accent-soft);outline:1px solid var(--accent)"></i>A만 포함</span><span><i style="background:var(--okbg);outline:1px solid var(--ok)"></i>A와 B 모두 포함</span></div></div>
-    <div class="cexp">
-      <div class="formula" id="ac3F"></div>
-      <div class="liftviz"><div class="k">향상도를 그림으로 보면</div>
-        <div class="r2row"><span>원래 B를 살 확률 P(B)</span><div class="bar"><i id="ac3PB" style="background:var(--ink3)"></i></div><b class="mono" id="ac3PBv"></b></div>
-        <div class="r2row"><span>A를 산 사람이 B를 살 확률 (신뢰도)</span><div class="bar"><i id="ac3CF"></i></div><b class="mono" id="ac3CFv"></b></div></div>
-      <div class="bigout" id="ac3Out"></div>
+  <div class="sec"><h3>② 신뢰도 (Confidence)</h3>
+    <p>연관 규칙 A → B에서 <b>A가 일어났을 때 B도 일어날 가능성</b>입니다. "햄버거를 산 손님 중 몇 %가 콜라도 샀나?"처럼 규칙이 얼마나 믿을 만한지 알려 줍니다.</p>
+    <div class="formulacard"><h4>신뢰도 공식</h4>
+      <div class="formula">신뢰도(A → B) = <span class="frac"><span>n(A∩B)</span><span>n(A)</span></span></div>
+      <p class="tiny">분모가 전체 N이 아니라 <b>A가 있는 트랜잭션 수 n(A)</b>입니다.</p>
+      <div class="formula">햄버거 → 콜라 : <span class="frac"><span>4</span><span>5</span></span> = <b>0.8</b> &nbsp;·&nbsp; 콜라 → 햄버거 : <span class="frac"><span>4</span><span>7</span></span> ≈ <b>0.571</b></div>
+      <p class="tiny">지지도와 향상도는 A, B 순서를 바꿔도 같지만, 신뢰도는 <b>방향에 따라 값이 달라집니다.</b></p></div>
+  </div>
+  <div class="sec"><h3>③ 신뢰도와 향상도의 관계</h3>
+    <div class="formulacard"><div class="formula">향상도(A, B) = <span class="frac"><span>신뢰도(A → B)</span><span>P(B)</span></span> &nbsp;&nbsp;예) <span class="frac"><span>0.8</span><span>0.7</span></span> ≈ 1.143</div>
+      <p>향상도는 <b>"A를 산 사람이 B를 살 확률(신뢰도)"</b>을 <b>"원래 B를 살 확률 P(B)"</b>로 나눈 값입니다. 콜라는 원래 70%가 사지만, 햄버거를 산 사람은 80%가 삽니다. 80% ⁄ 70% ≈ 1.14배로 높아졌으니 햄버거와 콜라는 양의 연관이 있습니다. 반대로 신뢰도가 높아도 P(B)보다 낮거나 같다면 향상도가 1 이하라서 함께 팔린다고 볼 수 없습니다.</p></div>
+    <div class="cplay">
+      <div class="playhead">직접 해 보기 · A와 B를 바꾸며 신뢰도와 향상도의 관계를 확인하세요</div>
+      <div class="row"><label class="field" for="ac3A">선행 항목 A<select id="ac3A"></select></label><span style="font-size:22px;margin-top:14px">→</span><label class="field" for="ac3B">후행 항목 B<select id="ac3B"></select></label><button class="btn sm ghost" id="ac3Swap" style="margin-top:16px">A, B 바꾸기</button></div>
+      <div class="cgrid wide">
+        <div><div class="tblwrap"><table class="t tx" id="ac3Table"></table></div>
+          <div class="legend" style="margin-top:6px"><span><i style="background:var(--accent-soft);outline:1px solid var(--accent)"></i>A만 포함</span><span><i style="background:var(--okbg);outline:1px solid var(--ok)"></i>A와 B 모두 포함</span></div></div>
+        <div class="cexp">
+          <div class="formula" id="ac3F"></div>
+          <div class="liftviz"><div class="k">향상도 = 신뢰도 ⁄ P(B)를 그림으로</div>
+            <div class="r2row"><span>원래 B를 살 확률 P(B)</span><div class="bar"><i id="ac3PB" style="background:var(--ink3)"></i></div><b class="mono" id="ac3PBv"></b></div>
+            <div class="r2row"><span>A를 산 사람이 B를 살 확률 (신뢰도)</span><div class="bar"><i id="ac3CF"></i></div><b class="mono" id="ac3CFv"></b></div></div>
+          <div class="bigout" id="ac3Out"></div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
 
-
-<div data-page="aso-c6" data-concept="aso" data-title="개념 확인" hidden>
+<div data-page="aso-c5" data-concept="aso" data-title="개념 확인" hidden>
   <div class="chead"><h2>개념 확인</h2><p class="key">아래 패스트푸드 주문 10건을 보고 직접 계산해 봅시다.</p></div>
   <div class="tblwrap"><table class="t"><tr><th style="width:80px">주문</th><th>항목</th><th style="width:80px">주문</th><th>항목</th></tr>
       <tr><td class="num">1</td><td>햄버거, 콜라</td><td class="num">6</td><td>햄버거, 샐러드, 아이스크림</td></tr>
@@ -1025,8 +1094,9 @@ table.tx tr.dim td{color:var(--ink3)}
       <div class="tblwrap"><table class="t"><thead><tr><th>군집</th><th class="num">데이터 수</th><th class="num" id="cluCxh">중심 x</th><th class="num" id="cluCyh">중심 y</th><th class="num">평균 실루엣</th></tr></thead><tbody id="cluTable"><tr><td colspan="5" class="muted">끝까지 실행하면 군집별 요약이 나타납니다.</td></tr></tbody></table></div>
       <div class="grid2">
         <div><h4 style="margin-bottom:6px">실루엣 플롯</h4><div class="chartbox sm"><canvas id="cluSilChart" aria-label="실루엣 플롯"></canvas><div class="chartmsg" id="cluSilMsg">끝까지 실행하면 점마다 실루엣 계수가 막대로 나타납니다.</div></div></div>
-        <div><h4 style="margin-bottom:6px">k에 따른 SSE와 실루엣 (엘보)</h4><div class="chartbox sm"><canvas id="cluElbow" aria-label="엘보 그래프"></canvas></div><div class="tblwrap" style="margin-top:6px"><table class="t" id="cluElbowTbl"></table></div></div>
+        <div><h4 style="margin-bottom:6px">k에 따른 SSE와 실루엣 (엘보)</h4><div class="chartbox sm"><canvas id="cluElbow" aria-label="엘보 그래프"></canvas></div></div>
       </div>
+      <h4>k에 따른 SSE와 평균 실루엣 계수</h4><div class="tblwrap"><table class="t wide-k" id="cluElbowTbl"></table></div>
       <div id="cluVerify"></div>
     </div>
   </div>
@@ -1268,11 +1338,20 @@ table.tx tr.dim td{color:var(--ink3)}
 </div>
 <!-- 퀴즈 모달 -->
 <div class="modal" id="quizModal" hidden role="dialog" aria-modal="true" aria-labelledby="quizTitle">
-  <div class="dialog"><div class="dh"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><b id="quizTitle">데이터 분석 객관식 퀴즈</b><button class="tbtn" id="quizClose">닫기</button></div>
+  <div class="dialog"><div class="dh"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><b id="quizTitle">개념 퀴즈 챌린지</b><button class="tbtn" id="quizClose">닫기</button></div>
     <div class="db" id="quizBody"></div></div>
 </div>
 
-<script src="chart.umd.js"></script>
+
+<div class="focuswarn" id="focusWarn" hidden role="alertdialog" aria-modal="true" aria-labelledby="fwTitle" aria-describedby="fwMsg">
+  <div class="fw-box">
+    <svg class="fw-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 61 57H3z" fill="#ffd23f" stroke="#1a0000" stroke-width="3" stroke-linejoin="round"/><rect x="29" y="22" width="6" height="19" rx="3" fill="#1a0000"/><circle cx="32" cy="48" r="3.6" fill="#1a0000"/></svg>
+    <div class="fw-tag">경고</div>
+    <h2 id="fwTitle">수업에 집중해 주세요!</h2>
+    <p id="fwMsg"></p>
+    <button class="fw-btn" id="fwBack" disabled>다시 학습하기</button>
+  </div>
+</div><script src="chart.umd.js"></script>
 <script>window.Chart || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"><\/script>')</script>
 <script>
 /* ===== 계산 엔진 (순수 함수) ===== */
@@ -1468,11 +1547,18 @@ function feedback(el, ok, answerText, explain) {
 const CHARTS = {};
 function chartBase() {
   Chart.defaults.font.family = cssv('--ff'); Chart.defaults.color = cssv('--ink2'); Chart.defaults.borderColor = cssv('--line');
-  Chart.defaults.animation = matchMedia('(prefers-reduced-motion: reduce)').matches ? false : { duration: 300 };
+  /* 애니메이션은 브라우저가 프레임 갱신을 늦추면 빈 그래프로 남으므로 끈다 */
+  Chart.defaults.animation = false; try { Chart.defaults.animations = {}; Chart.defaults.transitions.active.animation.duration = 0; Chart.defaults.transitions.resize.animation.duration = 0; } catch (e) {}
 }
 const ccol = i => cssv('--c' + ((i % 6) + 1));
 function alpha(hex, a) { const h = hex.replace('#', ''); const n = parseInt(h.length === 3 ? h.split('').map(c => c + c).join('') : h, 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`; }
-function makeChart(id, cfg) { if (CHARTS[id]) CHARTS[id].destroy(); CHARTS[id] = new Chart(document.getElementById(id), cfg); return CHARTS[id]; }
+function makeChart(id, cfg) {
+  cfg.options = Object.assign({}, cfg.options, { animation: false });
+  const c = CHARTS[id];
+  if (c && c.config.type === cfg.type) { c.data = cfg.data; c.options = cfg.options; c.update('none'); return c; }
+  if (c) c.destroy();
+  CHARTS[id] = new Chart(document.getElementById(id), cfg); return CHARTS[id];
+}
 function axis(title, extra = {}) { return { title: { display: !!title, text: title, color: cssv('--ink2') }, grid: { color: cssv('--line') }, ticks: { color: cssv('--ink3') }, ...extra }; }
 
 
@@ -1603,16 +1689,16 @@ const CHECKS = {
     ['c', '주문 한 건(영수증 한 장)을 무엇이라고 하나요?', ['항목', '트랜잭션', '규칙'], 1, '거래 하나가 트랜잭션, 그 안의 상품 하나하나가 항목입니다.']],
   'aso-c3': [
     ['n', '주문 10건 중 콜라가 있는 주문이 7건입니다. {콜라}의 지지도는?', 0.7, 0.005, '7 ⁄ 10 = 0.7입니다.'],
+    ['n', '전체 12건 중 A와 B가 함께 있는 거래가 3건이면 {A, B}의 지지도는?', 0.25, 0.005, '지지도 = n(A∩B) ⁄ N = 3 ⁄ 12 = 0.25입니다.'],
     ['c', '최소 지지도가 0.3일 때 지지도 0.2인 {햄버거, 샐러드}는?', ['빈발 항목 집합이다', '빈발 항목 집합이 아니다'], 1, '0.2는 최소 지지도 0.3보다 작으므로 빈발 항목 집합에서 빠집니다.'],
     ['c', '{피자}가 빈발 항목 집합이 아니라면 {피자, 콜라}는?', ['빈발할 수도 있다', '빈발할 수 없다'], 1, '피자를 포함한 집합은 피자보다 자주 나올 수 없으므로 빈발할 수 없습니다(아프리오리 원리).']],
   'aso-c4': [
-    ['n', '전체 12건 중 A와 B가 함께 있는 거래가 3건이면 지지도는?', 0.25, 0.005, '3 ⁄ 12 = 0.25입니다.'],
-    ['n', 'A가 있는 거래 6건 중 B도 있는 거래가 3건이면 A → B의 신뢰도는?', 0.5, 0.005, 'n(A∩B) ⁄ n(A) = 3 ⁄ 6 = 0.5입니다.'],
-    ['n', '신뢰도가 0.5이고 P(B)가 0.25이면 향상도는?', 2, 0.005, '향상도 = 신뢰도 ⁄ P(B) = 0.5 ⁄ 0.25 = 2입니다. A가 B의 가능성을 2배로 높입니다.']],
-  'aso-c5': [
+    ['n', 'P(A) = 0.5, P(B) = 0.4, P(A∩B) = 0.3일 때 향상도는?', 1.5, 0.005, '향상도 = 0.3 ⁄ (0.5 × 0.4) = 0.3 ⁄ 0.2 = 1.5입니다.'],
+    ['n', 'A가 있는 거래 6건 중 B도 있는 거래가 3건이면 A → B의 신뢰도는?', 0.5, 0.005, '신뢰도 = n(A∩B) ⁄ n(A) = 3 ⁄ 6 = 0.5입니다.'],
     ['n', '규칙 콜라 → 햄버거의 신뢰도는? (소수 셋째 자리까지)', 0.571, 0.002, '콜라가 있는 주문 7건 중 햄버거가 함께 있는 주문 4건이므로 4 ⁄ 7 ≈ 0.571입니다.'],
+    ['n', '신뢰도가 0.5이고 P(B)가 0.25이면 향상도는?', 2, 0.005, '향상도 = 신뢰도 ⁄ P(B) = 0.5 ⁄ 0.25 = 2입니다. A가 B의 가능성을 2배로 높입니다.'],
     ['c', '향상도가 1보다 크다는 것은?', ['A를 산 사람이 B를 살 확률이 원래보다 높다', 'A를 산 사람이 B를 살 확률이 원래보다 낮다', '두 확률이 같다'], 0, '향상도 = 신뢰도 ⁄ P(B)이므로 1보다 크면 A가 B의 가능성을 높입니다.']],
-  'aso-c6': [
+  'aso-c5': [
     ['n', '{피자, 콜라}의 지지도는? (소수로 입력)', 0.3, 0.005, '2, 4, 10번 3건이므로 3 ⁄ 10 = 0.3입니다.'],
     ['n', '규칙 피자 → 콜라의 신뢰도는?', 0.75, 0.005, '피자가 있는 주문 4건 중 3건에 콜라가 있으므로 0.75입니다.'],
     ['c', '어떤 규칙의 향상도가 1.0일 때 옳은 해석은?', ['두 항목은 항상 함께 팔린다', '두 항목은 서로 관계가 없다', '두 항목은 함께 팔리지 않는다'], 1, 'A를 사든 안 사든 B를 살 확률이 같으므로 독립입니다.'],
@@ -1702,7 +1788,7 @@ function updateGate() {
 function afterRecords() {
   Object.keys(CHECKS).forEach(syncSelfCheck);
   $$('.reveal').forEach(r => r._sync && r._sync());
-  updateGate();
+  updateGate(); try { updReflCount(); updateQuizLast(); } catch (e) {}
   const h = currentPage(); if (isLocked(h)) route();
 }
 const currentPage = () => { let h = (location.hash || '#home').slice(1); return ALIAS[h] || h; };
@@ -1817,7 +1903,7 @@ const SYM = {
 };
 const PAGE_SYMS = {
   'reg-c5': ['yhat', 'err', 'sq', 'sigma'], 'reg-c6': ['yhat', 'abs', 'sigma'], 'reg-c7': ['n', 'yhat', 'ybar', 'abs', 'sq', 'sqrt', 'sigma', 'r2'],
-  'reg-c4': ['xbar', 'ybar'], 'clu-c6': ['max'], 'aso-c3': ['N', 'NA', 'cap'], 'aso-c4': ['N', 'NA', 'cap', 'PA'], 'aso-c5': ['N', 'NA', 'cap', 'PA']
+  'reg-c4': ['xbar', 'ybar'], 'clu-c6': ['max'], 'aso-c3': ['N', 'NA', 'cap'], 'aso-c4': ['N', 'NA', 'cap', 'PA']
 };
 const sym = (k, txt) => `<span class="sym" data-sym="${k}">${txt || SYM[k][0]}</span>`;
 function symItem(k) { const s = SYM[k]; return `<div class="si"><div class="s">${s[0]}</div><div><b>${s[1]}</b> · ${s[2]}<div class="tiny mono">예) ${s[3]}</div></div></div>`; }
@@ -2344,7 +2430,7 @@ function ac2Draw() {
 }
 
 /* 연관 3: 신뢰도와 향상도 */
-INITS['aso-c5'] = () => {
+INITS['aso-c4'] = () => {
   const items = FAST_ITEMS(), opt = items.map(i => `<option>${esc(i)}</option>`).join('');
   $('#ac3A').innerHTML = opt; $('#ac3B').innerHTML = opt; $('#ac3A').value = '햄버거'; $('#ac3B').value = '콜라';
   $('#ac3A').onchange = () => { if ($('#ac3A').value === $('#ac3B').value) $('#ac3B').value = items.find(i => i !== $('#ac3A').value); ac3Draw(); };
@@ -2397,35 +2483,67 @@ $$('ul.tasks').forEach(ul => {
 $$('[data-save]').forEach(t => { t.value = S.get('dsapp.' + t.dataset.save, ''); t.addEventListener('input', () => S.set('dsapp.' + t.dataset.save, t.value)); });
 
 
-/* ===================== Reflection ===================== */
+/* ===================== 생각 노트 (Reflection) ===================== */
 const REFL = [
-  { q: '독립변수와 종속변수 설정이 필요한 모델은?', keys: ['회귀'], ans: '회귀 모델', ex: '회귀는 독립 변수로 종속 변수(target)를 예측하는 지도 학습입니다.' },
-  { q: '정답(target) 없이 비슷한 데이터끼리 묶는 분석 방법은?', keys: ['군집', '클러스터'], ans: '군집 분석', ex: '군집 분석은 유사도(거리)로 데이터를 묶는 비지도 학습입니다.' },
-  { q: 'A가 발생했을 때 B도 발생할 가능성을 나타내는 연관 분석 지표는?', keys: ['신뢰도', 'confidence'], ans: '신뢰도', ex: '신뢰도(A→B) = n(A∩B) ⁄ n(A)이며 규칙의 방향에 따라 값이 달라집니다.' },
-  { q: '회귀 모델이 데이터를 설명하는 정도를 0~1로 나타내는 지표는?', keys: ['결정계수', 'r2', 'r²', 'r제곱', '알스퀘어'], ans: '결정계수(R²)', ex: '결정계수는 1에 가까울수록 회귀 모델이 데이터를 잘 설명합니다.' },
-  { q: 'k-평균 군집화에서 k는 무엇을 뜻하나요?', keys: ['군집', '개수', '클러스터', '갯수'], ans: '군집의 개수', ex: 'k는 미리 정하는 군집의 개수입니다. 엘보 방법이나 실루엣 계수로 적절한 k를 찾습니다.' },
-  { q: '향상도가 1이면 두 항목은 어떤 관계인가요?', keys: ['독립', '무관', '관계없', '관련없', '상관없', '연관없'], ans: '서로 독립(관계 없음)', ex: '향상도 = 1이면 함께 나타날 확률이 각각 독립일 때와 같습니다.' },
-  { q: '군집 내 유사성과 군집 간 상이성을 함께 고려하는 군집 평가 지표는?', keys: ['실루엣'], ans: '실루엣 계수', ex: '실루엣 계수 s = (b − a) ⁄ max(a, b)로 −1~1 사이 값을 가집니다.' },
-  { q: '오차 제곱의 합을 최소로 하는 회귀식을 찾는 방법은?', keys: ['최소제곱'], ans: '최소 제곱법', ex: '최소 제곱법으로 기울기 a와 절편 b를 구합니다.' },
-  { q: '오렌지3에서 예측하려는 열의 Role을 무엇으로 바꾸나요?', keys: ['target', '타깃', '타겟', '목표'], ans: 'target', ex: 'File 위젯에서 종속 변수의 Role을 target으로 지정해야 회귀 모델이 학습합니다.' },
-  { q: '군집 수 k를 늘리면 SSE(오차 제곱합)는 어떻게 변하나요?', keys: ['줄', '감소', '작아', '낮아'], ans: '줄어든다', ex: 'k가 커질수록 SSE는 계속 줄기 때문에 감소 폭이 꺾이는 엘보 지점을 찾습니다.' }
+  { q: '독립변수와 종속변수 설정이 필요한 모델은?', keys: ['회귀'], ans: '회귀 모델', hint: '입력값으로 숫자 결과를 예측하는 지도 학습이에요. ○○ 분석', ex: '회귀는 독립 변수로 종속 변수(target)를 예측하는 지도 학습입니다.' },
+  { q: '정답(target) 없이 비슷한 데이터끼리 묶는 분석 방법은?', keys: ['군집', '클러스터'], ans: '군집 분석', hint: '무리를 짓는다는 뜻의 두 글자 단어예요.', ex: '군집 분석은 유사도(거리)로 데이터를 묶는 비지도 학습입니다.' },
+  { q: 'A가 발생했을 때 B도 발생할 가능성을 나타내는 연관 분석 지표는?', keys: ['신뢰도', 'confidence'], ans: '신뢰도', hint: '분모가 n(A)인 지표예요. ○○도', ex: '신뢰도(A→B) = n(A∩B) ⁄ n(A)이며 규칙의 방향에 따라 값이 달라집니다.' },
+  { q: '회귀 모델이 데이터를 설명하는 정도를 0~1로 나타내는 지표는?', keys: ['결정계수', 'r2', 'r²', 'r제곱', '알스퀘어'], ans: '결정계수(R²)', hint: '기호로는 R²라고 써요.', ex: '결정계수는 1에 가까울수록 회귀 모델이 데이터를 잘 설명합니다.' },
+  { q: 'k-평균 군집화에서 k는 무엇을 뜻하나요?', keys: ['군집', '개수', '클러스터', '갯수'], ans: '군집의 개수', hint: '분석 전에 사람이 미리 정하는 값이에요. 무엇의 몇 개일까요?', ex: 'k는 미리 정하는 군집의 개수입니다. 엘보 방법이나 실루엣 계수로 적절한 k를 찾습니다.' },
+  { q: '향상도가 1이면 두 항목은 어떤 관계인가요?', keys: ['독립', '무관', '관계없', '관련없', '상관없', '연관없'], ans: '서로 독립(관계 없음)', hint: '함께 나타날 확률이 따로따로일 때와 같다는 뜻이에요.', ex: '향상도 = 1이면 함께 나타날 확률이 각각 독립일 때와 같습니다.' },
+  { q: '군집 내 유사성과 군집 간 상이성을 함께 고려하는 군집 평가 지표는?', keys: ['실루엣'], ans: '실루엣 계수', hint: 's = (b − a) ⁄ max(a, b)로 계산해요. 그림자라는 뜻의 단어예요.', ex: '실루엣 계수 s = (b − a) ⁄ max(a, b)로 −1~1 사이 값을 가집니다.' },
+  { q: '오차 제곱의 합을 최소로 하는 회귀식을 찾는 방법은?', keys: ['최소제곱'], ans: '최소 제곱법', hint: '이름 안에 "최소"와 "제곱"이 모두 들어가요.', ex: '최소 제곱법으로 기울기 a와 절편 b를 구합니다.' },
+  { q: '오렌지3에서 예측하려는 열의 Role을 무엇으로 바꾸나요?', keys: ['target', '타깃', '타겟', '목표'], ans: 'target', hint: '과녁, 목표라는 뜻의 영어 단어예요.', ex: 'File 위젯에서 종속 변수의 Role을 target으로 지정해야 회귀 모델이 학습합니다.' },
+  { q: '군집 수 k를 늘리면 SSE(오차 제곱합)는 어떻게 변하나요?', keys: ['줄', '감소', '작아', '낮아'], ans: '줄어든다', hint: '중심점이 많아지면 각 점과 가장 가까운 중심 사이 거리는 어떻게 될까요?', ex: 'k가 커질수록 SSE는 계속 줄기 때문에 감소 폭이 꺾이는 엘보 지점을 찾습니다.' }
 ];
-let reflIdx = Math.floor(Math.random() * REFL.length);
-function showRefl() { $('#reflQ').textContent = REFL[reflIdx].q; $('#reflA').value = ''; $('#reflFb').innerHTML = ''; updReflCount(); }
-function updReflCount() { const n = Object.values(REC.items).filter(r => r.type === 'Reflection').length; $('#reflCount').textContent = n ? `지금까지 ${n}개 답변` : ''; }
+let reflIdx = Math.floor(Math.random() * REFL.length), reflTry = 0;
+function reflState(i) { const r = REC.items['refl-' + (i + 1)]; return r ? (r.ok ? 'ok' : 'bad') : ''; }
+function showRefl() {
+  reflTry = 0; $('#reflQ').textContent = REFL[reflIdx].q; $('#reflA').value = ''; $('#reflA').disabled = false; $('#reflCheck').disabled = false;
+  $('#reflFb').innerHTML = ''; updReflCount();
+}
+function updReflCount() {
+  const solved = REFL.filter((_, i) => reflState(i) === 'ok').length;
+  $('#reflCount').textContent = `${solved} ⁄ ${REFL.length} 완료`;
+  $('#reflDots').innerHTML = REFL.map((_, i) => `<button class="nt-dot ${reflState(i)}${i === reflIdx ? ' cur' : ''}" data-i="${i}" aria-label="${i + 1}번 질문${reflState(i) === 'ok' ? ' 완료' : ''}">${i + 1}</button>`).join('');
+}
+function reflShowHint() { $('#reflFb').innerHTML = `<div class="nt-fb hint"><b>힌트</b><span>${esc(REFL[reflIdx].hint)}</span></div>`; }
 function checkRefl() {
-  const item = REFL[reflIdx], a = $('#reflA').value.trim();
+  const item = REFL[reflIdx], a = $('#reflA').value.trim(), fb = $('#reflFb');
   if (!a) { $('#reflA').focus(); return; }
   const ok = item.keys.some(k => norm(a).includes(norm(k)));
-  feedback($('#reflFb'), ok, item.ans, item.ex);
-  recPut('refl-' + (reflIdx + 1), { type: 'Reflection', page: 'home', title: 'Reflection', q: item.q, a, ok }); updReflCount();
+  reflTry++;
+  if (ok) {
+    fb.innerHTML = `<div class="nt-fb ok pop"><b>${praise()}</b><span>${esc(item.ex)}</span></div>`;
+    $('#reflA').disabled = true; $('#reflCheck').disabled = true;
+  } else if (reflTry === 1) {
+    fb.innerHTML = `<div class="nt-fb retry shake"><b>조금만 더 생각해 볼까요?</b><span>${esc(item.hint)}</span><em>힌트를 보고 한 번 더 답해 보세요.</em></div>`;
+    $('#reflA').select(); return;
+  } else {
+    fb.innerHTML = `<div class="nt-fb bad"><b>괜찮아요, 이번에 확실히 알아 두면 돼요.</b><span>정답은 <strong>${esc(item.ans)}</strong>입니다. ${esc(item.ex)}</span></div>`;
+    $('#reflA').disabled = true; $('#reflCheck').disabled = true;
+  }
+  recPut('refl-' + (reflIdx + 1), { type: 'Reflection', page: 'home', title: '생각 노트', q: item.q, a, ok, extra: { tries: reflTry } }); updReflCount();
 }
 $('#reflCheck').addEventListener('click', checkRefl);
+$('#reflHint').addEventListener('click', reflShowHint);
 $('#reflA').addEventListener('keydown', e => { if (e.key === 'Enter') checkRefl(); });
-$('#reflNext').addEventListener('click', () => { reflIdx = (reflIdx + 1 + Math.floor(Math.random() * (REFL.length - 1))) % REFL.length; showRefl(); });
+$('#reflNext').addEventListener('click', () => {
+  const todo = REFL.map((_, i) => i).filter(i => i !== reflIdx && reflState(i) !== 'ok');
+  const pool = todo.length ? todo : REFL.map((_, i) => i).filter(i => i !== reflIdx);
+  reflIdx = pool[Math.floor(Math.random() * pool.length)]; showRefl();
+});
+$('#reflDots').addEventListener('click', e => { const b = e.target.closest('.nt-dot'); if (!b) return; reflIdx = +b.dataset.i; showRefl(); });
+
+/* 알약 버튼 → 숨은 입력값 */
+$$('.pills').forEach(g => g.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $$('button', g).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
+  $('#' + g.dataset.for).value = b.dataset.v;
+}));
 
 
-/* ===================== 퀴즈 ===================== */
+/* ===================== 퀴즈 챌린지 ===================== */
 const QUIZ = [
   ['reg', '회귀 분석에서 예측하려는 결과 속성을 무엇이라 하나요?', ['독립 변수', '종속 변수', '군집', '항목'], 1, '예측하려는 결과는 종속 변수이며 오렌지3에서 target으로 지정합니다.'],
   ['reg', '최소 제곱법이 최소로 만드는 값은?', ['오차의 합', '오차 제곱의 합', '기울기', '결정계수'], 1, '오차는 양수와 음수가 섞여 있으므로 제곱해서 더한 값을 최소로 만듭니다.'],
@@ -2449,36 +2567,48 @@ const QUIZ = [
 ];
 let QZ = null;
 function shuffle(a) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+const QZ_OK = ['정답이에요!', '바로 그거예요!', '완벽해요!', '개념이 탄탄하네요!', '좋아요, 정확해요!'];
+const QZ_NO = ['아깝다! 다시 짚어 볼까요?', '헷갈릴 수 있는 문제예요.', '괜찮아요, 여기서 배우면 돼요.'];
+const pick = a => a[Math.floor(Math.random() * a.length)];
 function startQuiz() {
   const topic = $('#quizTopic').value, n = +$('#quizCount').value;
   const pool = QUIZ.filter(q => topic === 'all' || q[0] === topic);
   const qs = shuffle(pool).slice(0, Math.min(n, pool.length)).map(q => {
     const order = shuffle([0, 1, 2, 3]); return { topic: q[0], q: q[1], opts: order.map(i => q[2][i]), a: order.indexOf(q[3]), ex: q[4] };
   });
-  QZ = { topic, qs, i: 0, score: 0, answered: false, wrong: [] };
+  QZ = { topic, qs, i: 0, score: 0, streak: 0, best: 0, answered: false, wrong: [] };
   $('#quizModal').hidden = false; renderQuiz();
 }
 function renderQuiz() {
   const b = $('#quizBody');
   if (QZ.i >= QZ.qs.length) {
     const pct = Math.round(QZ.score / QZ.qs.length * 100);
-    const msg = pct >= 80 ? '훌륭해요! 개념을 잘 정리했습니다. 시뮬레이터와 오렌지3 실습으로 넘어가도 좋아요.' : pct >= 50 ? '기본 개념은 잡혀 있어요. 틀린 문항의 개념 페이지를 다시 읽어 보세요.' : '개념 페이지를 한 번 더 읽고 다시 도전해 보세요.';
-    b.innerHTML = `<div class="prog"><i style="width:100%"></i></div><h3 style="font-size:20px">결과 ${QZ.score} ⁄ ${QZ.qs.length} (${pct}점)</h3><p>${msg}</p>` +
-      (QZ.wrong.length ? `<div class="note warn"><b>다시 볼 문항</b><ul style="margin:6px 0 0;padding-left:18px">${QZ.wrong.map(w => `<li>${esc(w.q)} → <b>${esc(w.opts[w.a])}</b></li>`).join('')}</ul></div>` : '') +
-      `<div class="row"><button class="btn" id="qzAgain">새 퀴즈 만들기</button><button class="btn ghost" id="qzDone">닫기</button></div>`;
+    const stars = pct >= 90 ? 3 : pct >= 60 ? 2 : pct >= 30 ? 1 : 0;
+    const head = pct === 100 ? '만점! 개념 마스터예요' : pct >= 80 ? '훌륭해요!' : pct >= 50 ? '좋은 출발이에요' : '다시 도전해 봐요';
+    const msg = pct >= 80 ? '개념을 잘 정리했어요. 시뮬레이터와 오렌지3 실습으로 넘어가도 좋아요.' : pct >= 50 ? '기본 개념은 잡혀 있어요. 아래 문항의 개념 페이지를 다시 읽어 보세요.' : '개념 페이지를 한 번 더 읽고 다시 도전하면 훨씬 나아질 거예요.';
+    b.innerHTML = `<div class="qz-end"><div class="qz-stars" aria-label="별 ${stars}개">${[0, 1, 2].map(i => `<span class="${i < stars ? 'on' : ''}" style="animation-delay:${i * .15}s">★</span>`).join('')}</div>
+      <h3>${head}</h3><div class="qz-score"><b>${QZ.score}</b> ⁄ ${QZ.qs.length}<small>${pct}점 · 최고 연속 ${QZ.best}문제</small></div><p>${msg}</p></div>` +
+      (QZ.wrong.length ? `<div class="qz-review"><b>다시 볼 문항</b>${QZ.wrong.map(w => `<div class="qz-rv"><span>${esc(w.q)}</span><em>정답: ${esc(w.opts[w.a])}</em></div>`).join('')}</div>` : '') +
+      `<div class="row" style="justify-content:center"><button class="btn" id="qzAgain">한 번 더 도전</button><button class="btn ghost" id="qzDone">닫기</button></div>`;
     recPut('quiz-' + uidGen(), { type: '퀴즈', page: 'home', title: (QZ.topic === 'all' ? '전체' : MODELS[QZ.topic]) + ' 퀴즈', q: `${QZ.qs.length}문항 퀴즈`, a: `${QZ.score}/${QZ.qs.length}`, ok: pct >= 80, extra: { score: QZ.score, total: QZ.qs.length, wrong: QZ.wrong.map(w => w.q) } }); updateQuizLast();
-    $('#qzAgain').onclick = startQuiz; $('#qzDone').onclick = closeQuiz; return;
+    $('#qzAgain').onclick = startQuiz; $('#qzDone').onclick = closeQuiz; $('#qzAgain').focus(); return;
   }
   const q = QZ.qs[QZ.i]; QZ.answered = false;
-  b.innerHTML = `<div class="prog"><i style="width:${QZ.i / QZ.qs.length * 100}%"></i></div>
-    <div class="row" style="justify-content:space-between"><span class="tag">${MODELS[q.topic]}</span><span class="tiny">${QZ.i + 1} ⁄ ${QZ.qs.length} · 맞힌 문항 ${QZ.score}</span></div>
-    <h3 style="font-size:17px">${esc(q.q)}</h3>
-    <div class="qopts">${q.opts.map((o, i) => `<button class="opt" data-i="${i}">${'ABCD'[i]}. ${esc(o)}</button>`).join('')}</div>
-    <div id="qzFb"></div><div class="row"><button class="btn" id="qzNext" hidden>${QZ.i === QZ.qs.length - 1 ? '결과 보기' : '다음 문항'}</button></div>`;
+  b.innerHTML = `<div class="qz-steps">${QZ.qs.map((_, i) => `<i class="${i < QZ.i ? (QZ.qs[i].res || '') : i === QZ.i ? 'cur' : ''}"></i>`).join('')}</div>
+    <div class="row" style="justify-content:space-between"><span class="tag">${MODELS[q.topic]}</span><span class="tiny">${QZ.i + 1}번째 문제${QZ.streak >= 2 ? ` · <b class="qz-fire">${QZ.streak}연속 정답 중</b>` : ''}</span></div>
+    <h3 class="qz-q">${esc(q.q)}</h3>
+    <div class="qopts">${q.opts.map((o, i) => `<button class="opt" data-i="${i}"><span class="ql">${'ABCD'[i]}</span>${esc(o)}</button>`).join('')}</div>
+    <div id="qzFb" aria-live="polite"></div><div class="row" style="justify-content:flex-end"><button class="btn" id="qzNext" hidden>${QZ.i === QZ.qs.length - 1 ? '결과 보기' : '다음 문제'}</button></div>`;
   $$('.qopts .opt', b).forEach(o => o.addEventListener('click', () => {
     if (QZ.answered) return; QZ.answered = true; const i = +o.dataset.i, ok = i === q.a;
-    $$('.qopts .opt', b)[q.a].classList.add('right'); if (!ok) { o.classList.add('wrong'); QZ.wrong.push(q); } else QZ.score++;
-    feedback($('#qzFb'), ok, q.opts[q.a], q.ex); $('#qzNext').hidden = false; $('#qzNext').focus();
+    const opts = $$('.qopts .opt', b); opts.forEach(x => x.disabled = true);
+    opts[q.a].classList.add('right');
+    if (ok) { QZ.score++; QZ.streak++; QZ.best = Math.max(QZ.best, QZ.streak); q.res = 'ok'; o.classList.add('pop'); }
+    else { QZ.streak = 0; q.res = 'bad'; o.classList.add('wrong', 'shake'); QZ.wrong.push(q); }
+    const fb = $('#qzFb');
+    fb.innerHTML = ok ? `<div class="nt-fb ok pop"><b>${pick(QZ_OK)}${QZ.streak >= 3 ? ` ${QZ.streak}문제 연속!` : ''}</b><span>${esc(q.ex)}</span></div>`
+      : `<div class="nt-fb bad"><b>${pick(QZ_NO)}</b><span>정답은 <strong>${'ABCD'[q.a]}. ${esc(q.opts[q.a])}</strong>입니다. ${esc(q.ex)}</span></div>`;
+    $('#qzNext').hidden = false; $('#qzNext').focus();
   }));
   $('#qzNext').onclick = () => { QZ.i++; renderQuiz(); };
 }
@@ -2486,12 +2616,38 @@ function closeQuiz() { $('#quizModal').hidden = true; }
 $('#btnQuiz').addEventListener('click', startQuiz);
 $('#quizClose').addEventListener('click', closeQuiz);
 function updateQuizLast() {
-  const q = REC.quizzes;
-  $('#quizLast').textContent = q.length ? `최근 결과 ${q[q.length - 1].a} · 지금까지 ${q.length}회 응시` : '범위와 문항 수를 고르고 시작하세요. 문항과 보기 순서는 매번 섞입니다.';
+  const q = REC.quizzes || [];
+  const sc = q.map(r => { const m = String(r.a || '').split('/'); return m.length === 2 && +m[1] ? Math.round(+m[0] / +m[1] * 100) : null; }).filter(v => v !== null);
+  $('#qzBest').textContent = sc.length ? Math.max(...sc) + '점' : '—';
+  $('#qzTimes').textContent = q.length;
+  $('#qzRecent').textContent = q.length ? q[q.length - 1].a : '—';
+  $('#quizLast').textContent = q.length ? '문항과 보기 순서는 도전할 때마다 바뀌어요.' : '첫 도전을 시작해 보세요. 문항과 보기 순서는 매번 섞여요.';
 }
 
 $$('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) m.hidden = true; }));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') $$('.modal').forEach(m => m.hidden = true); });
+
+
+/* ===================== 집중 경고 (탭 이탈) ===================== */
+const FOCUS = { n: 0, left: 0, timer: null };
+document.addEventListener('visibilitychange', () => {
+  if (REC.teacher || REC.mode === 'pending') return;
+  if (document.hidden) { FOCUS.left = Date.now(); return; }
+  if (!FOCUS.left) return;
+  const sec = Math.round((Date.now() - FOCUS.left) / 1000); FOCUS.left = 0;
+  if (sec < 1) return;
+  FOCUS.n++; showFocusWarn(sec);
+  recPut('focus-' + uidGen(), { type: '집중 경고', page: (location.hash || '#home').slice(1), title: '다른 탭 이동', q: '수업 중 다른 탭으로 이동', a: `${sec}초 이탈 (${FOCUS.n}번째)`, ok: false, extra: { sec, n: FOCUS.n } });
+});
+function showFocusWarn(sec) {
+  const w = $('#focusWarn'), btn = $('#fwBack');
+  $('#fwMsg').innerHTML = `수업 중에 다른 탭으로 <b>${sec}초</b> 동안 이동했어요.<br>이번이 <b>${FOCUS.n}번째</b>이며 학습 기록에 남습니다.`;
+  w.hidden = false; w.classList.remove('go'); void w.offsetWidth; w.classList.add('go');
+  let t = 3; btn.disabled = true; btn.textContent = `${t}초 후 돌아갈 수 있어요`;
+  clearInterval(FOCUS.timer);
+  FOCUS.timer = setInterval(() => { t--; if (t > 0) btn.textContent = `${t}초 후 돌아갈 수 있어요`; else { clearInterval(FOCUS.timer); btn.disabled = false; btn.textContent = '집중해서 다시 학습하기'; btn.focus(); } }, 1000);
+}
+$('#fwBack').addEventListener('click', () => { $('#focusWarn').hidden = true; });
 
 
 /* ===================== 프로젝트 ===================== */
@@ -2637,6 +2793,8 @@ const CLU = { raw: [], names: [], xName: 'x', yName: 'y', src: null, k: 3, P: []
 function initClu() {
   $('#cluSample').innerHTML = Object.entries(META.clu).map(([k, m]) => `<option value="${k}">${m.label}</option>`).join('');
   $('#cluLoad').onclick = () => loadCluSample($('#cluSample').value);
+  $('#cluSample').onchange = () => loadCluSample($('#cluSample').value);
+  $('#cluXcol').onchange = () => $('#cluApplyCols').click(); $('#cluYcol').onchange = () => $('#cluApplyCols').click();
   $('#cluFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const rd = new FileReader(); rd.onload = () => cluCSV(rd.result, f.name); rd.readAsText(f, 'utf-8'); e.target.value = ''; };
   $('#cluApplyCols').onclick = () => {
     const d = CLU.full, xi = d.header.indexOf($('#cluXcol').value), yi = d.header.indexOf($('#cluYcol').value);
@@ -2655,7 +2813,7 @@ function cluCSV(text, name) {
   let d; try { d = E.parseCSV(text); } catch (e) { toast('CSV를 읽지 못했습니다.'); return; }
   const nc = E.numericCols(d); if (nc.length < 2) { toast('숫자 열이 2개 이상 있어야 합니다.'); return; }
   CLU.full = d; $('#cluXcol').innerHTML = nc.map(c => `<option>${esc(c)}</option>`).join(''); $('#cluYcol').innerHTML = nc.map(c => `<option>${esc(c)}</option>`).join('');
-  $('#cluYcol').value = nc[1]; $('#cluColPick').hidden = false; $('#cluInfo').textContent = `${name}: ${d.rows.length}행. x와 y 속성을 고르고 적용을 누르세요.`;
+  $('#cluXcol').value = nc[0]; $('#cluYcol').value = nc[1]; $('#cluColPick').hidden = false; $('#cluApplyCols').click();
 }
 function loadCluSample(key) {
   const m = META.clu[key]; stopRun(); $('#cluColPick').hidden = true; CLU.src = key; CLU.edited = false;
@@ -2772,6 +2930,7 @@ let asoTimer = null;
 function initAso() {
   $('#asoSample').innerHTML = Object.entries(META.aso).map(([k, m]) => `<option value="${k}">${m.label}</option>`).join('');
   $('#asoLoad').onclick = () => loadAsoSample($('#asoSample').value);
+  $('#asoSample').onchange = () => loadAsoSample($('#asoSample').value);
   $('#asoText').oninput = () => { ASO.src = 'manual'; clearTimeout(asoTimer); asoTimer = setTimeout(() => { asoFromText(); asoRun(); }, 300); };
   $('#asoSup').oninput = asoRun; $('#asoConf').oninput = asoRun; $('#asoSort').onchange = asoRules;
   $('#asoFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const rd = new FileReader(); rd.onload = () => {
@@ -2827,7 +2986,7 @@ function asoVerify() {
 
 /* ===================== 시작 ===================== */
 chartBase();
-function rethemeCharts() { chartBase(); if (inited['reg-sim'] && REG.models) regRender(); if (inited['clu-sim']) { cluDraw(); cluElbow(); if (CLU.done) cluFinal(false); } if (inited['aso-sim']) asoRun(); Object.keys(REDRAW).forEach(k => inited[k] && REDRAW[k]()); if (inited['reg-c7']) rc7Draw(); if (inited['aso-c3']) ac2Draw(); if (inited['aso-c5']) ac3Draw(); if (inited['clu-c2']) cc2Draw(); if (inited['clu-c3']) cc3Draw(); }
+function rethemeCharts() { chartBase(); if (inited['reg-sim'] && REG.models) regRender(); if (inited['clu-sim']) { cluDraw(); cluElbow(); if (CLU.done) cluFinal(false); } if (inited['aso-sim']) asoRun(); Object.keys(REDRAW).forEach(k => inited[k] && REDRAW[k]()); if (inited['reg-c7']) rc7Draw(); if (inited['aso-c3']) ac2Draw(); if (inited['aso-c4']) ac3Draw(); if (inited['clu-c2']) cc2Draw(); if (inited['clu-c3']) cc3Draw(); }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', rethemeCharts);
 new MutationObserver(rethemeCharts).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 setMenu(S.get('dsapp.menuHidden', false));
